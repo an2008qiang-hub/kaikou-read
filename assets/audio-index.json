@@ -1,0 +1,2445 @@
+[
+  {
+    "id": "blend.aa-d",
+    "kind": "blend",
+    "ipa": "ɑd",
+    "ipaVariants": [
+      "ɑd"
+    ],
+    "file": "audio/blend.aa-d.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 423,
+    "sha256": "44d01bdfce55ad60f3c8456e8c67fd220b4051cd1781c40a8596a039812c2777",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "aa-d.wav"
+  },
+  {
+    "id": "blend.ae-s-k",
+    "kind": "blend",
+    "ipa": "æsk",
+    "ipaVariants": [
+      "æsk"
+    ],
+    "file": "audio/blend.ae-s-k.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 440,
+    "sha256": "836b964c15178cb14274b91e0aaffd64c1b1df64232b019b3ef52e61b7c237ee",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ae-s-k.wav"
+  },
+  {
+    "id": "blend.ae-t",
+    "kind": "blend",
+    "ipa": "æt",
+    "ipaVariants": [
+      "æt"
+    ],
+    "file": "audio/blend.ae-t.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 380,
+    "sha256": "f9231a2ed92c98a460210ea1053b60334c7e9f4f6aeafac20446c66575e26b38",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ae-t.wav"
+  },
+  {
+    "id": "blend.ah-n",
+    "kind": "blend",
+    "ipa": "ʌn",
+    "ipaVariants": [
+      "ʌn"
+    ],
+    "file": "audio/blend.ah-n.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 406,
+    "sha256": "cc3fe643757f2b4e8b5e77c3ed0be29adbcce2f6590de8cd5d4c1512fa12376d",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ah-n.wav"
+  },
+  {
+    "id": "blend.aw-d",
+    "kind": "blend",
+    "ipa": "aʊd",
+    "ipaVariants": [
+      "aʊd"
+    ],
+    "file": "audio/blend.aw-d.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 538,
+    "sha256": "0da5b29375a275824118fd3c3ca7195635ea84014598d49dd0dddac7eaf96bbd",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "aw-d.wav"
+  },
+  {
+    "id": "blend.aw-n",
+    "kind": "blend",
+    "ipa": "aʊn",
+    "ipaVariants": [
+      "aʊn"
+    ],
+    "file": "audio/blend.aw-n.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 572,
+    "sha256": "1154909b3f21c93c8f9a342045ebf2c50129ae1743dee81afcc91e74992c396a",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "aw-n.wav"
+  },
+  {
+    "id": "blend.aw-n-t",
+    "kind": "blend",
+    "ipa": "aʊnt",
+    "ipaVariants": [
+      "aʊnt"
+    ],
+    "file": "audio/blend.aw-n-t.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 477,
+    "sha256": "0880289016b575545fda38c63d5ad0bbb9e6b0955c6f5dada15ee5c21f18b5c8",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "aw-n-t.wav"
+  },
+  {
+    "id": "blend.ax-n-t",
+    "kind": "blend",
+    "ipa": "ənt",
+    "ipaVariants": [
+      "ənt"
+    ],
+    "file": "audio/blend.ax-n-t.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 259,
+    "sha256": "0492bf518db9ac4c7beb8fafd8c6ac484e20783302676dfa6b82296fda8b499b",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ax-n-t.wav"
+  },
+  {
+    "id": "blend.ay-l",
+    "kind": "blend",
+    "ipa": "aɪl",
+    "ipaVariants": [
+      "aɪl"
+    ],
+    "file": "audio/blend.ay-l.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 607,
+    "sha256": "9e0a796f04dfeeb7773ab87bd70c1de0ee9b476c0198837127be0cf82cb86e3c",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ay-l.wav"
+  },
+  {
+    "id": "blend.ay-v",
+    "kind": "blend",
+    "ipa": "aɪv",
+    "ipaVariants": [
+      "aɪv"
+    ],
+    "file": "audio/blend.ay-v.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 509,
+    "sha256": "abe5c91424b08d966dbd93236afd15b22ac29052e829e1538819abffdf4f9fe4",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ay-v.wav"
+  },
+  {
+    "id": "blend.b-r",
+    "kind": "blend",
+    "ipa": "br",
+    "ipaVariants": [
+      "br"
+    ],
+    "file": "audio/blend.b-r.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 297,
+    "sha256": "f7dd01644c3bf61c911c0bd1008a5ce33698904dca0b0bf64b7a33c818334447",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "b-r.wav"
+  },
+  {
+    "id": "blend.ch-ae",
+    "kind": "blend",
+    "ipa": "tʃæ",
+    "ipaVariants": [
+      "tʃæ"
+    ],
+    "file": "audio/blend.ch-ae.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 383,
+    "sha256": "868d9c276d517c7935cd2efcfd3f7ba15ef3f617693a8bc52982b6d35f5a34af",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ch-ae.wav"
+  },
+  {
+    "id": "blend.d-aw",
+    "kind": "blend",
+    "ipa": "daʊ",
+    "ipaVariants": [
+      "daʊ"
+    ],
+    "file": "audio/blend.d-aw.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 395,
+    "sha256": "d6f176df9c3f11609019ba163948e94a1a83b61a02df0d92fe0e84e3db023de7",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "d-aw.wav"
+  },
+  {
+    "id": "blend.d-r",
+    "kind": "blend",
+    "ipa": "dr",
+    "ipaVariants": [
+      "dr"
+    ],
+    "file": "audio/blend.d-r.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 335,
+    "sha256": "4e50a22ac9b6ff6a012b20a143260940e21219d6b6b2fea0c0ba9dd8d046384c",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "d-r.wav"
+  },
+  {
+    "id": "blend.d-r-ay",
+    "kind": "blend",
+    "ipa": "draɪ",
+    "ipaVariants": [
+      "draɪ"
+    ],
+    "file": "audio/blend.d-r-ay.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 459,
+    "sha256": "bee22819cd987dac73effa5e452dc82d30c79e0a9dd438e47e8c68224b391383",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "d-r-ay.wav"
+  },
+  {
+    "id": "blend.eh-m",
+    "kind": "blend",
+    "ipa": "ɛm",
+    "ipaVariants": [
+      "ɛm"
+    ],
+    "file": "audio/blend.eh-m.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 429,
+    "sha256": "8505a9ef00d5ad3d4bebd9d8ba17a04c04c1f3b74113a11b15632e246e0e8aef",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "eh-m.wav"
+  },
+  {
+    "id": "blend.eh-r",
+    "kind": "blend",
+    "ipa": "ɛr",
+    "ipaVariants": [
+      "ɛr"
+    ],
+    "file": "audio/blend.eh-r.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 412,
+    "sha256": "da894400ec486d45bd9915bc011877d9c2f4a53a88564fd7379d8eccabad7def",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "eh-r.wav"
+  },
+  {
+    "id": "blend.er-ch",
+    "kind": "blend",
+    "ipa": "ɝtʃ",
+    "ipaVariants": [
+      "ɝtʃ"
+    ],
+    "file": "audio/blend.er-ch.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 472,
+    "sha256": "09e21e94519895ea93e427316e36d56279d33ac3834ba4d8a74060b342835fea",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "er-ch.wav"
+  },
+  {
+    "id": "blend.er-k",
+    "kind": "blend",
+    "ipa": "ɝk",
+    "ipaVariants": [
+      "ɝk"
+    ],
+    "file": "audio/blend.er-k.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 454,
+    "sha256": "6e0ffe58a8b8e94a3479f33cb9ecfbd44a91f54cc1d3bd26a2d18498282dbebe",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "er-k.wav"
+  },
+  {
+    "id": "blend.ey-s",
+    "kind": "blend",
+    "ipa": "eɪs",
+    "ipaVariants": [
+      "eɪs"
+    ],
+    "file": "audio/blend.ey-s.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 542,
+    "sha256": "86a902d43fb68ee0bece28dbdfa65f256c3d2cd4e9d7258827da75f9833e6ef2",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ey-s.wav"
+  },
+  {
+    "id": "blend.f-ay",
+    "kind": "blend",
+    "ipa": "faɪ",
+    "ipaVariants": [
+      "faɪ"
+    ],
+    "file": "audio/blend.f-ay.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 280,
+    "sha256": "3a41656cb861531cd43c1b9e7b12257809cab0e6110dc553fad24d74aca45c50",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "f-ay.wav"
+  },
+  {
+    "id": "blend.jh-ax",
+    "kind": "blend",
+    "ipa": "dʒə",
+    "ipaVariants": [
+      "dʒə"
+    ],
+    "file": "audio/blend.jh-ax.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 332,
+    "sha256": "f591fd446c6fe5904c517cc1e01c2b8e1cfe0207ddea97bf5975254cf197035a",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "jh-ax.wav"
+  },
+  {
+    "id": "blend.jh-ax-n",
+    "kind": "blend",
+    "ipa": "dʒən",
+    "ipaVariants": [
+      "dʒən"
+    ],
+    "file": "audio/blend.jh-ax-n.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 430,
+    "sha256": "a17037cfb502046f26d52bfa7fe1b1433f60063dd031f94516cd57fef805e77f",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "jh-ax-n.wav"
+  },
+  {
+    "id": "blend.k-aw",
+    "kind": "blend",
+    "ipa": "kaʊ",
+    "ipaVariants": [
+      "kaʊ"
+    ],
+    "file": "audio/blend.k-aw.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 383,
+    "sha256": "d26d40a4b726f5d1758f0860f41fa62e6f31279b10e7926bf89d8e1beac701a2",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "k-aw.wav"
+  },
+  {
+    "id": "blend.k-aw-n",
+    "kind": "blend",
+    "ipa": "kaʊn",
+    "ipaVariants": [
+      "kaʊn"
+    ],
+    "file": "audio/blend.k-aw-n.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 616,
+    "sha256": "5381fb1055e984971b5b5c4d76e72f77e20b4c08c95142d0d4b647aa02696f7c",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "k-aw-n.wav"
+  },
+  {
+    "id": "blend.k-l",
+    "kind": "blend",
+    "ipa": "kl",
+    "ipaVariants": [
+      "kl"
+    ],
+    "file": "audio/blend.k-l.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 374,
+    "sha256": "eb99827385b3f5dbfaa37e295db3189b281b22b3957e77c506e38fa61d1e2b33",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "k-l.wav"
+  },
+  {
+    "id": "blend.k-l-aw",
+    "kind": "blend",
+    "ipa": "klaʊ",
+    "ipaVariants": [
+      "klaʊ"
+    ],
+    "file": "audio/blend.k-l-aw.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 407,
+    "sha256": "ff904d81dbdde6ee27bdc42a87388bda51031ef2feb7b57046ba4d5df9cb92d0",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "k-l-aw.wav"
+  },
+  {
+    "id": "blend.k-ow",
+    "kind": "blend",
+    "ipa": "koʊ",
+    "ipaVariants": [
+      "koʊ"
+    ],
+    "file": "audio/blend.k-ow.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 340,
+    "sha256": "bd4255a969a9896749c64b6e122ab530a35b1736f99ecd9a44fd76c83344a3c1",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "k-ow.wav"
+  },
+  {
+    "id": "blend.l-ow",
+    "kind": "blend",
+    "ipa": "loʊ",
+    "ipaVariants": [
+      "loʊ"
+    ],
+    "file": "audio/blend.l-ow.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 370,
+    "sha256": "f3bab6d338e639dcde469a04b6f8a05d9fbd71173371e218d6db7de48ccd39d5",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "l-ow.wav"
+  },
+  {
+    "id": "blend.m-aa",
+    "kind": "blend",
+    "ipa": "mɑ",
+    "ipaVariants": [
+      "mɑ"
+    ],
+    "file": "audio/blend.m-aa.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 391,
+    "sha256": "a9c8b599b815d19cb2248429492ee35d560f92ca5239dc34a4164376ca2013fe",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "m-aa.wav"
+  },
+  {
+    "id": "blend.m-eh",
+    "kind": "blend",
+    "ipa": "mɛ",
+    "ipaVariants": [
+      "mɛ"
+    ],
+    "file": "audio/blend.m-eh.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 351,
+    "sha256": "b325cda44d49de12b48c4b5f98405c417d6c3beb0caa748ee2761dd729e0016d",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "m-eh.wav"
+  },
+  {
+    "id": "blend.n-ax",
+    "kind": "blend",
+    "ipa": "nə",
+    "ipaVariants": [
+      "nə"
+    ],
+    "file": "audio/blend.n-ax.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 297,
+    "sha256": "0c2a31583862f0bf96042e1187af592c8d62498475e2a96983fb4c294233694f",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "n-ax.wav"
+  },
+  {
+    "id": "blend.n-t",
+    "kind": "blend",
+    "ipa": "nt",
+    "ipaVariants": [
+      "nt"
+    ],
+    "file": "audio/blend.n-t.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 183,
+    "sha256": "874026f3eaddbe17a690de8f8c438aed785cc7eebc554c3589f3d756fea12d74",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "n-t.wav"
+  },
+  {
+    "id": "blend.ow-d",
+    "kind": "blend",
+    "ipa": "oʊd",
+    "ipaVariants": [
+      "oʊd"
+    ],
+    "file": "audio/blend.ow-d.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 341,
+    "sha256": "c6c7d182fa57f3c4b2e181fa48e84373f39326ad780c6dcdea9ff8e251513e57",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ow-d.wav"
+  },
+  {
+    "id": "blend.oy-s",
+    "kind": "blend",
+    "ipa": "ɔɪs",
+    "ipaVariants": [
+      "ɔɪs"
+    ],
+    "file": "audio/blend.oy-s.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 440,
+    "sha256": "fd4d70f1f00fab779a22f6a25965922d679617ee602d030ec6622945469c6727",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "oy-s.wav"
+  },
+  {
+    "id": "blend.r-ah",
+    "kind": "blend",
+    "ipa": "rʌ",
+    "ipaVariants": [
+      "rʌ"
+    ],
+    "file": "audio/blend.r-ah.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 303,
+    "sha256": "d8fec31569d2cd352bd72a57a5feb0e8f7e513bcae5330558dddb68f7f0a3bb5",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "r-ah.wav"
+  },
+  {
+    "id": "blend.s-er",
+    "kind": "blend",
+    "ipa": "sɝ",
+    "ipaVariants": [
+      "sɝ"
+    ],
+    "file": "audio/blend.s-er.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 362,
+    "sha256": "8a95f35386f3baa3a758e0a8acc184737bf09ea010a199008515f0c9d7ee9d1b",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "s-er.wav"
+  },
+  {
+    "id": "blend.s-k",
+    "kind": "blend",
+    "ipa": "sk",
+    "ipaVariants": [
+      "sk"
+    ],
+    "file": "audio/blend.s-k.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 305,
+    "sha256": "2267599b716e61fe25a7017beebe71316f471c0afc2210653a406868441d0b3c",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "s-k.wav"
+  },
+  {
+    "id": "blend.s-p",
+    "kind": "blend",
+    "ipa": "sp",
+    "ipaVariants": [
+      "sp"
+    ],
+    "file": "audio/blend.s-p.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 297,
+    "sha256": "40d87b8d21bf998cda983c4488ef89417b2602da75a13b90df79aba0eeebf8df",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "s-p.wav"
+  },
+  {
+    "id": "blend.s-p-ey",
+    "kind": "blend",
+    "ipa": "speɪ",
+    "ipaVariants": [
+      "speɪ"
+    ],
+    "file": "audio/blend.s-p-ey.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 539,
+    "sha256": "cf626b0899489299cc4ba3195b27c2238029aba8cd81064e104c364dfa4223b7",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "s-p-ey.wav"
+  },
+  {
+    "id": "blend.sh-eh",
+    "kind": "blend",
+    "ipa": "ʃɛ",
+    "ipaVariants": [
+      "ʃɛ"
+    ],
+    "file": "audio/blend.sh-eh.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 360,
+    "sha256": "89f98e3f321f6c5d98a68b18dc58941b199b386739fe4530fde86c61221d6d54",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "sh-eh.wav"
+  },
+  {
+    "id": "blend.t-ae",
+    "kind": "blend",
+    "ipa": "tæ",
+    "ipaVariants": [
+      "tæ"
+    ],
+    "file": "audio/blend.t-ae.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 334,
+    "sha256": "6e257e1fd0cacca2130fc389f0eb31a30352d28593b7cd75340b41da0c0a9185",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "t-ae.wav"
+  },
+  {
+    "id": "blend.t-ae-s",
+    "kind": "blend",
+    "ipa": "tæs",
+    "ipaVariants": [
+      "tæs"
+    ],
+    "file": "audio/blend.t-ae-s.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 509,
+    "sha256": "e01d4e0dd965db99f03c816cef440193355103ebd1924ac688f7dd221c863e89",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "t-ae-s.wav"
+  },
+  {
+    "id": "blend.v-oy",
+    "kind": "blend",
+    "ipa": "vɔɪ",
+    "ipaVariants": [
+      "vɔɪ"
+    ],
+    "file": "audio/blend.v-oy.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 350,
+    "sha256": "f57bc26af3e6b7ca71841db50bd66967da88ae9ce523d9c53a8f95f9edc22728",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "v-oy.wav"
+  },
+  {
+    "id": "blend.v-y",
+    "kind": "blend",
+    "ipa": "vj",
+    "ipaVariants": [
+      "vj"
+    ],
+    "file": "audio/blend.v-y.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 262,
+    "sha256": "e9204adbd573bf42db43cf6771a21d61518c9835960d803e928ae8ea71ed1cff",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "v-y.wav"
+  },
+  {
+    "id": "blend.w-er",
+    "kind": "blend",
+    "ipa": "wɝ",
+    "ipaVariants": [
+      "wɝ"
+    ],
+    "file": "audio/blend.w-er.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 383,
+    "sha256": "a7c6d47651112f4cb7a15d89ffe682181f17221a3b205566f49e3ed752a2bfb7",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "w-er.wav"
+  },
+  {
+    "id": "phone.aa",
+    "kind": "phone",
+    "ipa": "ɑ",
+    "ipaVariants": [
+      "ɑ"
+    ],
+    "file": "audio/phone.aa.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 224,
+    "sha256": "20b5598e211b289cc6f4b22c55180b8d3ae49a693e46f8a7fa049a74d76351ce",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "aa.wav"
+  },
+  {
+    "id": "phone.ae",
+    "kind": "phone",
+    "ipa": "æ",
+    "ipaVariants": [
+      "æ"
+    ],
+    "file": "audio/phone.ae.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 219,
+    "sha256": "135b85fa05a76e4bb2735699c506e82176da7e16e7c59e03fadc0a9d3638f6e8",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ae.wav"
+  },
+  {
+    "id": "phone.ah",
+    "kind": "phone",
+    "ipa": "ʌ",
+    "ipaVariants": [
+      "ʌ"
+    ],
+    "file": "audio/phone.ah.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 208,
+    "sha256": "fe1521d678ac1ae06a64b374ec36f38108157d92e3cf3c1efd2e7bc89d238c06",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ah.wav"
+  },
+  {
+    "id": "phone.aw",
+    "kind": "phone",
+    "ipa": "aʊ",
+    "ipaVariants": [
+      "aʊ"
+    ],
+    "file": "audio/phone.aw.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 266,
+    "sha256": "2ba179c66c5ab1064e5df57a59a5e2142bb5d9e6206d489ed71dc94e67980b74",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "aw.wav"
+  },
+  {
+    "id": "phone.ax",
+    "kind": "phone",
+    "ipa": "ə",
+    "ipaVariants": [
+      "ə"
+    ],
+    "file": "audio/phone.ax.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 179,
+    "sha256": "af8996d77e1fb0cc0a38a1fdbfcf41b333db8a90cd8b29b9f0f1fc92cbc35110",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ax.wav"
+  },
+  {
+    "id": "phone.ay",
+    "kind": "phone",
+    "ipa": "aɪ",
+    "ipaVariants": [
+      "aɪ"
+    ],
+    "file": "audio/phone.ay.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 238,
+    "sha256": "ac7dc87071eeedd22390a22809f905da7c2f176330df02cde951129f48bccc30",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ay.wav"
+  },
+  {
+    "id": "phone.b",
+    "kind": "phone",
+    "ipa": "b",
+    "ipaVariants": [
+      "b"
+    ],
+    "file": "audio/phone.b.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 263,
+    "sha256": "3b3d9b56307256bcf13dee6c3a3e7308d77d91aa3cb911f832711c0c7ef9dc35",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "b.wav"
+  },
+  {
+    "id": "phone.ch",
+    "kind": "phone",
+    "ipa": "tʃ",
+    "ipaVariants": [
+      "tʃ"
+    ],
+    "file": "audio/phone.ch.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 250,
+    "sha256": "6f1bd21b7434abc59c89b8bb15fe6b58a6ae2088692e3fd670f3dcc720880b17",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ch.wav"
+  },
+  {
+    "id": "phone.d",
+    "kind": "phone",
+    "ipa": "d",
+    "ipaVariants": [
+      "d"
+    ],
+    "file": "audio/phone.d.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 457,
+    "sha256": "6b02a361961e894e4a215688e9d58fdfd3a5e7be35d3eaf9168977f3243c7673",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "d.wav"
+  },
+  {
+    "id": "phone.eh",
+    "kind": "phone",
+    "ipa": "ɛ",
+    "ipaVariants": [
+      "ɛ"
+    ],
+    "file": "audio/phone.eh.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 223,
+    "sha256": "49bd03b577840d659e7119786125b00980a633a03fb078e9d0012e3d53c27667",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "eh.wav"
+  },
+  {
+    "id": "phone.er",
+    "kind": "phone",
+    "ipa": "ɚ",
+    "ipaVariants": [
+      "ɚ",
+      "ɝ"
+    ],
+    "file": "audio/phone.er.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 248,
+    "sha256": "38ee10d4ea21aa0df0472429ac0de9c2643a95ea19f9ad276038aa21fcb3179a",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "er.wav"
+  },
+  {
+    "id": "phone.ey",
+    "kind": "phone",
+    "ipa": "eɪ",
+    "ipaVariants": [
+      "eɪ"
+    ],
+    "file": "audio/phone.ey.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 263,
+    "sha256": "c6005400f6671f66eda8ca4f6fd57a46834961ba95d189c45b2d50baf6627aec",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ey.wav"
+  },
+  {
+    "id": "phone.f",
+    "kind": "phone",
+    "ipa": "f",
+    "ipaVariants": [
+      "f"
+    ],
+    "file": "audio/phone.f.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 450,
+    "sha256": "2295bbd22e0d9a51181f38316085cc0a22acaafda3b5c86ce0b365e3d4d54d5f",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "f.wav"
+  },
+  {
+    "id": "phone.ih",
+    "kind": "phone",
+    "ipa": "ɪ",
+    "ipaVariants": [
+      "ɪ"
+    ],
+    "file": "audio/phone.ih.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 208,
+    "sha256": "c38be7661bf1be18d9a95224e6f3fe92d73f3119758b7f766a0b9662e6ab2800",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ih.wav"
+  },
+  {
+    "id": "phone.iy",
+    "kind": "phone",
+    "ipa": "i",
+    "ipaVariants": [
+      "i"
+    ],
+    "file": "audio/phone.iy.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 237,
+    "sha256": "b4096d0b81f06fb7d04fcd5151ad201db0472bb4a8fdbaf87bc1c92462760c7d",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "iy.wav"
+  },
+  {
+    "id": "phone.jh",
+    "kind": "phone",
+    "ipa": "dʒ",
+    "ipaVariants": [
+      "dʒ"
+    ],
+    "file": "audio/phone.jh.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 322,
+    "sha256": "8ac2f3da17e6d19e1c0c0621b7ed44f8427d44dc4742ca739d0d6cc3af0ca10a",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "jh.wav"
+  },
+  {
+    "id": "phone.k",
+    "kind": "phone",
+    "ipa": "k",
+    "ipaVariants": [
+      "k"
+    ],
+    "file": "audio/phone.k.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 475,
+    "sha256": "af0f9ce3b0b912c3576baae30f4b485811439f434806934e880130ec80d61591",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "k.wav"
+  },
+  {
+    "id": "phone.l",
+    "kind": "phone",
+    "ipa": "l",
+    "ipaVariants": [
+      "l"
+    ],
+    "file": "audio/phone.l.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 310,
+    "sha256": "0b998acbed2351ad64f1d65cd187173b4adb8ab55c74a5ebb9bd89641f941c4b",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "l.wav"
+  },
+  {
+    "id": "phone.m",
+    "kind": "phone",
+    "ipa": "m",
+    "ipaVariants": [
+      "m"
+    ],
+    "file": "audio/phone.m.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 249,
+    "sha256": "9438da0c759ca0e80d8b96384a4948b26775b24bbb43d27bfa207248dcd1f512",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "m.wav"
+  },
+  {
+    "id": "phone.n",
+    "kind": "phone",
+    "ipa": "n",
+    "ipaVariants": [
+      "n"
+    ],
+    "file": "audio/phone.n.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 253,
+    "sha256": "0172b41a0254d3c59f0dd0ee71849f9cd3ec1f57c855f8a25bfd30acd0f7d3f6",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "n.wav"
+  },
+  {
+    "id": "phone.ow",
+    "kind": "phone",
+    "ipa": "oʊ",
+    "ipaVariants": [
+      "oʊ"
+    ],
+    "file": "audio/phone.ow.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 237,
+    "sha256": "d5c087e87c091166144a0569ece79240ee7dea84cb37082ddaec5a7ae482c2b4",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ow.wav"
+  },
+  {
+    "id": "phone.oy",
+    "kind": "phone",
+    "ipa": "ɔɪ",
+    "ipaVariants": [
+      "ɔɪ"
+    ],
+    "file": "audio/phone.oy.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 297,
+    "sha256": "6a4218370daa186b91452f5a73986a9f84fb0bc6e5dea5f77b5cd691d29e3e53",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "oy.wav"
+  },
+  {
+    "id": "phone.p",
+    "kind": "phone",
+    "ipa": "p",
+    "ipaVariants": [
+      "p"
+    ],
+    "file": "audio/phone.p.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 470,
+    "sha256": "5293e12e1c53fc5ce4bc6eb7506700e92018d72d50f3c51b4abdfee40bb5a360",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "p.wav"
+  },
+  {
+    "id": "phone.r",
+    "kind": "phone",
+    "ipa": "r",
+    "ipaVariants": [
+      "r"
+    ],
+    "file": "audio/phone.r.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 229,
+    "sha256": "922914e706ebef459dc3b81e7dfa2046f429292e205881fc7c97d53612ebd868",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "r.wav"
+  },
+  {
+    "id": "phone.s",
+    "kind": "phone",
+    "ipa": "s",
+    "ipaVariants": [
+      "s"
+    ],
+    "file": "audio/phone.s.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 243,
+    "sha256": "663f163206a6f0aef5e60842f6538bcebd457a0d2668eb3ba98d6990edb437f9",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "s.wav"
+  },
+  {
+    "id": "phone.sh",
+    "kind": "phone",
+    "ipa": "ʃ",
+    "ipaVariants": [
+      "ʃ"
+    ],
+    "file": "audio/phone.sh.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 260,
+    "sha256": "7f485c5aa039f11a5407baf2b6ccdc7ca14a333883539c50798539255a0bf8e0",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "sh.wav"
+  },
+  {
+    "id": "phone.t",
+    "kind": "phone",
+    "ipa": "t",
+    "ipaVariants": [
+      "t"
+    ],
+    "file": "audio/phone.t.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 440,
+    "sha256": "8947b42e1e6fce9cdfd96930cc8f0cacdebfe7758cabc29e0db6334a4f44368d",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "t.wav"
+  },
+  {
+    "id": "phone.uw",
+    "kind": "phone",
+    "ipa": "u",
+    "ipaVariants": [
+      "u"
+    ],
+    "file": "audio/phone.uw.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 236,
+    "sha256": "fb38b7acaf6336267b502bb4743c55c8294ebd3bf7cf7f60898129fbf22a18f3",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "uw.wav"
+  },
+  {
+    "id": "phone.v",
+    "kind": "phone",
+    "ipa": "v",
+    "ipaVariants": [
+      "v"
+    ],
+    "file": "audio/phone.v.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 246,
+    "sha256": "f0928d1680349973bc1f07816c936ef97e5b301fd55f388054d0df19acbdfc5b",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "v.wav"
+  },
+  {
+    "id": "phone.w",
+    "kind": "phone",
+    "ipa": "w",
+    "ipaVariants": [
+      "w"
+    ],
+    "file": "audio/phone.w.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 223,
+    "sha256": "13e09579d443bc7631ddd3ca6030b12bdc99c5909fcc91cfc622b1198fb10e84",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "w.wav"
+  },
+  {
+    "id": "phone.y",
+    "kind": "phone",
+    "ipa": "j",
+    "ipaVariants": [
+      "j"
+    ],
+    "file": "audio/phone.y.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 236,
+    "sha256": "2c180a67cb0beded0a8cc712d46070e43b1a434e7b02b1b13ec3c44fa1977209",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "y.wav"
+  },
+  {
+    "id": "phone.z",
+    "kind": "phone",
+    "ipa": "z",
+    "ipaVariants": [
+      "z"
+    ],
+    "file": "audio/phone.z.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 290,
+    "sha256": "9896e0c441a1ceebe709f5f6429f033ba9a4fd008ec43bdfbfbd22717d70fbf5",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "z.wav"
+  },
+  {
+    "id": "phrase.agent-mode",
+    "kind": "phrase",
+    "ipa": null,
+    "ipaVariants": [],
+    "file": "audio/phrase.agent-mode.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 815,
+    "sha256": "d85084fcd1b9253388f09c50aa35916edc3de706158d618e6fe526fe830e09b0",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ex5.wav"
+  },
+  {
+    "id": "phrase.code-review",
+    "kind": "phrase",
+    "ipa": null,
+    "ipaVariants": [],
+    "file": "audio/phrase.code-review.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 843,
+    "sha256": "2da778d8d6e87aacd1720e7d1737b472f74f8f270f3692a8b1864f5bff2b01dd",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ex17.wav"
+  },
+  {
+    "id": "phrase.codex-cloud",
+    "kind": "phrase",
+    "ipa": null,
+    "ipaVariants": [],
+    "file": "audio/phrase.codex-cloud.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 1034,
+    "sha256": "f343e6ef941657aedf214e8259a68143f92c0d9f1e58dd1d676691a1a8a691a8",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ex19.wav"
+  },
+  {
+    "id": "phrase.download-file",
+    "kind": "phrase",
+    "ipa": null,
+    "ipaVariants": [],
+    "file": "audio/phrase.download-file.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 1005,
+    "sha256": "b979c8f735a93c40ef66a2516f8dfc98d91878e0f960998091cb963dee14420a",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ex3.wav"
+  },
+  {
+    "id": "phrase.google-account",
+    "kind": "phrase",
+    "ipa": null,
+    "ipaVariants": [],
+    "file": "audio/phrase.google-account.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 1114,
+    "sha256": "c759a29443f17316ed466110ebd6fea14753469500400fe63837027daff63f71",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ex1.wav"
+  },
+  {
+    "id": "phrase.google-drive",
+    "kind": "phrase",
+    "ipa": null,
+    "ipaVariants": [],
+    "file": "audio/phrase.google-drive.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 846,
+    "sha256": "88d14be81d72a3fe1d49f42c359fa54684c8e84df192b6afcc554ec434834c48",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ex2.wav"
+  },
+  {
+    "id": "phrase.manage-memory",
+    "kind": "phrase",
+    "ipa": null,
+    "ipaVariants": [],
+    "file": "audio/phrase.manage-memory.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 924,
+    "sha256": "3e73d0011329e05375d7dd34ae12bcbada7f57fc344eb824b08980ec83d7c646",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ex12.wav"
+  },
+  {
+    "id": "phrase.new-chat",
+    "kind": "phrase",
+    "ipa": null,
+    "ipaVariants": [],
+    "file": "audio/phrase.new-chat.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 572,
+    "sha256": "5abd7e91befd3c2d8e5201cc0553e01b4ae7def191f0f793978da076d34fd4db",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ex10.wav"
+  },
+  {
+    "id": "phrase.new-task",
+    "kind": "phrase",
+    "ipa": null,
+    "ipaVariants": [],
+    "file": "audio/phrase.new-task.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 676,
+    "sha256": "585653844af0464f4cd69cad1542997130c78a94b52e42f1efe2481c2ec466c7",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ex16.wav"
+  },
+  {
+    "id": "phrase.open-browser",
+    "kind": "phrase",
+    "ipa": null,
+    "ipaVariants": [],
+    "file": "audio/phrase.open-browser.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 996,
+    "sha256": "2b5c12ebe0d44da10e83892384c36c2666a3bf46b36452380f5654fb114df1a1",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ex9.wav"
+  },
+  {
+    "id": "phrase.open-file",
+    "kind": "phrase",
+    "ipa": null,
+    "ipaVariants": [],
+    "file": "audio/phrase.open-file.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 814,
+    "sha256": "54ed0a518bfc516bb0064ab93e1d674051f486d4f10184fa2ac4c7cf2e681a12",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ex6.wav"
+  },
+  {
+    "id": "phrase.open-terminal",
+    "kind": "phrase",
+    "ipa": null,
+    "ipaVariants": [],
+    "file": "audio/phrase.open-terminal.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 1057,
+    "sha256": "4c2b58bdb59e842bec93bd518815ba66e1ddc0bcafbefa2fee31d3ebcffda61b",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ex7.wav"
+  },
+  {
+    "id": "phrase.open-workspace",
+    "kind": "phrase",
+    "ipa": null,
+    "ipaVariants": [],
+    "file": "audio/phrase.open-workspace.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 1492,
+    "sha256": "1acd606703c5e66bd48117a5374c3d78a69a2289074725df7b09caf5ba0fb660",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ex8.wav"
+  },
+  {
+    "id": "phrase.run-tests",
+    "kind": "phrase",
+    "ipa": null,
+    "ipaVariants": [],
+    "file": "audio/phrase.run-tests.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 760,
+    "sha256": "c5d8506adfcacc7f33abafdc7737def0f014fb161c869118d152f802b2ec1b14",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ex18.wav"
+  },
+  {
+    "id": "phrase.search-drive",
+    "kind": "phrase",
+    "ipa": null,
+    "ipaVariants": [],
+    "file": "audio/phrase.search-drive.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 867,
+    "sha256": "5abcb101e626fb33cecb4903262b4f78864f1ddd914c8d3070cabc677a897d55",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ex0.wav"
+  },
+  {
+    "id": "phrase.select-model",
+    "kind": "phrase",
+    "ipa": null,
+    "ipaVariants": [],
+    "file": "audio/phrase.select-model.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 1080,
+    "sha256": "fd59667084c83f006863e1e2539c52d5bb78e5bfa12e9b1d1fbac5be493ed35e",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ex11.wav"
+  },
+  {
+    "id": "phrase.share-chat",
+    "kind": "phrase",
+    "ipa": null,
+    "ipaVariants": [],
+    "file": "audio/phrase.share-chat.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 673,
+    "sha256": "b6407316f5acac578467bc7c693954a5a0a67e0f6b1acc2d7a3e752ec8ac9c0e",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ex14.wav"
+  },
+  {
+    "id": "phrase.upload-files",
+    "kind": "phrase",
+    "ipa": null,
+    "ipaVariants": [],
+    "file": "audio/phrase.upload-files.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 1136,
+    "sha256": "03cf708f6178b1e55098a8b71c2aa84d226d87a96ed9aeaae9cade618adede7f",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ex4.wav"
+  },
+  {
+    "id": "phrase.voice-mode",
+    "kind": "phrase",
+    "ipa": null,
+    "ipaVariants": [],
+    "file": "audio/phrase.voice-mode.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 823,
+    "sha256": "d5abbe4a89bff9f5c5ff6c703d83f54a5a60fc6cf1bfc06eb2c7434cdfc9df2e",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ex13.wav"
+  },
+  {
+    "id": "phrase.write-code",
+    "kind": "phrase",
+    "ipa": null,
+    "ipaVariants": [],
+    "file": "audio/phrase.write-code.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 788,
+    "sha256": "c775b4aca9841db4ff13cc816a0036a360a479728f391a5711bc0792a8c7c8b6",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ex15.wav"
+  },
+  {
+    "id": "syllable.brow",
+    "kind": "syllable",
+    "ipa": "braʊ",
+    "ipaVariants": [
+      "braʊ"
+    ],
+    "file": "audio/syllable.brow.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 429,
+    "sha256": "cf502867267b66e37cb897b24363191337cf5c3acb12db5dc9d6a539ffc1023d",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "b-r-aw.wav"
+  },
+  {
+    "id": "syllable.ccount",
+    "kind": "syllable",
+    "ipa": "kaʊnt",
+    "ipaVariants": [
+      "kaʊnt"
+    ],
+    "file": "audio/syllable.ccount.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 526,
+    "sha256": "e098133cae62fb719cd2cadf7b4f92d7c27d6519288302548a1807bee78a83ce",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "k-aw-n-t.wav"
+  },
+  {
+    "id": "syllable.chat",
+    "kind": "syllable",
+    "ipa": "tʃæt",
+    "ipaVariants": [
+      "tʃæt"
+    ],
+    "file": "audio/syllable.chat.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 478,
+    "sha256": "dec21513ec3b2423e8d1865c58f621dbf85fa3b7b55f6d96a02389799dccfff3",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ch-ae-t.wav"
+  },
+  {
+    "id": "syllable.cloud",
+    "kind": "syllable",
+    "ipa": "klaʊd",
+    "ipaVariants": [
+      "klaʊd"
+    ],
+    "file": "audio/syllable.cloud.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 398,
+    "sha256": "f3a2fc4d6ca39ac01e1846e7075403747405c43911bdb567dbc40719fd55bb12",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "k-l-aw-d.wav"
+  },
+  {
+    "id": "syllable.code",
+    "kind": "syllable",
+    "ipa": "koʊd",
+    "ipaVariants": [
+      "koʊd"
+    ],
+    "file": "audio/syllable.code.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 377,
+    "sha256": "5c7f9643052ee2247b558a90ad8eecbedfec42f4aacfc0fc915d447fff754f29",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "k-ow-d.wav"
+  },
+  {
+    "id": "syllable.down",
+    "kind": "syllable",
+    "ipa": "daʊn",
+    "ipaVariants": [
+      "daʊn"
+    ],
+    "file": "audio/syllable.down.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 596,
+    "sha256": "2200244c7f93bfe4f13fa59cdf498ca0bf3f7995d07e91e72990cf5cda84248a",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "d-aw-n.wav"
+  },
+  {
+    "id": "syllable.drive",
+    "kind": "syllable",
+    "ipa": "draɪv",
+    "ipaVariants": [
+      "draɪv"
+    ],
+    "file": "audio/syllable.drive.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 456,
+    "sha256": "94f002a4ac5c11e83f1828037040add859eec2946e0576bb34b7bcb79101ca02",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "d-r-ay-v.wav"
+  },
+  {
+    "id": "syllable.el",
+    "kind": "syllable",
+    "ipa": "əl",
+    "ipaVariants": [
+      "əl"
+    ],
+    "file": "audio/syllable.el.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 421,
+    "sha256": "233e85f479192e7cea44fb67efdba60d9b77bb1d920323b33323d9c30fcec3df",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ax-l.wav"
+  },
+  {
+    "id": "syllable.file",
+    "kind": "syllable",
+    "ipa": "faɪl",
+    "ipaVariants": [
+      "faɪl"
+    ],
+    "file": "audio/syllable.file.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 612,
+    "sha256": "fe3aead747917b74bb826b554f4dfca9436bfe41b78bd98e5ce9d0badc972e97",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "f-ay-l.wav"
+  },
+  {
+    "id": "syllable.gent",
+    "kind": "syllable",
+    "ipa": "dʒənt",
+    "ipaVariants": [
+      "dʒənt"
+    ],
+    "file": "audio/syllable.gent.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 371,
+    "sha256": "0e23e2b5ed5888d3701e1429d23ccb3e9545437bf3bc5b9d95feb609129e238b",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "jh-ax-n-t.wav"
+  },
+  {
+    "id": "syllable.load",
+    "kind": "syllable",
+    "ipa": "loʊd",
+    "ipaVariants": [
+      "loʊd"
+    ],
+    "file": "audio/syllable.load.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 384,
+    "sha256": "ed8d475c030e80dd9b17c0a23e3995195fd4765b85d957899408855c662e7b01",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "l-ow-d.wav"
+  },
+  {
+    "id": "syllable.mem",
+    "kind": "syllable",
+    "ipa": "mɛm",
+    "ipaVariants": [
+      "mɛm"
+    ],
+    "file": "audio/syllable.mem.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 517,
+    "sha256": "bc8670698aa059e9f899250d314b035a6edce2620615a39d033298355cfaf7ec",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "m-eh-m.wav"
+  },
+  {
+    "id": "syllable.mi",
+    "kind": "syllable",
+    "ipa": "mɪ",
+    "ipaVariants": [
+      "mɪ"
+    ],
+    "file": "audio/syllable.mi.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 308,
+    "sha256": "50939794fc7207295b0cce59a2fa151f49e22b105095b7211dc24d1d235ce036",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "m-ih.wav"
+  },
+  {
+    "id": "syllable.mod",
+    "kind": "syllable",
+    "ipa": "mɑd",
+    "ipaVariants": [
+      "mɑd"
+    ],
+    "file": "audio/syllable.mod.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 514,
+    "sha256": "a336bd7fb173f9999fde67495f96cc3aac3a535b2a96931aba0889734306903d",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "m-aa-d.wav"
+  },
+  {
+    "id": "syllable.nal",
+    "kind": "syllable",
+    "ipa": "nəl",
+    "ipaVariants": [
+      "nəl"
+    ],
+    "file": "audio/syllable.nal.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 492,
+    "sha256": "0ecc7cf71c4a3bb54a824d7e9517fd663ab0261427254bf6ede67790e315c913",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "n-ax-l.wav"
+  },
+  {
+    "id": "syllable.re",
+    "kind": "syllable",
+    "ipa": "rɪ",
+    "ipaVariants": [
+      "rɪ"
+    ],
+    "file": "audio/syllable.re.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 279,
+    "sha256": "beed5147e2ecb1d64b9787f5789b93e7fd8c2d4ae3039e995c4655f7d3baac19",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "r-ih.wav"
+  },
+  {
+    "id": "syllable.run",
+    "kind": "syllable",
+    "ipa": "rʌn",
+    "ipaVariants": [
+      "rʌn"
+    ],
+    "file": "audio/syllable.run.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 302,
+    "sha256": "235709830186af9817bcf0568be918f7a1696956f6c985180f90042c792a8651",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "r-ah-n.wav"
+  },
+  {
+    "id": "syllable.ry",
+    "kind": "syllable",
+    "ipa": "ri",
+    "ipaVariants": [
+      "ri"
+    ],
+    "file": "audio/syllable.ry.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 360,
+    "sha256": "0b168bb9f3197eb9792bb7440ab0a430cc1f6ed6d0c4b9a53df4fab2a279a8df",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "r-iy.wav"
+  },
+  {
+    "id": "syllable.search",
+    "kind": "syllable",
+    "ipa": "sɝtʃ",
+    "ipaVariants": [
+      "sɝtʃ"
+    ],
+    "file": "audio/syllable.search.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 615,
+    "sha256": "1e838b1c908955cc4d5bdbceca8ed0826ac30cc30b80102a9e42a001a518124e",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "s-er-ch.wav"
+  },
+  {
+    "id": "syllable.ser",
+    "kind": "syllable",
+    "ipa": "zɚ",
+    "ipaVariants": [
+      "zɚ"
+    ],
+    "file": "audio/syllable.ser.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 388,
+    "sha256": "80ed48fb4ba5e33b06a949f30fe5eb8555ea3e15eff4402f45016ab5fc347fe0",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "z-er.wav"
+  },
+  {
+    "id": "syllable.share",
+    "kind": "syllable",
+    "ipa": "ʃɛr",
+    "ipaVariants": [
+      "ʃɛr"
+    ],
+    "file": "audio/syllable.share.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 551,
+    "sha256": "0bcf80210f832cb326906146a763afc3285d02fd8bc703aec25a54fe6e94a908",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "sh-eh-r.wav"
+  },
+  {
+    "id": "syllable.space",
+    "kind": "syllable",
+    "ipa": "speɪs",
+    "ipaVariants": [
+      "speɪs"
+    ],
+    "file": "audio/syllable.space.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 747,
+    "sha256": "a839eb895ac47c5c7c55977a77fdcbff11ea56bb492e12d38f70eaae68a7b192",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "s-p-ey-s.wav"
+  },
+  {
+    "id": "syllable.task",
+    "kind": "syllable",
+    "ipa": "tæsk",
+    "ipaVariants": [
+      "tæsk"
+    ],
+    "file": "audio/syllable.task.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 494,
+    "sha256": "2057ea67802f0729e0ca71b39bbf8e427dd5c7007ecd78bd2e132eff8f0ba8bc",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "t-ae-s-k.wav"
+  },
+  {
+    "id": "syllable.ter",
+    "kind": "syllable",
+    "ipa": "tɝ",
+    "ipaVariants": [
+      "tɝ"
+    ],
+    "file": "audio/syllable.ter.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 379,
+    "sha256": "4adf401a161d033a38176d5b746bf755727ac382b4058906fd7de07b5fa87fe3",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "t-er.wav"
+  },
+  {
+    "id": "syllable.up",
+    "kind": "syllable",
+    "ipa": "ʌp",
+    "ipaVariants": [
+      "ʌp"
+    ],
+    "file": "audio/syllable.up.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 310,
+    "sha256": "a9a4ef85d818d67cb7fabd1f5cbfa06a3e23237ff2a219e57a5f00521c1adffc",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "ah-p.wav"
+  },
+  {
+    "id": "syllable.view",
+    "kind": "syllable",
+    "ipa": "vju",
+    "ipaVariants": [
+      "vju"
+    ],
+    "file": "audio/syllable.view.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 427,
+    "sha256": "2d9ab24c505e30e16b497538136229f10d117ecf4755e4f71fab99f458f05ea1",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "v-y-uw.wav"
+  },
+  {
+    "id": "syllable.voice",
+    "kind": "syllable",
+    "ipa": "vɔɪs",
+    "ipaVariants": [
+      "vɔɪs"
+    ],
+    "file": "audio/syllable.voice.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 517,
+    "sha256": "a98e8d8d3bd0cd7e6e5060968acaa9f8eb60fab766e2c52c74e2008550883889",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "v-oy-s.wav"
+  },
+  {
+    "id": "syllable.work",
+    "kind": "syllable",
+    "ipa": "wɝk",
+    "ipaVariants": [
+      "wɝk"
+    ],
+    "file": "audio/syllable.work.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 311,
+    "sha256": "894be170f0cab82dc2c9a160991142ec1b784c1b0d7d21cf2ef86b6cbf65b840",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "w-er-k.wav"
+  },
+  {
+    "id": "word.account",
+    "kind": "word",
+    "ipa": "əˈkaʊnt",
+    "ipaVariants": [
+      "əˈkaʊnt"
+    ],
+    "file": "audio/word.account.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 811,
+    "sha256": "b6e9d96b7b971e1f6b2fa3708c02104e12af95a4de0ef1e0bc75b638902cce91",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "word1.wav"
+  },
+  {
+    "id": "word.agent",
+    "kind": "word",
+    "ipa": "ˈeɪ.dʒənt",
+    "ipaVariants": [
+      "ˈeɪ.dʒənt"
+    ],
+    "file": "audio/word.agent.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 444,
+    "sha256": "340abce7e68f6c7e3bec98a5b33ad611e13e8ed4ac4ea21d3d493a0cc3034609",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "word5.wav"
+  },
+  {
+    "id": "word.browser",
+    "kind": "word",
+    "ipa": "ˈbraʊ.zɚ",
+    "ipaVariants": [
+      "ˈbraʊ.zɚ"
+    ],
+    "file": "audio/word.browser.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 589,
+    "sha256": "1bb39bbc80f2884912a52dc54c889cad27185330b0c17cdc28ddfd44b73431ea",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "word9.wav"
+  },
+  {
+    "id": "word.chat",
+    "kind": "word",
+    "ipa": "tʃæt",
+    "ipaVariants": [
+      "tʃæt"
+    ],
+    "file": "audio/word.chat.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 302,
+    "sha256": "33c58659221c7bce3db9929bc0e2ab2f09e5b58ebe2cc81a542ea989493e5679",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "word10.wav"
+  },
+  {
+    "id": "word.cloud",
+    "kind": "word",
+    "ipa": "klaʊd",
+    "ipaVariants": [
+      "klaʊd"
+    ],
+    "file": "audio/word.cloud.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 566,
+    "sha256": "dc07fc994799aff291acbf9aa42bc3ddcef5074e2c1dba67fbc0237bdb989773",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "word19.wav"
+  },
+  {
+    "id": "word.code",
+    "kind": "word",
+    "ipa": "koʊd",
+    "ipaVariants": [
+      "koʊd"
+    ],
+    "file": "audio/word.code.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 424,
+    "sha256": "13e13a942bb491cca2e2fc13438b7fa177762bd88b57d23a1855ff12eacb65cf",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "word15.wav"
+  },
+  {
+    "id": "word.download",
+    "kind": "word",
+    "ipa": "ˈdaʊn.loʊd",
+    "ipaVariants": [
+      "ˈdaʊn.loʊd"
+    ],
+    "file": "audio/word.download.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 772,
+    "sha256": "2a8e365038aaf6fc7cab71310b94329a2202247b8462aff77be45c796035f780",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "word3.wav"
+  },
+  {
+    "id": "word.drive",
+    "kind": "word",
+    "ipa": "draɪv",
+    "ipaVariants": [
+      "draɪv"
+    ],
+    "file": "audio/word.drive.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 511,
+    "sha256": "b35b8ed4b8ae4fd32b7cec387948094258a495d6cfba95c81404d887e34d3d8b",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "word2.wav"
+  },
+  {
+    "id": "word.file",
+    "kind": "word",
+    "ipa": "faɪl",
+    "ipaVariants": [
+      "faɪl"
+    ],
+    "file": "audio/word.file.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 563,
+    "sha256": "7dee9de65fbe1f6a8270ce3cb1c0205fa698abb87317b70bac8f29e8e0168400",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "word6.wav"
+  },
+  {
+    "id": "word.memory",
+    "kind": "word",
+    "ipa": "ˈmɛm.ə.ri",
+    "ipaVariants": [
+      "ˈmɛm.ə.ri"
+    ],
+    "file": "audio/word.memory.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 518,
+    "sha256": "3cbd52796599a96b4325538ec27972b339ab0613e924247ba206218532297a02",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "word12.wav"
+  },
+  {
+    "id": "word.model",
+    "kind": "word",
+    "ipa": "ˈmɑd.əl",
+    "ipaVariants": [
+      "ˈmɑd.əl"
+    ],
+    "file": "audio/word.model.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 664,
+    "sha256": "51444d60bcb0679bd658e609fd7e7906f63fa9c9399b9b500da6893d27ac9f36",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "word11.wav"
+  },
+  {
+    "id": "word.review",
+    "kind": "word",
+    "ipa": "rɪˈvju",
+    "ipaVariants": [
+      "rɪˈvju"
+    ],
+    "file": "audio/word.review.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 630,
+    "sha256": "01937c61574ffd9b8452f9d81f20c649ad1917c28c78cfc5f2e491e92fba99a1",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "word17.wav"
+  },
+  {
+    "id": "word.run",
+    "kind": "word",
+    "ipa": "rʌn",
+    "ipaVariants": [
+      "rʌn"
+    ],
+    "file": "audio/word.run.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 475,
+    "sha256": "1ad6c0a813cbc386d796db423aeea2e6149bd595469273e06c5047eaa13685ab",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "word18.wav"
+  },
+  {
+    "id": "word.search",
+    "kind": "word",
+    "ipa": "sɝtʃ",
+    "ipaVariants": [
+      "sɝtʃ"
+    ],
+    "file": "audio/word.search.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 624,
+    "sha256": "36ffc750a9ab9076f0fac3bae0ec472363174a27cbb3023d42e4d3ba91fdcc3b",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "word0.wav"
+  },
+  {
+    "id": "word.share",
+    "kind": "word",
+    "ipa": "ʃɛr",
+    "ipaVariants": [
+      "ʃɛr"
+    ],
+    "file": "audio/word.share.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 473,
+    "sha256": "7793b7459211a8cc8e8dd041eb9a0a86acc11f1f87ad98b2dce2c26b59840660",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "word14.wav"
+  },
+  {
+    "id": "word.task",
+    "kind": "word",
+    "ipa": "tæsk",
+    "ipaVariants": [
+      "tæsk"
+    ],
+    "file": "audio/word.task.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 529,
+    "sha256": "65a054e649b4fbffc21c52fc24af65ac990a12e6e4d9613d1c3da4ba2feda683",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "word16.wav"
+  },
+  {
+    "id": "word.terminal",
+    "kind": "word",
+    "ipa": "ˈtɝ.mɪ.nəl",
+    "ipaVariants": [
+      "ˈtɝ.mɪ.nəl"
+    ],
+    "file": "audio/word.terminal.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 683,
+    "sha256": "22a53053679d88c83236c819d036741b4c9ac367a55551395d941faad020d458",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "word7.wav"
+  },
+  {
+    "id": "word.upload",
+    "kind": "word",
+    "ipa": "ˈʌp.loʊd",
+    "ipaVariants": [
+      "ˈʌp.loʊd"
+    ],
+    "file": "audio/word.upload.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 752,
+    "sha256": "53107e0ecd86fff4e45e05b83741050171ba2c5bdd39d1703c33fb58fd9be1f3",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "word4.wav"
+  },
+  {
+    "id": "word.voice",
+    "kind": "word",
+    "ipa": "vɔɪs",
+    "ipaVariants": [
+      "vɔɪs"
+    ],
+    "file": "audio/word.voice.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 630,
+    "sha256": "d35730c38a1987b2661b0f6d32fbc0e7620d635ab72ee94a38ee386b5546fa7f",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "word13.wav"
+  },
+  {
+    "id": "word.workspace",
+    "kind": "word",
+    "ipa": "ˈwɝk.speɪs",
+    "ipaVariants": [
+      "ˈwɝk.speɪs"
+    ],
+    "file": "audio/word.workspace.wav",
+    "locale": "en-US",
+    "sampleRate": 16000,
+    "channels": 1,
+    "durationMs": 1023,
+    "sha256": "bd208cd547249dedfcdc3aee301e711fa40f2c1f4f36c83d8224e6f4bff2702f",
+    "source": "legacy-v8",
+    "review": "verified-legacy",
+    "legacyFile": "word8.wav"
+  }
+]

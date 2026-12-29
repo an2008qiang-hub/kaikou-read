@@ -1,0 +1,218 @@
+'use strict';
+(async()=>{
+  const $=id=>document.getElementById(id), P=Phonics;
+  const bundle=window.KAIKOU_BUNDLE;
+  const json=async path=>{
+    if(bundle)return bundle[path];
+    const response=await fetch(new URL('./'+path,document.baseURI));
+    if(!response.ok)throw Error('缺少课程文件 '+path);
+    return response.json();
+  };
+  const [catalog,entries,store]=await Promise.all([json('content/catalog.json'),json('assets/audio-index.json'),
+    Progress.open(msg=>$('storage').textContent=msg)]);
+  const courses=await Promise.all(catalog.courses.map(id=>json('content/courses/'+id+'.json')));
+  const ids=[...new Set(courses.flatMap(c=>c.words))];
+  const words=new Map(await Promise.all(ids.map(async id=>[id,await json('content/words/'+id.split('.')[1]+'.json')])));
+  const index=new Map(entries.map(e=>[e.id,e]));
+  let state=store.state, course,w,p=0,revealed=false,worker,requestId=0;
+  const library=()=>P.library(courses,words,state.favorites);
+  const save=()=>store.save(state);
+  const labels={one:'① 音素拼合',rime:'② 音节首＋韵基',coda:'③ 前部＋韵尾',join:'连续拼读',syllable:'音节'};
+  const captions=['逐个音','Onset–Rime','Body–Coda','每次加一个音'];
+  function el(tag,text,cls){
+    const node=document.createElement(tag);
+    if(text!=null)node.textContent=text;
+    if(cls)node.className=cls;
+    return node;
+  }
+  function button(text,fn,id){
+    const b=el('button',text);b.onclick=fn;
+    if(id)b.id=id;
+    return b;
+  }
+  const status=msg=>$('status').textContent=msg;
+  const player=createPlayer({bundle,index,status,loop:()=>$('loop').checked,gap:()=>state.gap,
+    practiceState:s=>$('practice').textContent=({start:'▶ 开始跟读',resume:'▶ 继续',restart:'重新跟读'})[s],
+    highlight:step=>{
+      document.querySelectorAll('.lit').forEach(node=>node.classList.remove('lit'));
+      if(!step)return;
+      if(step.p!=null&&p!==step.p)focus(step.p);
+      $(step.id)?.classList.add('lit');
+      const name=labels[step.mode]||'示范';
+      status(name+'  '+(step.ipa&&(!blind())?'/'+step.ipa+'/':step.text||w.word));
+    }});
+  function blind(){return state.level===3&&!revealed}
+  function tile(step,fn){
+    const b=button('',fn,step.id);
+    for(const {char,silent} of step.letters)b.append(silent?el('span',char,'silent'):char);
+    b.append(el('span','/'+step.ipa+'/','sound'));
+    if(step.vowel&&['one','rime','coda'].includes(step.mode))b.classList.add('vowel');
+    return b;
+  }
+  function focus(n){
+    p=n;
+    const part=w.syllables[n];
+    Array.from($('syllables').children).forEach((b,i)=>b.setAttribute('aria-pressed',i===p));
+    $('note').textContent=[part.note,...part.units.map(u=>u.note)].filter(Boolean).join(' ');
+    $('methods').replaceChildren();
+    ['one','rime','coda','join'].forEach((mode,i)=>{
+      const row=el('section',null,'method '+mode), title=el('h2',labels[mode]);
+      title.append(el('small',captions[i]));
+      const group=el('div',null,'blocks'),seq=P.chunks(w,p,mode);
+      for(const step of seq)group.append(tile(step,()=>player.play([step])));
+      const play=button(mode==='join'?'连续听':'拼读',()=>player.play(P.method(w,p,mode)),'play-'+mode);
+      play.setAttribute('aria-label',labels[mode]+'播放');
+      if(!seq.length){
+        group.append(el('small',mode==='rime'?'元音起头，无音节首':'元音结尾，无韵尾'));
+        play.disabled=true;
+      }
+      row.append(title,group,play);$('methods').append(row);
+    });
+  }
+  function hints(){
+    $('ipa').hidden=$('study').hidden=$('tips').hidden=blind();
+    $('hints').hidden=state.level!==1&&!revealed;
+    $('reveal').hidden=!$('hints').hidden;
+    $('reveal').textContent=blind()?'揭示读音与提示':'展开中文辅助';
+  }
+  function counter(){
+    $('position').textContent=(course.words.indexOf(w.id)+1)+' / '+course.words.length+'  ·  '+w.syllables.length+' 拍  ·  跟读 '+(state.attempts[w.id]||0)+' 次';
+  }
+  function show(c,id){
+    player.stop('点「开始跟读」，或单听整词');
+    course=c;w=words.get(id);revealed=false;
+    state.course=c.id;state.lastWord=id;
+    $('level').value=state.level;$('gap').value=state.gap;
+    $('tabs').replaceChildren(...library().map(item=>{
+      const b=button(item.title,()=>show(item,item.words[0]));
+      b.setAttribute('aria-pressed',item.id===c.id);
+      return b;
+    }));
+    const active=$('tabs').querySelector('[aria-pressed=true]');
+    if(active)$('tabs').scrollLeft=active.offsetLeft-$('tabs').offsetLeft-12;
+    $('names').replaceChildren(...c.words.map(key=>{
+      const b=button(words.get(key).word,()=>show(c,key));
+      b.setAttribute('aria-pressed',key===id);
+      return b;
+    }));
+    const selected=$('names').querySelector('[aria-pressed=true]');
+    $('names').scrollLeft=selected.offsetLeft-$('names').offsetLeft-12;
+    $('list').replaceChildren(...c.words.map((k,i)=>new Option((i+1)+' · '+words.get(k).word,k)));
+    $('list').value=id;counter();
+    const starred=state.favorites.includes(id);
+    $('star').textContent=starred?'★':'☆';$('star').setAttribute('aria-pressed',starred);
+    $('star').setAttribute('aria-label',starred?'取消收藏':'收藏为难词');
+    $('word').textContent=w.word;$('ipa').textContent='/'+w.ipa+'/';
+    $('syllables').replaceChildren(...w.syllables.map((_,i)=>{
+      const step=P.syllable(w,i);
+      return tile(step,()=>{focus(i);player.play([step])});
+    }));
+    focus(0);
+    $('hints').replaceChildren();
+    for(const [label,value] of [['拼音辅助',w.hints.pinyin],['汉字谐音',w.hints.homophone],['中文意思',w.hints.meaning]]){
+      const line=el('div');line.append(el('small',label),el('span',value));$('hints').append(line);
+    }
+    $('hints').append(el('small','拼音和谐音只提示近似音，请按英文拍数读。'));
+    $('examples').replaceChildren(...w.examples.map((ex,i)=>{
+      const row=el('div',null,'row'),step={...ex,id:'example-'+i};
+      row.append(el('span',ex.text),button('听短语',()=>player.play([step]),step.id));
+      return row;
+    }));
+    $('tip').textContent=w.hints.note;$('tips').open=false;
+    hints();save();availability(false);
+  }
+  function restore(){
+    const id=state.lastWord||ids[store.legacy()]||ids[0];
+    const all=library();
+    const c=all.find(c=>c.id===state.course&&c.words.includes(id))||all.find(c=>c.words.includes(id))||all[0];
+    show(c,c.words.includes(id)?id:c.words[0]);
+  }
+  $('list').onchange=e=>show(course,e.target.value);
+  for(const [key,delta] of [['prev',-1],['next',1]])$(key).onclick=()=>{
+    const a=course.words;
+    show(course,a[(a.indexOf(w.id)+a.length+delta)%a.length]);
+    window.scrollTo(0,0);
+  };
+  $('star').onclick=()=>{
+    state.favorites=state.favorites.includes(w.id)?state.favorites.filter(id=>id!==w.id):[...state.favorites,w.id];
+    restore();
+  };
+  $('whole').onclick=()=>player.play([P.whole(w)]);
+  $('stop').onclick=()=>player.stop();
+  $('practice').onclick=()=>{
+    if(player.resume())return;
+    state.attempts[w.id]=(state.attempts[w.id]||0)+1;
+    counter();save();player.play(P.plan(w),true);
+  };
+  $('gap').onchange=e=>{state.gap=+e.target.value;save()};
+  $('level').onchange=e=>{state.level=+e.target.value;revealed=false;player.stop('已切换练习等级');hints();save()};
+  $('reveal').onclick=()=>{revealed=true;hints()};
+  $('export').onclick=()=>{
+    const link=el('a');link.download='kaikou-progress.json';
+    link.href=URL.createObjectURL(new Blob([JSON.stringify(state,null,2)],{type:'application/json'}));
+    document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(link.href),30000);
+  };
+  $('import').onclick=()=>$('file').click();
+  $('file').onchange=async e=>{
+    const file=e.target.files[0];if(!file)return;
+    try{
+      if(file.size>2000000)throw Error();
+      const data=Progress.parse(JSON.parse(await file.text()));
+      state=data;restore();$('result').textContent='已导入学习进度';
+    }catch{$('result').textContent='导入失败，请选择有效的开口读进度 JSON。'}
+    e.target.value='';
+  };
+  function paths(){
+    const clips=new Set();
+    for(const id of course.words){
+      const item=words.get(id);
+      clips.add(item.audio);item.examples.forEach(ex=>clips.add(ex.audio));
+      for(const s of item.syllables){
+        s.units.forEach(u=>clips.add(u.audio));
+        Object.values(s.blends).forEach(k=>clips.add(k));
+      }
+    }
+    return [...clips].map(key=>'assets/'+index.get(key).file);
+  }
+  function availability(download){
+    const badge=$('badge'),btn=$('download'),info=$('downloadInfo');
+    badge.textContent=bundle?'单文件 · 可离线':navigator.onLine?'在线':'离线';
+    if(!worker)return;
+    const req=++requestId, list=paths(),channel=new MessageChannel();
+    btn.disabled=download;info.textContent=download?'准备下载…':'检查本课缓存…';
+    const timer=setTimeout(()=>finish('下载超时，请重试'),90000);
+    function finish(msg){
+      clearTimeout(timer);channel.port1.close();
+      if(req===requestId){btn.disabled=false;info.textContent=msg}
+    }
+    channel.port1.onmessage=({data})=>{
+      if(req!==requestId||data.error)return finish('下载未完成，请检查网络和存储空间。');
+      if(data.done){
+        const ready=data.count===list.length;
+        finish(course.title+' · '+data.count+' / '+list.length+' 段已保存');
+        btn.textContent=ready?'重新检查本课':'下载本课音频';
+        if(ready)badge.textContent='本课可离线';
+      }else info.textContent='正在下载 '+data.count+' / '+list.length;
+    };
+    try{worker.postMessage({paths:list,download},[channel.port2])}
+    catch{finish('当前环境无法缓存课程');$('offline').hidden=true}
+  }
+  async function enableOffline(){
+    if(bundle||window.self!==window.top||!window.isSecureContext||
+      /(^|\.)chatgpt\.site$/i.test(location.hostname)||/; wv\)|ChatGPT\//i.test(navigator.userAgent)||
+      (window.webkit?.messageHandlers && !navigator.standalone && !/Safari\//.test(navigator.userAgent))||
+      !('serviceWorker' in navigator)||
+      !('caches' in window)||!window.MessageChannel)return;
+    await caches.keys();
+    await navigator.serviceWorker.register(new URL('./sw.js',document.baseURI),{scope:'./'});
+    worker=(await navigator.serviceWorker.ready).active;
+    if(!worker)return;
+    $('offline').hidden=false;$('download').onclick=()=>availability(true);availability(false);
+  }
+  $('app').hidden=false;$('loading').hidden=true;restore();
+  for(const event of ['online','offline'])window.addEventListener(event,()=>availability(false));
+  enableOffline().catch(()=>{$('offline').hidden=true});
+})().catch(e=>{
+  document.getElementById('loading').hidden=false;
+  document.getElementById('loading').textContent='无法载入课程，请检查网络或离线包。'+e.message;
+});

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.chat",
+  "word": "Chat",
+  "locale": "en-US",
+  "ipa": "tʃæt",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Chat",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "Ch",
+          "ipa": "tʃ",
+          "audio": "phone.ch",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "æ",
+          "audio": "phone.ae",
+          "silent": []
+        },
+        {
+          "letters": "t",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ch",
+        "0:2": "blend.ch-ae",
+        "0:3": "syllable.chat",
+        "1:3": "blend.ae-t",
+        "2:3": "phone.t"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.chat",
+  "hints": {
+    "pinyin": "chāi tè",
+    "homophone": "拆特",
+    "meaning": "聊天",
+    "note": "/æ/ 张口靠前，保持一个元音，别滑成 /aɪ/。"
+  },
+  "examples": [
+    {
+      "text": "New chat",
+      "audio": "phrase.new-chat"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.search",
+  "word": "Search",
+  "locale": "en-US",
+  "ipa": "sɝtʃ",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Search",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "S",
+          "ipa": "s",
+          "audio": "phone.s",
+          "silent": []
+        },
+        {
+          "letters": "ear",
+          "ipa": "ɝ",
+          "audio": "phone.er",
+          "silent": []
+        },
+        {
+          "letters": "ch",
+          "ipa": "tʃ",
+          "audio": "phone.ch",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.s",
+        "0:2": "blend.s-er",
+        "0:3": "syllable.search",
+        "1:3": "blend.er-ch",
+        "2:3": "phone.ch"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.search",
+  "hints": {
+    "pinyin": "sè chī",
+    "homophone": "瑟吃",
+    "meaning": "搜索",
+    "note": "收尾 /tʃ/ 只擦出气，不要读出完整的“吃”。"
+  },
+  "examples": [
+    {
+      "text": "Search Drive",
+      "audio": "phrase.search-drive"
+    }
+  ]
+}

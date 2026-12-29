@@ -1,0 +1,12 @@
+{
+  "id": "chatgpt",
+  "title": "ChatGPT",
+  "revision": 1,
+  "words": [
+    "en-us.chat",
+    "en-us.model",
+    "en-us.memory",
+    "en-us.voice",
+    "en-us.share"
+  ]
+}

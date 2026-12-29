@@ -1,0 +1,12 @@
+{
+  "id": "antigravity",
+  "title": "Antigravity",
+  "revision": 1,
+  "words": [
+    "en-us.agent",
+    "en-us.file",
+    "en-us.terminal",
+    "en-us.workspace",
+    "en-us.browser"
+  ]
+}

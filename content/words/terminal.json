@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.terminal",
+  "word": "Terminal",
+  "locale": "en-US",
+  "ipa": "ˈtɝ.mɪ.nəl",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Ter",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "T",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        },
+        {
+          "letters": "er",
+          "ipa": "ɝ",
+          "audio": "phone.er",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.t",
+        "0:2": "syllable.ter",
+        "1:2": "phone.er"
+      },
+      "note": ""
+    },
+    {
+      "text": "mi",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "m",
+          "ipa": "m",
+          "audio": "phone.m",
+          "silent": []
+        },
+        {
+          "letters": "i",
+          "ipa": "ɪ",
+          "audio": "phone.ih",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.m",
+        "0:2": "syllable.mi",
+        "1:2": "phone.ih"
+      },
+      "note": ""
+    },
+    {
+      "text": "nal",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        },
+        {
+          "letters": "l",
+          "ipa": "l",
+          "audio": "phone.l",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.n",
+        "0:2": "blend.n-ax",
+        "0:3": "syllable.nal",
+        "1:3": "syllable.el",
+        "2:3": "phone.l"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.terminal",
+  "hints": {
+    "pinyin": "tè ér mǐ ne ěr",
+    "homophone": "特儿 米 呢尔",
+    "meaning": "终端",
+    "note": "第一拍重读，后两拍轻快带过。末尾 /l/ 不读卷舌音。"
+  },
+  "examples": [
+    {
+      "text": "Open terminal",
+      "audio": "phrase.open-terminal"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "google",
+  "title": "Google",
+  "revision": 1,
+  "words": [
+    "en-us.search",
+    "en-us.account",
+    "en-us.drive",
+    "en-us.download",
+    "en-us.upload"
+  ]
+}

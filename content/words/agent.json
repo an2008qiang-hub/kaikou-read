@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.agent",
+  "word": "Agent",
+  "locale": "en-US",
+  "ipa": "ˈeɪ.dʒənt",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "A",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "A",
+          "ipa": "eɪ",
+          "audio": "phone.ey",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ey"
+      },
+      "note": ""
+    },
+    {
+      "text": "gent",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "g",
+          "ipa": "dʒ",
+          "audio": "phone.jh",
+          "silent": []
+        },
+        {
+          "letters": "e",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        },
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        },
+        {
+          "letters": "t",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.jh",
+        "0:2": "blend.jh-ax",
+        "0:3": "blend.jh-ax-n",
+        "0:4": "syllable.gent",
+        "1:4": "blend.ax-n-t",
+        "2:4": "blend.n-t"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.agent",
+  "hints": {
+    "pinyin": "ēi zhēn tè",
+    "homophone": "诶 真特",
+    "meaning": "智能体",
+    "note": "开头的 /eɪ/ 自成一拍，第二拍轻读，/dʒ/ 是一个音。"
+  },
+  "examples": [
+    {
+      "text": "Agent mode",
+      "audio": "phrase.agent-mode"
+    }
+  ]
+}

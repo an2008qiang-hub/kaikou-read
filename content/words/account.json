@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.account",
+  "word": "Account",
+  "locale": "en-US",
+  "ipa": "əˈkaʊnt",
+  "stress": 1,
+  "syllables": [
+    {
+      "text": "A",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "A",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ax"
+      },
+      "note": "cc 一起读 /k/，所以这里按声音分成 A · ccount。"
+    },
+    {
+      "text": "ccount",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "cc",
+          "ipa": "k",
+          "audio": "phone.k",
+          "silent": []
+        },
+        {
+          "letters": "ou",
+          "ipa": "aʊ",
+          "audio": "phone.aw",
+          "silent": []
+        },
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        },
+        {
+          "letters": "t",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.k",
+        "0:2": "blend.k-aw",
+        "0:3": "blend.k-aw-n",
+        "0:4": "syllable.ccount",
+        "1:4": "blend.aw-n-t",
+        "2:4": "blend.n-t"
+      },
+      "note": "cc 在这里合读 /k/。"
+    }
+  ],
+  "audio": "word.account",
+  "hints": {
+    "pinyin": "e kǎo ēn tè",
+    "homophone": "呃 考恩特",
+    "meaning": "账号",
+    "note": "前一拍很轻，重读 count，/nt/ 连着收住。"
+  },
+  "examples": [
+    {
+      "text": "Google Account",
+      "audio": "phrase.google-account"
+    }
+  ]
+}

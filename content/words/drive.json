@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.drive",
+  "word": "Drive",
+  "locale": "en-US",
+  "ipa": "draɪv",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Drive",
+      "vowelIndex": 2,
+      "units": [
+        {
+          "letters": "D",
+          "ipa": "d",
+          "audio": "phone.d",
+          "silent": []
+        },
+        {
+          "letters": "r",
+          "ipa": "r",
+          "audio": "phone.r",
+          "silent": []
+        },
+        {
+          "letters": "i",
+          "ipa": "aɪ",
+          "audio": "phone.ay",
+          "silent": []
+        },
+        {
+          "letters": "ve",
+          "ipa": "v",
+          "audio": "phone.v",
+          "silent": [
+            1
+          ]
+        }
+      ],
+      "blends": {
+        "0:1": "phone.d",
+        "0:2": "blend.d-r",
+        "0:3": "blend.d-r-ay",
+        "0:4": "syllable.drive",
+        "2:4": "blend.ay-v",
+        "3:4": "phone.v"
+      },
+      "note": "浅色的词尾 e 不单独发音，它和前面的元音字母一起提示读音。"
+    }
+  ],
+  "audio": "word.drive",
+  "hints": {
+    "pinyin": "dé lài fū",
+    "homophone": "德赖夫",
+    "meaning": "云端硬盘",
+    "note": "/dr/ 中间不加元音。末尾上牙轻触下唇，发有振动的 /v/。"
+  },
+  "examples": [
+    {
+      "text": "Google Drive",
+      "audio": "phrase.google-drive"
+    }
+  ]
+}

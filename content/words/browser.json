@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.browser",
+  "word": "Browser",
+  "locale": "en-US",
+  "ipa": "ˈbraʊ.zɚ",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Brow",
+      "vowelIndex": 2,
+      "units": [
+        {
+          "letters": "B",
+          "ipa": "b",
+          "audio": "phone.b",
+          "silent": []
+        },
+        {
+          "letters": "r",
+          "ipa": "r",
+          "audio": "phone.r",
+          "silent": []
+        },
+        {
+          "letters": "ow",
+          "ipa": "aʊ",
+          "audio": "phone.aw",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.b",
+        "0:2": "blend.b-r",
+        "0:3": "syllable.brow",
+        "2:3": "phone.aw"
+      },
+      "note": ""
+    },
+    {
+      "text": "ser",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "s",
+          "ipa": "z",
+          "audio": "phone.z",
+          "silent": []
+        },
+        {
+          "letters": "er",
+          "ipa": "ɚ",
+          "audio": "phone.er",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.z",
+        "0:2": "syllable.ser",
+        "1:2": "phone.er"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.browser",
+  "hints": {
+    "pinyin": "bù ráo zé ér",
+    "homophone": "布饶 泽儿",
+    "meaning": "浏览器",
+    "note": "/br/ 紧连，第二拍的 s 发有振动的 /z/。"
+  },
+  "examples": [
+    {
+      "text": "Open browser",
+      "audio": "phrase.open-browser"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.cloud",
+  "word": "Cloud",
+  "locale": "en-US",
+  "ipa": "klaʊd",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Cloud",
+      "vowelIndex": 2,
+      "units": [
+        {
+          "letters": "C",
+          "ipa": "k",
+          "audio": "phone.k",
+          "silent": []
+        },
+        {
+          "letters": "l",
+          "ipa": "l",
+          "audio": "phone.l",
+          "silent": []
+        },
+        {
+          "letters": "ou",
+          "ipa": "aʊ",
+          "audio": "phone.aw",
+          "silent": []
+        },
+        {
+          "letters": "d",
+          "ipa": "d",
+          "audio": "phone.d",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.k",
+        "0:2": "blend.k-l",
+        "0:3": "blend.k-l-aw",
+        "0:4": "syllable.cloud",
+        "2:4": "blend.aw-d",
+        "3:4": "phone.d"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.cloud",
+  "hints": {
+    "pinyin": "kè láo dé",
+    "homophone": "克劳德",
+    "meaning": "云端",
+    "note": "/kl/ 连在一起，滑过 /aʊ/，最后收在 /d/。"
+  },
+  "examples": [
+    {
+      "text": "Codex Cloud",
+      "audio": "phrase.codex-cloud"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN" data-player="v9">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#116551">
+<title>开口读 · 英语拼读</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./assets/icons/icon.svg">
+<link rel="apple-touch-icon" href="./assets/icons/icon-192.png">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<main>
+<header><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>开口读</div><small id="badge">美式英语</small></header>
+<div id="loading" role="status">正在准备课程…</div>
+<div id="app" hidden>
+<nav id="tabs" aria-label="选择课程"></nav>
+<div id="names" aria-label="本课单词"></div>
+<div class="row"><select id="list" aria-label="选择单词"></select>
+<select id="level" aria-label="辅助等级"><option value="1">一级 · 辅助识读</option><option value="2">二级 · 独立拼读</option><option value="3">三级 · 自主识读</option></select></div>
+<article>
+<div class="row"><small id="position"></small><button id="star" aria-label="收藏为难词">☆</button></div>
+<h1 id="word" lang="en"></h1>
+<div id="ipa" class="ipa"></div>
+<button id="reveal" class="reveal" hidden>揭示读音与提示</button>
+<div class="row controls"><button id="practice" class="primary">▶ 开始跟读</button><button id="whole">听整词</button><button id="stop">停止</button></div>
+<div id="status" role="status"></div>
+<div id="study">
+<h2>音节 <small>点选一拍，单独听音</small></h2>
+<div id="syllables" class="blocks"></div>
+<p id="note"></p>
+<div id="methods"></div>
+<p class="explain">绿色标出元音所在的块。② 向后拼，③ 向前拼。点字母块可单听。</p>
+</div>
+<div id="hints"></div>
+<div id="examples"></div>
+<details id="tips"><summary>这个词怎么连起来？</summary><p id="tip"></p></details>
+</article>
+<div class="row settings"><label><input id="loop" type="checkbox"> 循环跟读</label><label>自己读 <select id="gap"><option value="2">2 秒</option><option value="4" selected>4 秒</option><option value="6">6 秒</option></select></label></div>
+<details><summary>课程下载与学习记录</summary>
+<div id="offline" hidden><button id="download">下载本课音频</button><small id="downloadInfo" role="status"></small></div>
+<p id="storage"></p>
+<div class="row"><button id="export">导出进度</button><button id="import">导入进度</button></div>
+<input hidden type="file" id="file" accept=".json,application/json">
+<p id="result" role="status"></p>
+</details>
+<p class="explain">跟读会跳过重复的拆法，逐步拼合后听整词。倒计时内自己读一遍，再听示范。部分塞音很短，可结合整拍练习。</p>
+<footer class="row"><button id="prev">← 上一个</button><button class="primary" id="next">下一个 →</button></footer>
+</div>
+</main>
+<script src="./phonics.js"></script>
+<script src="./player.js"></script>
+<script src="./progress.js"></script>
+<script src="./app.js"></script>
+</body></html>

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.upload",
+  "word": "Upload",
+  "locale": "en-US",
+  "ipa": "ˈʌp.loʊd",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Up",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "U",
+          "ipa": "ʌ",
+          "audio": "phone.ah",
+          "silent": []
+        },
+        {
+          "letters": "p",
+          "ipa": "p",
+          "audio": "phone.p",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ah",
+        "0:2": "syllable.up",
+        "1:2": "phone.p"
+      },
+      "note": ""
+    },
+    {
+      "text": "load",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "l",
+          "ipa": "l",
+          "audio": "phone.l",
+          "silent": []
+        },
+        {
+          "letters": "oa",
+          "ipa": "oʊ",
+          "audio": "phone.ow",
+          "silent": []
+        },
+        {
+          "letters": "d",
+          "ipa": "d",
+          "audio": "phone.d",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.l",
+        "0:2": "blend.l-ow",
+        "0:3": "syllable.load",
+        "1:3": "blend.ow-d",
+        "2:3": "phone.d"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.upload",
+  "hints": {
+    "pinyin": "ā pǔ lóu dé",
+    "homophone": "阿普 楼德",
+    "meaning": "上传",
+    "note": "第一拍合唇停在 /p/，接下来的 load 和 Download 相同。"
+  },
+  "examples": [
+    {
+      "text": "Upload files",
+      "audio": "phrase.upload-files"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.download",
+  "word": "Download",
+  "locale": "en-US",
+  "ipa": "ˈdaʊn.loʊd",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Down",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "D",
+          "ipa": "d",
+          "audio": "phone.d",
+          "silent": []
+        },
+        {
+          "letters": "ow",
+          "ipa": "aʊ",
+          "audio": "phone.aw",
+          "silent": []
+        },
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.d",
+        "0:2": "blend.d-aw",
+        "0:3": "syllable.down",
+        "1:3": "blend.aw-n",
+        "2:3": "phone.n"
+      },
+      "note": ""
+    },
+    {
+      "text": "load",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "l",
+          "ipa": "l",
+          "audio": "phone.l",
+          "silent": []
+        },
+        {
+          "letters": "oa",
+          "ipa": "oʊ",
+          "audio": "phone.ow",
+          "silent": []
+        },
+        {
+          "letters": "d",
+          "ipa": "d",
+          "audio": "phone.d",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.l",
+        "0:2": "blend.l-ow",
+        "0:3": "syllable.load",
+        "1:3": "blend.ow-d",
+        "2:3": "phone.d"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.download",
+  "hints": {
+    "pinyin": "dāng lóu dé",
+    "homophone": "当 楼德",
+    "meaning": "下载",
+    "note": "第一拍收在 /n/，第二拍滑过 /oʊ/，结尾不加元音。"
+  },
+  "examples": [
+    {
+      "text": "Download file",
+      "audio": "phrase.download-file"
+    }
+  ]
+}

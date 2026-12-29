@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.task",
+  "word": "Task",
+  "locale": "en-US",
+  "ipa": "tæsk",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Task",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "T",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "æ",
+          "audio": "phone.ae",
+          "silent": []
+        },
+        {
+          "letters": "s",
+          "ipa": "s",
+          "audio": "phone.s",
+          "silent": []
+        },
+        {
+          "letters": "k",
+          "ipa": "k",
+          "audio": "phone.k",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.t",
+        "0:2": "blend.t-ae",
+        "0:3": "blend.t-ae-s",
+        "0:4": "syllable.task",
+        "1:4": "blend.ae-s-k",
+        "2:4": "blend.s-k"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.task",
+  "hints": {
+    "pinyin": "tǎ sī kè",
+    "homophone": "塔斯克",
+    "meaning": "任务",
+    "note": "张口发 /æ/，/s/ 和 /k/ 连起来，不多加一拍。"
+  },
+  "examples": [
+    {
+      "text": "New task",
+      "audio": "phrase.new-task"
+    }
+  ]
+}

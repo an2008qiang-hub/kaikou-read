@@ -1,0 +1,12 @@
+{
+  "id": "codex",
+  "title": "Codex",
+  "revision": 1,
+  "words": [
+    "en-us.code",
+    "en-us.task",
+    "en-us.review",
+    "en-us.run",
+    "en-us.cloud"
+  ]
+}

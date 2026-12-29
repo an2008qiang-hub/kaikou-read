@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.memory",
+  "word": "Memory",
+  "locale": "en-US",
+  "ipa": "ˈmɛm.ə.ri",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Mem",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "M",
+          "ipa": "m",
+          "audio": "phone.m",
+          "silent": []
+        },
+        {
+          "letters": "e",
+          "ipa": "ɛ",
+          "audio": "phone.eh",
+          "silent": []
+        },
+        {
+          "letters": "m",
+          "ipa": "m",
+          "audio": "phone.m",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.m",
+        "0:2": "blend.m-eh",
+        "0:3": "syllable.mem",
+        "1:3": "blend.eh-m",
+        "2:3": "phone.m"
+      },
+      "note": ""
+    },
+    {
+      "text": "o",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "o",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ax"
+      },
+      "note": ""
+    },
+    {
+      "text": "ry",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "r",
+          "ipa": "r",
+          "audio": "phone.r",
+          "silent": []
+        },
+        {
+          "letters": "y",
+          "ipa": "i",
+          "audio": "phone.iy",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.r",
+        "0:2": "syllable.ry",
+        "1:2": "phone.iy"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.memory",
+  "hints": {
+    "pinyin": "mài mǔ e ruì",
+    "homophone": "麦姆 呃 瑞",
+    "meaning": "记忆",
+    "note": "重读第一拍，中间 /ə/ 很轻，最后从 /r/ 滑向 /i/。"
+  },
+  "examples": [
+    {
+      "text": "Manage memory",
+      "audio": "phrase.manage-memory"
+    }
+  ]
+}

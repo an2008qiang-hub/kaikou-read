@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.file",
+  "word": "File",
+  "locale": "en-US",
+  "ipa": "faɪl",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "File",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "F",
+          "ipa": "f",
+          "audio": "phone.f",
+          "silent": []
+        },
+        {
+          "letters": "i",
+          "ipa": "aɪ",
+          "audio": "phone.ay",
+          "silent": []
+        },
+        {
+          "letters": "le",
+          "ipa": "l",
+          "audio": "phone.l",
+          "silent": [
+            1
+          ]
+        }
+      ],
+      "blends": {
+        "0:1": "phone.f",
+        "0:2": "blend.f-ay",
+        "0:3": "syllable.file",
+        "1:3": "blend.ay-l",
+        "2:3": "phone.l"
+      },
+      "note": "浅色的词尾 e 不单独发音，它和前面的元音字母一起提示读音。"
+    }
+  ],
+  "audio": "word.file",
+  "hints": {
+    "pinyin": "fǎ ěr",
+    "homophone": "法尔",
+    "meaning": "文件",
+    "note": "/aɪ/ 是滑动的一个音，最后舌尖抵上齿龈发 /l/。"
+  },
+  "examples": [
+    {
+      "text": "Open file",
+      "audio": "phrase.open-file"
+    }
+  ]
+}

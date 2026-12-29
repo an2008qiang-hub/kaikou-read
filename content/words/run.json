@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.run",
+  "word": "Run",
+  "locale": "en-US",
+  "ipa": "rʌn",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Run",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "R",
+          "ipa": "r",
+          "audio": "phone.r",
+          "silent": []
+        },
+        {
+          "letters": "u",
+          "ipa": "ʌ",
+          "audio": "phone.ah",
+          "silent": []
+        },
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.r",
+        "0:2": "blend.r-ah",
+        "0:3": "syllable.run",
+        "1:3": "blend.ah-n",
+        "2:3": "phone.n"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.run",
+  "hints": {
+    "pinyin": "rán",
+    "homophone": "然",
+    "meaning": "运行",
+    "note": "舌头先稍后收发 /r/，再放松发 /ʌ/，最后用鼻音收尾。"
+  },
+  "examples": [
+    {
+      "text": "Run tests",
+      "audio": "phrase.run-tests"
+    }
+  ]
+}

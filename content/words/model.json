@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.model",
+  "word": "Model",
+  "locale": "en-US",
+  "ipa": "ˈmɑd.əl",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Mod",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "M",
+          "ipa": "m",
+          "audio": "phone.m",
+          "silent": []
+        },
+        {
+          "letters": "o",
+          "ipa": "ɑ",
+          "audio": "phone.aa",
+          "silent": []
+        },
+        {
+          "letters": "d",
+          "ipa": "d",
+          "audio": "phone.d",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.m",
+        "0:2": "blend.m-aa",
+        "0:3": "syllable.mod",
+        "1:3": "blend.aa-d",
+        "2:3": "phone.d"
+      },
+      "note": ""
+    },
+    {
+      "text": "el",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "e",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        },
+        {
+          "letters": "l",
+          "ipa": "l",
+          "audio": "phone.l",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ax",
+        "0:2": "syllable.el",
+        "1:2": "phone.l"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.model",
+  "hints": {
+    "pinyin": "mǎ dé e ěr",
+    "homophone": "马德 呃尔",
+    "meaning": "模型",
+    "note": "第一拍嘴张开，第二拍轻读，最后 /l/ 舌尖抵上齿龈。"
+  },
+  "examples": [
+    {
+      "text": "Select model",
+      "audio": "phrase.select-model"
+    }
+  ]
+}
