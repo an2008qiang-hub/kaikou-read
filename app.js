@@ -4,6 +4,7 @@
   const bundle=window.KAIKOU_BUNDLE;
   const json=async path=>{
     if(bundle)return bundle[path];
+    if(window.LESSON_DATA)return window.LESSON_DATA[path];
     const response=await fetch(new URL('./'+path,document.baseURI));
     if(!response.ok)throw Error('缺少课程文件 '+path);
     return response.json();
@@ -209,7 +210,7 @@
   $('closePhrases').onclick=()=>$('phrases').close();
   $('phrases').onclose=()=>player.stop('');
   function restore(){
-    const requested=new URLSearchParams(location.search).get('lesson');
+    const requested=new URLSearchParams(location.search).get('lesson')||(location.pathname.endsWith('/new-131.html')?'google-ai':'');
     const target=courses.find(x=>x.id===requested);
     if(target){history.replaceState(null,'',location.pathname);return show(target,target.words[0])}
     const id=state.lastWord||ids[store.legacy()]||ids[0];
@@ -295,6 +296,8 @@
     if(!worker)return;
     $('offline').hidden=false;$('download').onclick=()=>availability(true);availability(false);
   }
+  $('newLesson').onclick=()=>{const item=courses.find(c=>c.id==='google-ai');show(item,item.words[0])};
+  $('newLesson').textContent='新词 · Gemini / Veo  →    '+courses.length+' 课 · '+words.size+' 词';
   $('app').hidden=false;$('loading').hidden=true;restore();
   for(const event of ['online','offline'])window.addEventListener(event,()=>availability(false));
   enableOffline().catch(()=>{$('offline').hidden=true});
