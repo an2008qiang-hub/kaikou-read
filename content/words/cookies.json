@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.cookies",
+  "word": "Cookies",
+  "locale": "en-US",
+  "ipa": "ˈkʊ.kiz",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Coo",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "C",
+          "ipa": "k",
+          "audio": "phone.k",
+          "silent": []
+        },
+        {
+          "letters": "oo",
+          "ipa": "ʊ",
+          "audio": "phone.us-ca8a",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.k",
+        "0:2": "syllable.us-6bca8a",
+        "1:2": "phone.us-ca8a"
+      },
+      "note": ""
+    },
+    {
+      "text": "kies",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "k",
+          "ipa": "k",
+          "audio": "phone.k",
+          "silent": []
+        },
+        {
+          "letters": "i",
+          "ipa": "i",
+          "audio": "phone.iy",
+          "silent": []
+        },
+        {
+          "letters": "es",
+          "ipa": "z",
+          "audio": "phone.z",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.k",
+        "0:2": "blend.us-6b69",
+        "0:3": "syllable.us-6b697a",
+        "1:3": "blend.us-697a",
+        "2:3": "phone.z"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.cookies",
+  "hints": {
+    "pinyin": "kù jī zī",
+    "homophone": "库基兹",
+    "meaning": "网站存储的小段数据",
+    "note": "重音在第1个音节。"
+  },
+  "examples": [
+    {
+      "text": "Third-party Cookies",
+      "audio": "phrase.third-party-cookies"
+    }
+  ]
+}

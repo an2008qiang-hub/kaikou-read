@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.advanced",
+  "word": "Advanced",
+  "locale": "en-US",
+  "ipa": "ədˈvænst",
+  "stress": 1,
+  "syllables": [
+    {
+      "text": "Ad",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "A",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        },
+        {
+          "letters": "d",
+          "ipa": "d",
+          "audio": "phone.d",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ax",
+        "0:2": "syllable.us-c99964",
+        "1:2": "phone.d"
+      },
+      "note": ""
+    },
+    {
+      "text": "vanced",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "v",
+          "ipa": "v",
+          "audio": "phone.v",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "æ",
+          "audio": "phone.ae",
+          "silent": []
+        },
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        },
+        {
+          "letters": "c",
+          "ipa": "s",
+          "audio": "phone.s",
+          "silent": []
+        },
+        {
+          "letters": "ed",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.v",
+        "0:2": "blend.us-76c3a6",
+        "0:3": "blend.us-76c3a66e",
+        "0:4": "blend.us-76c3a66e73",
+        "0:5": "syllable.us-76c3a66e7374",
+        "1:5": "blend.us-c3a66e7374",
+        "2:5": "blend.us-6e7374"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.advanced",
+  "hints": {
+    "pinyin": "è dé wàn sī tè",
+    "homophone": "呃德万斯特",
+    "meaning": "高级",
+    "note": "重音在第2个音节。"
+  },
+  "examples": [
+    {
+      "text": "Advanced Settings",
+      "audio": "phrase.advanced-settings"
+    }
+  ]
+}

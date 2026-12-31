@@ -71,3 +71,15 @@ footer{position:sticky;bottom:0;background:var(--paper);padding:9px 0 calc(10px 
 #status{min-height:30px;padding:5px}
 #status:empty{min-height:12px}
 #hints .meaning{font-weight:600}
+
+.directory{margin-top:12px}
+#courses{min-width:0;flex:1;background:white;border:1px solid var(--line)}
+#showPhrases{background:var(--green);color:white}
+#phrases{width:min(94%,480px);max-height:80dvh;border:0;border-radius:20px;color:var(--ink);padding:0 15px 15px}
+#phrases::backdrop{background:#173e3680}
+#phrases .row{position:sticky;top:0;background:white;padding:10px 0}
+#phraseList button{width:100%;display:grid;grid-template-columns:1fr auto;text-align:left;align-items:center;margin-top:6px;gap:3px 12px;padding:12px;font:600 18px Arial}
+#phraseList button span:last-child{grid-area:1/2/3/3;color:var(--green)}
+#phraseList small{font-weight:400}
+h1.long{font-size:clamp(28px,8vw,43px)}
+#tabs{margin-top:5px}

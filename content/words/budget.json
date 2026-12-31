@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.budget",
+  "word": "Budget",
+  "locale": "en-US",
+  "ipa": "ˈbʌ.dʒət",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Bu",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "B",
+          "ipa": "b",
+          "audio": "phone.b",
+          "silent": []
+        },
+        {
+          "letters": "u",
+          "ipa": "ʌ",
+          "audio": "phone.ah",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.b",
+        "0:2": "syllable.us-62ca8c",
+        "1:2": "phone.ah"
+      },
+      "note": ""
+    },
+    {
+      "text": "dget",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "dg",
+          "ipa": "dʒ",
+          "audio": "phone.jh",
+          "silent": []
+        },
+        {
+          "letters": "e",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        },
+        {
+          "letters": "t",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.jh",
+        "0:2": "blend.jh-ax",
+        "0:3": "syllable.us-64ca92c99974",
+        "1:3": "blend.us-c99974",
+        "2:3": "phone.t"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.budget",
+  "hints": {
+    "pinyin": "bā jié tè",
+    "homophone": "巴杰特",
+    "meaning": "预算",
+    "note": "重音在第1个音节。"
+  },
+  "examples": [
+    {
+      "text": "Thinking Budget",
+      "audio": "phrase.thinking-budget"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.bookmarks",
+  "word": "Bookmarks",
+  "locale": "en-US",
+  "ipa": "ˈbʊk.mɑɹks",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Book",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "B",
+          "ipa": "b",
+          "audio": "phone.b",
+          "silent": []
+        },
+        {
+          "letters": "oo",
+          "ipa": "ʊ",
+          "audio": "phone.us-ca8a",
+          "silent": []
+        },
+        {
+          "letters": "k",
+          "ipa": "k",
+          "audio": "phone.k",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.b",
+        "0:2": "blend.us-62ca8a",
+        "0:3": "syllable.us-62ca8a6b",
+        "1:3": "blend.us-ca8a6b",
+        "2:3": "phone.k"
+      },
+      "note": ""
+    },
+    {
+      "text": "marks",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "m",
+          "ipa": "m",
+          "audio": "phone.m",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "ɑ",
+          "audio": "phone.aa",
+          "silent": []
+        },
+        {
+          "letters": "r",
+          "ipa": "ɹ",
+          "audio": "phone.us-c9b9",
+          "silent": []
+        },
+        {
+          "letters": "k",
+          "ipa": "k",
+          "audio": "phone.k",
+          "silent": []
+        },
+        {
+          "letters": "s",
+          "ipa": "s",
+          "audio": "phone.s",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.m",
+        "0:2": "blend.m-aa",
+        "0:3": "blend.us-6dc991c9b9",
+        "0:4": "blend.us-6dc991c9b96b",
+        "0:5": "syllable.us-6dc991c9b96b73",
+        "1:5": "blend.us-c991c9b96b73",
+        "2:5": "blend.us-c9b96b73"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.bookmarks",
+  "hints": {
+    "pinyin": "bù kè mǎ kè sī",
+    "homophone": "布克马克斯",
+    "meaning": "书签",
+    "note": "重音在第1个音节。"
+  },
+  "examples": [
+    {
+      "text": "Bookmark This Tab",
+      "audio": "phrase.bookmark-this-tab"
+    }
+  ]
+}

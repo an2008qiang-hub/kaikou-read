@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.link",
+  "word": "Link",
+  "locale": "en-US",
+  "ipa": "lɪŋk",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Link",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "L",
+          "ipa": "l",
+          "audio": "phone.l",
+          "silent": []
+        },
+        {
+          "letters": "i",
+          "ipa": "ɪ",
+          "audio": "phone.ih",
+          "silent": []
+        },
+        {
+          "letters": "n",
+          "ipa": "ŋ",
+          "audio": "phone.us-c58b",
+          "silent": []
+        },
+        {
+          "letters": "k",
+          "ipa": "k",
+          "audio": "phone.k",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.l",
+        "0:2": "blend.us-6cc9aa",
+        "0:3": "blend.us-6cc9aac58b",
+        "0:4": "syllable.us-6cc9aac58b6b",
+        "1:4": "blend.us-c9aac58b6b",
+        "2:4": "blend.us-c58b6b"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.link",
+  "hints": {
+    "pinyin": "lín kè",
+    "homophone": "林克",
+    "meaning": "链接",
+    "note": "只有一个音节，收尾不要多加一拍。"
+  },
+  "examples": [
+    {
+      "text": "Open Link in New Tab",
+      "audio": "phrase.open-link-in-new-tab"
+    }
+  ]
+}

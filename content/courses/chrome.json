@@ -1,0 +1,19 @@
+{
+  "id": "chrome",
+  "title": "Chrome常用功能",
+  "revision": 1,
+  "words": [
+    "en-us.google",
+    "en-us.chrome",
+    "en-us.bookmarks",
+    "en-us.history",
+    "en-us.extensions",
+    "en-us.profile",
+    "en-us.sync",
+    "en-us.incognito",
+    "en-us.translate",
+    "en-us.zoom",
+    "en-us.print",
+    "en-us.save"
+  ]
+}

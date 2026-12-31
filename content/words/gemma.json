@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.gemma",
+  "word": "Gemma",
+  "locale": "en-US",
+  "ipa": "ˈdʒɛm.ə",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Gemm",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "G",
+          "ipa": "dʒ",
+          "audio": "phone.jh",
+          "silent": []
+        },
+        {
+          "letters": "e",
+          "ipa": "ɛ",
+          "audio": "phone.eh",
+          "silent": []
+        },
+        {
+          "letters": "mm",
+          "ipa": "m",
+          "audio": "phone.m",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.jh",
+        "0:2": "blend.us-64ca92c99b",
+        "0:3": "syllable.us-64ca92c99b6d",
+        "1:3": "blend.eh-m",
+        "2:3": "phone.m"
+      },
+      "note": ""
+    },
+    {
+      "text": "a",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "a",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ax"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.gemma",
+  "hints": {
+    "pinyin": "jié mǎ",
+    "homophone": "杰玛",
+    "meaning": "开放权重模型系列",
+    "note": "重音在第1个音节。"
+  },
+  "examples": []
+}

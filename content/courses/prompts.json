@@ -1,0 +1,20 @@
+{
+  "id": "prompts",
+  "title": "AI对话",
+  "revision": 1,
+  "words": [
+    "en-us.prompt",
+    "en-us.generate",
+    "en-us.response",
+    "en-us.thinking",
+    "en-us.context",
+    "en-us.attach",
+    "en-us.copy",
+    "en-us.edit",
+    "en-us.retry",
+    "en-us.continue",
+    "en-us.stop",
+    "en-us.send",
+    "en-us.conversation"
+  ]
+}

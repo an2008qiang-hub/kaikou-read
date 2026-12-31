@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.confirm",
+  "word": "Confirm",
+  "locale": "en-US",
+  "ipa": "kənˈfɝm",
+  "stress": 1,
+  "syllables": [
+    {
+      "text": "Con",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "C",
+          "ipa": "k",
+          "audio": "phone.k",
+          "silent": []
+        },
+        {
+          "letters": "o",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        },
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.k",
+        "0:2": "blend.us-6bc999",
+        "0:3": "syllable.us-6bc9996e",
+        "1:3": "blend.us-c9996e",
+        "2:3": "phone.n"
+      },
+      "note": ""
+    },
+    {
+      "text": "firm",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "f",
+          "ipa": "f",
+          "audio": "phone.f",
+          "silent": []
+        },
+        {
+          "letters": "ir",
+          "ipa": "ɝ",
+          "audio": "phone.us-c99d",
+          "silent": []
+        },
+        {
+          "letters": "m",
+          "ipa": "m",
+          "audio": "phone.m",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.f",
+        "0:2": "blend.us-66c99d",
+        "0:3": "syllable.us-66c99d6d",
+        "1:3": "blend.us-c99d6d",
+        "2:3": "phone.m"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.confirm",
+  "hints": {
+    "pinyin": "kěn fú mǔ",
+    "homophone": "肯弗姆",
+    "meaning": "确认",
+    "note": "重音在第2个音节。"
+  },
+  "examples": []
+}

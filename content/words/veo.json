@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.veo",
+  "word": "Veo",
+  "locale": "en-US",
+  "ipa": "ˈvi.oʊ",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Ve",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "V",
+          "ipa": "v",
+          "audio": "phone.v",
+          "silent": []
+        },
+        {
+          "letters": "e",
+          "ipa": "i",
+          "audio": "phone.iy",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.v",
+        "0:2": "syllable.us-7669",
+        "1:2": "phone.iy"
+      },
+      "note": ""
+    },
+    {
+      "text": "o",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "o",
+          "ipa": "oʊ",
+          "audio": "phone.ow",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ow"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.veo",
+  "hints": {
+    "pinyin": "wéi ōu",
+    "homophone": "维欧",
+    "meaning": "视频生成模型",
+    "note": "重音在第1个音节。"
+  },
+  "examples": []
+}

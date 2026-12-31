@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.save",
+  "word": "Save",
+  "locale": "en-US",
+  "ipa": "seɪv",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Save",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "S",
+          "ipa": "s",
+          "audio": "phone.s",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "eɪ",
+          "audio": "phone.ey",
+          "silent": []
+        },
+        {
+          "letters": "ve",
+          "ipa": "v",
+          "audio": "phone.v",
+          "silent": [
+            1
+          ]
+        }
+      ],
+      "blends": {
+        "0:1": "phone.s",
+        "0:2": "blend.us-7365c9aa",
+        "0:3": "syllable.us-7365c9aa76",
+        "1:3": "blend.us-65c9aa76",
+        "2:3": "phone.v"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.save",
+  "hints": {
+    "pinyin": "sāi fū",
+    "homophone": "塞夫",
+    "meaning": "保存",
+    "note": "只有一个音节，收尾不要多加一拍。"
+  },
+  "examples": [
+    {
+      "text": "Save As",
+      "audio": "phrase.save-as"
+    }
+  ]
+}

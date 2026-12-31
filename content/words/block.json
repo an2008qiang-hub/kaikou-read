@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.block",
+  "word": "Block",
+  "locale": "en-US",
+  "ipa": "blɑk",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Block",
+      "vowelIndex": 2,
+      "units": [
+        {
+          "letters": "B",
+          "ipa": "b",
+          "audio": "phone.b",
+          "silent": []
+        },
+        {
+          "letters": "l",
+          "ipa": "l",
+          "audio": "phone.l",
+          "silent": []
+        },
+        {
+          "letters": "o",
+          "ipa": "ɑ",
+          "audio": "phone.aa",
+          "silent": []
+        },
+        {
+          "letters": "ck",
+          "ipa": "k",
+          "audio": "phone.k",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.b",
+        "0:2": "blend.us-626c",
+        "0:3": "blend.us-626cc991",
+        "0:4": "syllable.us-626cc9916b",
+        "2:4": "blend.us-c9916b",
+        "3:4": "phone.k"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.block",
+  "hints": {
+    "pinyin": "bù lā kè",
+    "homophone": "布拉克",
+    "meaning": "屏蔽",
+    "note": "只有一个音节，收尾不要多加一拍。"
+  },
+  "examples": []
+}

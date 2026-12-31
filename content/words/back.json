@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.back",
+  "word": "Back",
+  "locale": "en-US",
+  "ipa": "bæk",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Back",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "B",
+          "ipa": "b",
+          "audio": "phone.b",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "æ",
+          "audio": "phone.ae",
+          "silent": []
+        },
+        {
+          "letters": "ck",
+          "ipa": "k",
+          "audio": "phone.k",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.b",
+        "0:2": "blend.us-62c3a6",
+        "0:3": "syllable.us-62c3a66b",
+        "1:3": "blend.us-c3a66b",
+        "2:3": "phone.k"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.back",
+  "hints": {
+    "pinyin": "bài kè",
+    "homophone": "拜克",
+    "meaning": "后退",
+    "note": "只有一个音节，收尾不要多加一拍。"
+  },
+  "examples": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "google-ai",
+  "title": "谷歌模型与名称",
+  "revision": 1,
+  "words": [
+    "en-us.gemini",
+    "en-us.gemma",
+    "en-us.veo",
+    "en-us.lyria",
+    "en-us.genie",
+    "en-us.omni",
+    "en-us.nano",
+    "en-us.banana",
+    "en-us.helium",
+    "en-us.neon",
+    "en-us.carbon"
+  ]
+}

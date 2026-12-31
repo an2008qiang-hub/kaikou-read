@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.attach",
+  "word": "Attach",
+  "locale": "en-US",
+  "ipa": "əˈtætʃ",
+  "stress": 1,
+  "syllables": [
+    {
+      "text": "A",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "A",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ax"
+      },
+      "note": ""
+    },
+    {
+      "text": "ttach",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "tt",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "æ",
+          "audio": "phone.ae",
+          "silent": []
+        },
+        {
+          "letters": "ch",
+          "ipa": "tʃ",
+          "audio": "phone.ch",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.t",
+        "0:2": "blend.t-ae",
+        "0:3": "syllable.us-74c3a674ca83",
+        "1:3": "blend.us-c3a674ca83",
+        "2:3": "phone.ch"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.attach",
+  "hints": {
+    "pinyin": "è tài qí",
+    "homophone": "呃泰奇",
+    "meaning": "附加",
+    "note": "重音在第2个音节。"
+  },
+  "examples": [
+    {
+      "text": "Attach Files",
+      "audio": "phrase.attach-files"
+    }
+  ]
+}

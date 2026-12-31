@@ -15,6 +15,8 @@
 <header><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>开口读</div><small id="badge">美式英语</small></header>
 <div id="loading" role="status">正在准备课程…</div>
 <div id="app" hidden>
+<div class="row directory"><select id="courses" aria-label="全部课程"></select><button id="showPhrases">本课组合词</button></div>
+<dialog id="phrases"><div class="row"><strong id="phraseTitle"></strong><button id="closePhrases">关闭</button></div><div id="phraseList"></div></dialog>
 <nav id="tabs" aria-label="选择课程"></nav>
 <div id="names" aria-label="本课单词"></div>
 <div class="row"><select id="list" aria-label="选择单词"></select>
@@ -35,7 +37,7 @@
 <button id="reveal" class="reveal" hidden></button>
 <div id="hints"></div>
 <details id="tips"><summary>发音提示</summary><p id="note"></p><p id="tip"></p></details>
-<h2>页面组合词</h2><div id="examples"></div>
+<h2 id="exampleHeading">页面组合词</h2><div id="examples"></div>
 </article>
 <div class="row settings"><label><input id="loop" type="checkbox"> 循环播放</label></div>
 <details><summary>课程下载与学习记录</summary>

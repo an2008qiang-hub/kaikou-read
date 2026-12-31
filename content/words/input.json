@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.input",
+  "word": "Input",
+  "locale": "en-US",
+  "ipa": "ˈɪn.pʊt",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "In",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "I",
+          "ipa": "ɪ",
+          "audio": "phone.ih",
+          "silent": []
+        },
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ih",
+        "0:2": "syllable.us-c9aa6e",
+        "1:2": "phone.n"
+      },
+      "note": ""
+    },
+    {
+      "text": "put",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "p",
+          "ipa": "p",
+          "audio": "phone.p",
+          "silent": []
+        },
+        {
+          "letters": "u",
+          "ipa": "ʊ",
+          "audio": "phone.us-ca8a",
+          "silent": []
+        },
+        {
+          "letters": "t",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.p",
+        "0:2": "blend.us-70ca8a",
+        "0:3": "syllable.us-70ca8a74",
+        "1:3": "blend.us-ca8a74",
+        "2:3": "phone.t"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.input",
+  "hints": {
+    "pinyin": "yīn pǔ tè",
+    "homophone": "因普特",
+    "meaning": "输入",
+    "note": "重音在第1个音节。"
+  },
+  "examples": []
+}

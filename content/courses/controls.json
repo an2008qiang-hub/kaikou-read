@@ -1,0 +1,19 @@
+{
+  "id": "controls",
+  "title": "权限与操作",
+  "revision": 1,
+  "words": [
+    "en-us.allow",
+    "en-us.block",
+    "en-us.ask",
+    "en-us.enable",
+    "en-us.disable",
+    "en-us.reset",
+    "en-us.cancel",
+    "en-us.confirm",
+    "en-us.apply",
+    "en-us.camera",
+    "en-us.microphone",
+    "en-us.location"
+  ]
+}

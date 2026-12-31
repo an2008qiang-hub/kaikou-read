@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.context",
+  "word": "Context",
+  "locale": "en-US",
+  "ipa": "ˈkɑn.tɛkst",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Con",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "C",
+          "ipa": "k",
+          "audio": "phone.k",
+          "silent": []
+        },
+        {
+          "letters": "o",
+          "ipa": "ɑ",
+          "audio": "phone.aa",
+          "silent": []
+        },
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.k",
+        "0:2": "blend.us-6bc991",
+        "0:3": "syllable.us-6bc9916e",
+        "1:3": "blend.us-c9916e",
+        "2:3": "phone.n"
+      },
+      "note": ""
+    },
+    {
+      "text": "text",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "t",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        },
+        {
+          "letters": "e",
+          "ipa": "ɛ",
+          "audio": "phone.eh",
+          "silent": []
+        },
+        {
+          "letters": "x",
+          "ipa": "ks",
+          "audio": "phone.us-6b73",
+          "silent": []
+        },
+        {
+          "letters": "t",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.t",
+        "0:2": "blend.us-74c99b",
+        "0:3": "blend.us-74c99b6b73",
+        "0:4": "syllable.us-74c99b6b7374",
+        "1:4": "blend.us-c99b6b7374",
+        "2:4": "blend.us-6b7374"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.context",
+  "hints": {
+    "pinyin": "kāng tài kè sī tè",
+    "homophone": "康泰克斯特",
+    "meaning": "上下文",
+    "note": "重音在第1个音节。"
+  },
+  "examples": []
+}

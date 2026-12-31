@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.carbon",
+  "word": "Carbon",
+  "locale": "en-US",
+  "ipa": "ˈkɑɹ.bən",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Car",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "C",
+          "ipa": "k",
+          "audio": "phone.k",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "ɑ",
+          "audio": "phone.aa",
+          "silent": []
+        },
+        {
+          "letters": "r",
+          "ipa": "ɹ",
+          "audio": "phone.us-c9b9",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.k",
+        "0:2": "blend.us-6bc991",
+        "0:3": "syllable.us-6bc991c9b9",
+        "1:3": "blend.us-c991c9b9",
+        "2:3": "phone.us-c9b9"
+      },
+      "note": ""
+    },
+    {
+      "text": "bon",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "b",
+          "ipa": "b",
+          "audio": "phone.b",
+          "silent": []
+        },
+        {
+          "letters": "o",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        },
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.b",
+        "0:2": "blend.us-62c999",
+        "0:3": "syllable.us-62c9996e",
+        "1:3": "blend.us-c9996e",
+        "2:3": "phone.n"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.carbon",
+  "hints": {
+    "pinyin": "kǎ běn",
+    "homophone": "卡本",
+    "meaning": "碳",
+    "note": "重音在第1个音节。"
+  },
+  "examples": [
+    {
+      "text": "Gemini Carbon",
+      "audio": "phrase.gemini-carbon"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "media",
+  "title": "图片视频音频",
+  "revision": 1,
+  "words": [
+    "en-us.image",
+    "en-us.video",
+    "en-us.audio",
+    "en-us.speech",
+    "en-us.text",
+    "en-us.resolution",
+    "en-us.ratio",
+    "en-us.duration",
+    "en-us.quality",
+    "en-us.style",
+    "en-us.speed"
+  ]
+}

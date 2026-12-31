@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.ratio",
+  "word": "Ratio",
+  "locale": "en-US",
+  "ipa": "ˈɹeɪ.ʃi.oʊ",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Ra",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "R",
+          "ipa": "ɹ",
+          "audio": "phone.us-c9b9",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "eɪ",
+          "audio": "phone.ey",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.us-c9b9",
+        "0:2": "syllable.us-c9b965c9aa",
+        "1:2": "phone.ey"
+      },
+      "note": ""
+    },
+    {
+      "text": "ti",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "t",
+          "ipa": "ʃ",
+          "audio": "phone.sh",
+          "silent": []
+        },
+        {
+          "letters": "i",
+          "ipa": "i",
+          "audio": "phone.iy",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.sh",
+        "0:2": "syllable.us-ca8369",
+        "1:2": "phone.iy"
+      },
+      "note": ""
+    },
+    {
+      "text": "o",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "o",
+          "ipa": "oʊ",
+          "audio": "phone.ow",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ow"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.ratio",
+  "hints": {
+    "pinyin": "ruì xī ōu",
+    "homophone": "瑞希欧",
+    "meaning": "比例",
+    "note": "重音在第1个音节。"
+  },
+  "examples": [
+    {
+      "text": "Aspect Ratio",
+      "audio": "phrase.aspect-ratio"
+    }
+  ]
+}

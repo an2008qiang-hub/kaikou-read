@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.data",
+  "word": "Data",
+  "locale": "en-US",
+  "ipa": "ˈdeɪ.tə",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Da",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "D",
+          "ipa": "d",
+          "audio": "phone.d",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "eɪ",
+          "audio": "phone.ey",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.d",
+        "0:2": "syllable.us-6465c9aa",
+        "1:2": "phone.ey"
+      },
+      "note": ""
+    },
+    {
+      "text": "ta",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "t",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.t",
+        "0:2": "syllable.us-74c999",
+        "1:2": "phone.ax"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.data",
+  "hints": {
+    "pinyin": "dé tǎ",
+    "homophone": "得塔",
+    "meaning": "数据",
+    "note": "重音在第1个音节。"
+  },
+  "examples": [
+    {
+      "text": "Delete Browsing Data",
+      "audio": "phrase.delete-browsing-data"
+    }
+  ]
+}

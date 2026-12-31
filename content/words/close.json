@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.close",
+  "word": "Close",
+  "locale": "en-US",
+  "ipa": "kloʊz",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Close",
+      "vowelIndex": 2,
+      "units": [
+        {
+          "letters": "C",
+          "ipa": "k",
+          "audio": "phone.k",
+          "silent": []
+        },
+        {
+          "letters": "l",
+          "ipa": "l",
+          "audio": "phone.l",
+          "silent": []
+        },
+        {
+          "letters": "o",
+          "ipa": "oʊ",
+          "audio": "phone.ow",
+          "silent": []
+        },
+        {
+          "letters": "se",
+          "ipa": "z",
+          "audio": "phone.z",
+          "silent": [
+            1
+          ]
+        }
+      ],
+      "blends": {
+        "0:1": "phone.k",
+        "0:2": "blend.k-l",
+        "0:3": "blend.us-6b6c6fca8a",
+        "0:4": "syllable.us-6b6c6fca8a7a",
+        "2:4": "blend.us-6fca8a7a",
+        "3:4": "phone.z"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.close",
+  "hints": {
+    "pinyin": "kè luò zī",
+    "homophone": "克洛兹",
+    "meaning": "关闭",
+    "note": "只有一个音节，收尾不要多加一拍。"
+  },
+  "examples": [
+    {
+      "text": "Close Tab",
+      "audio": "phrase.close-tab"
+    }
+  ]
+}

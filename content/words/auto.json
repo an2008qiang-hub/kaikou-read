@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.auto",
+  "word": "Auto",
+  "locale": "en-US",
+  "ipa": "ˈɔ.toʊ",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Au",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "Au",
+          "ipa": "ɔ",
+          "audio": "phone.us-c994",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.us-c994"
+      },
+      "note": ""
+    },
+    {
+      "text": "to",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "t",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        },
+        {
+          "letters": "o",
+          "ipa": "oʊ",
+          "audio": "phone.ow",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.t",
+        "0:2": "syllable.us-746fca8a",
+        "1:2": "phone.ow"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.auto",
+  "hints": {
+    "pinyin": "ào tuō",
+    "homophone": "奥托",
+    "meaning": "自动",
+    "note": "重音在第1个音节。"
+  },
+  "examples": []
+}

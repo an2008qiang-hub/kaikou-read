@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.audio",
+  "word": "Audio",
+  "locale": "en-US",
+  "ipa": "ˈɔ.di.oʊ",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Au",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "Au",
+          "ipa": "ɔ",
+          "audio": "phone.us-c994",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.us-c994"
+      },
+      "note": ""
+    },
+    {
+      "text": "di",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "d",
+          "ipa": "d",
+          "audio": "phone.d",
+          "silent": []
+        },
+        {
+          "letters": "i",
+          "ipa": "i",
+          "audio": "phone.iy",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.d",
+        "0:2": "syllable.us-6469",
+        "1:2": "phone.iy"
+      },
+      "note": ""
+    },
+    {
+      "text": "o",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "o",
+          "ipa": "oʊ",
+          "audio": "phone.ow",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ow"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.audio",
+  "hints": {
+    "pinyin": "ào dí ōu",
+    "homophone": "奥迪欧",
+    "meaning": "音频",
+    "note": "重音在第1个音节。"
+  },
+  "examples": []
+}

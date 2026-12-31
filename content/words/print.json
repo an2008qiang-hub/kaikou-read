@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.print",
+  "word": "Print",
+  "locale": "en-US",
+  "ipa": "pɹɪnt",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Print",
+      "vowelIndex": 2,
+      "units": [
+        {
+          "letters": "P",
+          "ipa": "p",
+          "audio": "phone.p",
+          "silent": []
+        },
+        {
+          "letters": "r",
+          "ipa": "ɹ",
+          "audio": "phone.us-c9b9",
+          "silent": []
+        },
+        {
+          "letters": "i",
+          "ipa": "ɪ",
+          "audio": "phone.ih",
+          "silent": []
+        },
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        },
+        {
+          "letters": "t",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.p",
+        "0:2": "blend.us-70c9b9",
+        "0:3": "blend.us-70c9b9c9aa",
+        "0:4": "blend.us-70c9b9c9aa6e",
+        "0:5": "syllable.us-70c9b9c9aa6e74",
+        "2:5": "blend.us-c9aa6e74",
+        "3:5": "blend.n-t"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.print",
+  "hints": {
+    "pinyin": "pǔ lín tè",
+    "homophone": "普林特",
+    "meaning": "打印",
+    "note": "只有一个音节，收尾不要多加一拍。"
+  },
+  "examples": []
+}

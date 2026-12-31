@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.omni",
+  "word": "Omni",
+  "locale": "en-US",
+  "ipa": "ˈɑm.ni",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Om",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "O",
+          "ipa": "ɑ",
+          "audio": "phone.aa",
+          "silent": []
+        },
+        {
+          "letters": "m",
+          "ipa": "m",
+          "audio": "phone.m",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.aa",
+        "0:2": "syllable.us-c9916d",
+        "1:2": "phone.m"
+      },
+      "note": ""
+    },
+    {
+      "text": "ni",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        },
+        {
+          "letters": "i",
+          "ipa": "i",
+          "audio": "phone.iy",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.n",
+        "0:2": "syllable.us-6e69",
+        "1:2": "phone.iy"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.omni",
+  "hints": {
+    "pinyin": "ào mǔ ní",
+    "homophone": "奥姆尼",
+    "meaning": "全能或多模态",
+    "note": "重音在第1个音节。"
+  },
+  "examples": [
+    {
+      "text": "Gemini Omni",
+      "audio": "phrase.gemini-omni"
+    }
+  ]
+}

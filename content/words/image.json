@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.image",
+  "word": "Image",
+  "locale": "en-US",
+  "ipa": "ˈɪ.mɪdʒ",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "I",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "I",
+          "ipa": "ɪ",
+          "audio": "phone.ih",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ih"
+      },
+      "note": ""
+    },
+    {
+      "text": "mage",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "m",
+          "ipa": "m",
+          "audio": "phone.m",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "ɪ",
+          "audio": "phone.ih",
+          "silent": []
+        },
+        {
+          "letters": "ge",
+          "ipa": "dʒ",
+          "audio": "phone.jh",
+          "silent": [
+            1
+          ]
+        }
+      ],
+      "blends": {
+        "0:1": "phone.m",
+        "0:2": "blend.us-6dc9aa",
+        "0:3": "syllable.us-6dc9aa64ca92",
+        "1:3": "blend.us-c9aa64ca92",
+        "2:3": "phone.jh"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.image",
+  "hints": {
+    "pinyin": "yī mǐ jí",
+    "homophone": "伊米吉",
+    "meaning": "图片",
+    "note": "重音在第1个音节。"
+  },
+  "examples": [
+    {
+      "text": "Generate Images",
+      "audio": "phrase.generate-images"
+    },
+    {
+      "text": "Image to Video",
+      "audio": "phrase.image-to-video"
+    }
+  ]
+}

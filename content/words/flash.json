@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.flash",
+  "word": "Flash",
+  "locale": "en-US",
+  "ipa": "flæʃ",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Flash",
+      "vowelIndex": 2,
+      "units": [
+        {
+          "letters": "F",
+          "ipa": "f",
+          "audio": "phone.f",
+          "silent": []
+        },
+        {
+          "letters": "l",
+          "ipa": "l",
+          "audio": "phone.l",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "æ",
+          "audio": "phone.ae",
+          "silent": []
+        },
+        {
+          "letters": "sh",
+          "ipa": "ʃ",
+          "audio": "phone.sh",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.f",
+        "0:2": "blend.us-666c",
+        "0:3": "blend.us-666cc3a6",
+        "0:4": "syllable.us-666cc3a6ca83",
+        "2:4": "blend.us-c3a6ca83",
+        "3:4": "phone.sh"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.flash",
+  "hints": {
+    "pinyin": "fú lái shén",
+    "homophone": "弗莱什",
+    "meaning": "闪电或快速版",
+    "note": "只有一个音节，收尾不要多加一拍。"
+  },
+  "examples": [
+    {
+      "text": "Flash-Lite",
+      "audio": "phrase.flash-lite"
+    }
+  ]
+}

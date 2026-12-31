@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.google",
+  "word": "Google",
+  "locale": "en-US",
+  "ipa": "ˈɡu.ɡəl",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Goo",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "G",
+          "ipa": "ɡ",
+          "audio": "phone.us-c9a1",
+          "silent": []
+        },
+        {
+          "letters": "oo",
+          "ipa": "u",
+          "audio": "phone.uw",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.us-c9a1",
+        "0:2": "syllable.us-c9a175",
+        "1:2": "phone.uw"
+      },
+      "note": ""
+    },
+    {
+      "text": "gle",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "g",
+          "ipa": "ɡ",
+          "audio": "phone.us-c9a1",
+          "silent": []
+        },
+        {
+          "letters": "le",
+          "ipa": "əl",
+          "audio": "phone.us-c9996c",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.us-c9a1",
+        "0:2": "syllable.us-c9a1c9996c",
+        "1:2": "phone.us-c9996c"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.google",
+  "hints": {
+    "pinyin": "gǔ gē",
+    "homophone": "谷歌",
+    "meaning": "谷歌",
+    "note": "重音在第1个音节。"
+  },
+  "examples": []
+}

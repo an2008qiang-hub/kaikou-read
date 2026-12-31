@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.lyria",
+  "word": "Lyria",
+  "locale": "en-US",
+  "ipa": "ˈlɪ.ɹi.ə",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Ly",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "L",
+          "ipa": "l",
+          "audio": "phone.l",
+          "silent": []
+        },
+        {
+          "letters": "y",
+          "ipa": "ɪ",
+          "audio": "phone.ih",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.l",
+        "0:2": "syllable.us-6cc9aa",
+        "1:2": "phone.ih"
+      },
+      "note": ""
+    },
+    {
+      "text": "ri",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "r",
+          "ipa": "ɹ",
+          "audio": "phone.us-c9b9",
+          "silent": []
+        },
+        {
+          "letters": "i",
+          "ipa": "i",
+          "audio": "phone.iy",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.us-c9b9",
+        "0:2": "syllable.us-c9b969",
+        "1:2": "phone.iy"
+      },
+      "note": ""
+    },
+    {
+      "text": "a",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "a",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ax"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.lyria",
+  "hints": {
+    "pinyin": "lì lǐ yà",
+    "homophone": "利里娅",
+    "meaning": "音乐与音频生成模型",
+    "note": "重音在第1个音节。"
+  },
+  "examples": []
+}

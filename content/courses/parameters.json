@@ -1,0 +1,21 @@
+{
+  "id": "parameters",
+  "title": "AI参数设置",
+  "revision": 1,
+  "words": [
+    "en-us.system",
+    "en-us.instructions",
+    "en-us.temperature",
+    "en-us.token",
+    "en-us.advanced",
+    "en-us.level",
+    "en-us.output",
+    "en-us.input",
+    "en-us.limit",
+    "en-us.length",
+    "en-us.safety",
+    "en-us.tools",
+    "en-us.grounding",
+    "en-us.budget"
+  ]
+}

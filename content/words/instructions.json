@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.instructions",
+  "word": "Instructions",
+  "locale": "en-US",
+  "ipa": "ɪnˈstɹʌk.ʃənz",
+  "stress": 1,
+  "syllables": [
+    {
+      "text": "In",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "I",
+          "ipa": "ɪ",
+          "audio": "phone.ih",
+          "silent": []
+        },
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ih",
+        "0:2": "syllable.us-c9aa6e",
+        "1:2": "phone.n"
+      },
+      "note": ""
+    },
+    {
+      "text": "struc",
+      "vowelIndex": 3,
+      "units": [
+        {
+          "letters": "s",
+          "ipa": "s",
+          "audio": "phone.s",
+          "silent": []
+        },
+        {
+          "letters": "t",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        },
+        {
+          "letters": "r",
+          "ipa": "ɹ",
+          "audio": "phone.us-c9b9",
+          "silent": []
+        },
+        {
+          "letters": "u",
+          "ipa": "ʌ",
+          "audio": "phone.ah",
+          "silent": []
+        },
+        {
+          "letters": "c",
+          "ipa": "k",
+          "audio": "phone.k",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.s",
+        "0:2": "blend.us-7374",
+        "0:3": "blend.us-7374c9b9",
+        "0:4": "blend.us-7374c9b9ca8c",
+        "0:5": "syllable.us-7374c9b9ca8c6b",
+        "3:5": "blend.us-ca8c6b",
+        "4:5": "phone.k"
+      },
+      "note": ""
+    },
+    {
+      "text": "tions",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "ti",
+          "ipa": "ʃ",
+          "audio": "phone.sh",
+          "silent": []
+        },
+        {
+          "letters": "o",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        },
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        },
+        {
+          "letters": "s",
+          "ipa": "z",
+          "audio": "phone.z",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.sh",
+        "0:2": "blend.us-ca83c999",
+        "0:3": "blend.us-ca83c9996e",
+        "0:4": "syllable.us-ca83c9996e7a",
+        "1:4": "blend.us-c9996e7a",
+        "2:4": "blend.us-6e7a"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.instructions",
+  "hints": {
+    "pinyin": "yīn sī tè lā kè shēn zī",
+    "homophone": "因斯特拉克申兹",
+    "meaning": "指令",
+    "note": "重音在第2个音节。"
+  },
+  "examples": [
+    {
+      "text": "System Instructions",
+      "audio": "phrase.system-instructions"
+    }
+  ]
+}

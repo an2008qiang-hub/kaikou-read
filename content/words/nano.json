@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.nano",
+  "word": "Nano",
+  "locale": "en-US",
+  "ipa": "ˈnæ.noʊ",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Na",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "N",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "æ",
+          "audio": "phone.ae",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.n",
+        "0:2": "syllable.us-6ec3a6",
+        "1:2": "phone.ae"
+      },
+      "note": ""
+    },
+    {
+      "text": "no",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        },
+        {
+          "letters": "o",
+          "ipa": "oʊ",
+          "audio": "phone.ow",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.n",
+        "0:2": "syllable.us-6e6fca8a",
+        "1:2": "phone.ow"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.nano",
+  "hints": {
+    "pinyin": "nài nuò",
+    "homophone": "奈诺",
+    "meaning": "纳米或微型",
+    "note": "重音在第1个音节。"
+  },
+  "examples": [
+    {
+      "text": "Nano Banana",
+      "audio": "phrase.nano-banana"
+    }
+  ]
+}

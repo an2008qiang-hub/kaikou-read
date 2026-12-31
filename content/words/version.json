@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.version",
+  "word": "Version",
+  "locale": "en-US",
+  "ipa": "ˈvɝ.ʒən",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Ver",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "V",
+          "ipa": "v",
+          "audio": "phone.v",
+          "silent": []
+        },
+        {
+          "letters": "er",
+          "ipa": "ɝ",
+          "audio": "phone.us-c99d",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.v",
+        "0:2": "syllable.us-76c99d",
+        "1:2": "phone.us-c99d"
+      },
+      "note": ""
+    },
+    {
+      "text": "sion",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "si",
+          "ipa": "ʒ",
+          "audio": "phone.us-ca92",
+          "silent": []
+        },
+        {
+          "letters": "o",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        },
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.us-ca92",
+        "0:2": "blend.us-ca92c999",
+        "0:3": "syllable.us-ca92c9996e",
+        "1:3": "blend.us-c9996e",
+        "2:3": "phone.n"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.version",
+  "hints": {
+    "pinyin": "wò rèn",
+    "homophone": "沃任",
+    "meaning": "版本",
+    "note": "重音在第1个音节。"
+  },
+  "examples": [
+    {
+      "text": "Model Version",
+      "audio": "phrase.model-version"
+    }
+  ]
+}

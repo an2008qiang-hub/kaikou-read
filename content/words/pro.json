@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.pro",
+  "word": "Pro",
+  "locale": "en-US",
+  "ipa": "pɹoʊ",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Pro",
+      "vowelIndex": 2,
+      "units": [
+        {
+          "letters": "P",
+          "ipa": "p",
+          "audio": "phone.p",
+          "silent": []
+        },
+        {
+          "letters": "r",
+          "ipa": "ɹ",
+          "audio": "phone.us-c9b9",
+          "silent": []
+        },
+        {
+          "letters": "o",
+          "ipa": "oʊ",
+          "audio": "phone.ow",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.p",
+        "0:2": "blend.us-70c9b9",
+        "0:3": "syllable.us-70c9b96fca8a",
+        "2:3": "phone.ow"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.pro",
+  "hints": {
+    "pinyin": "pǔ róu",
+    "homophone": "普柔",
+    "meaning": "专业版",
+    "note": "只有一个音节，收尾不要多加一拍。"
+  },
+  "examples": []
+}

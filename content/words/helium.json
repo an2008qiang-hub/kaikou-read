@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.helium",
+  "word": "Helium",
+  "locale": "en-US",
+  "ipa": "ˈhi.li.əm",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "He",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "H",
+          "ipa": "h",
+          "audio": "phone.us-68",
+          "silent": []
+        },
+        {
+          "letters": "e",
+          "ipa": "i",
+          "audio": "phone.iy",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.us-68",
+        "0:2": "syllable.us-6869",
+        "1:2": "phone.iy"
+      },
+      "note": ""
+    },
+    {
+      "text": "li",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "l",
+          "ipa": "l",
+          "audio": "phone.l",
+          "silent": []
+        },
+        {
+          "letters": "i",
+          "ipa": "i",
+          "audio": "phone.iy",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.l",
+        "0:2": "syllable.us-6c69",
+        "1:2": "phone.iy"
+      },
+      "note": ""
+    },
+    {
+      "text": "um",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "u",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        },
+        {
+          "letters": "m",
+          "ipa": "m",
+          "audio": "phone.m",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ax",
+        "0:2": "syllable.us-c9996d",
+        "1:2": "phone.m"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.helium",
+  "hints": {
+    "pinyin": "xī lì è mǔ",
+    "homophone": "希利厄姆",
+    "meaning": "氦",
+    "note": "重音在第1个音节。"
+  },
+  "examples": [
+    {
+      "text": "Gemini Helium",
+      "audio": "phrase.gemini-helium"
+    }
+  ]
+}

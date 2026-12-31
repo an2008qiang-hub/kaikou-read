@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.length",
+  "word": "Length",
+  "locale": "en-US",
+  "ipa": "lɛŋθ",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Length",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "L",
+          "ipa": "l",
+          "audio": "phone.l",
+          "silent": []
+        },
+        {
+          "letters": "e",
+          "ipa": "ɛ",
+          "audio": "phone.eh",
+          "silent": []
+        },
+        {
+          "letters": "ng",
+          "ipa": "ŋ",
+          "audio": "phone.us-c58b",
+          "silent": []
+        },
+        {
+          "letters": "th",
+          "ipa": "θ",
+          "audio": "phone.us-ceb8",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.l",
+        "0:2": "blend.us-6cc99b",
+        "0:3": "blend.us-6cc99bc58b",
+        "0:4": "syllable.us-6cc99bc58bceb8",
+        "1:4": "blend.us-c99bc58bceb8",
+        "2:4": "blend.us-c58bceb8"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.length",
+  "hints": {
+    "pinyin": "lěng sī",
+    "homophone": "冷思",
+    "meaning": "长度",
+    "note": "只有一个音节，收尾不要多加一拍。"
+  },
+  "examples": [
+    {
+      "text": "Output Length",
+      "audio": "phrase.output-length"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.window",
+  "word": "Window",
+  "locale": "en-US",
+  "ipa": "ˈwɪn.doʊ",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Win",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "W",
+          "ipa": "w",
+          "audio": "phone.w",
+          "silent": []
+        },
+        {
+          "letters": "i",
+          "ipa": "ɪ",
+          "audio": "phone.ih",
+          "silent": []
+        },
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.w",
+        "0:2": "blend.us-77c9aa",
+        "0:3": "syllable.us-77c9aa6e",
+        "1:3": "blend.us-c9aa6e",
+        "2:3": "phone.n"
+      },
+      "note": ""
+    },
+    {
+      "text": "dow",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "d",
+          "ipa": "d",
+          "audio": "phone.d",
+          "silent": []
+        },
+        {
+          "letters": "ow",
+          "ipa": "oʊ",
+          "audio": "phone.ow",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.d",
+        "0:2": "syllable.us-646fca8a",
+        "1:2": "phone.ow"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.window",
+  "hints": {
+    "pinyin": "wēn dòu",
+    "homophone": "温豆",
+    "meaning": "窗口",
+    "note": "重音在第1个音节。"
+  },
+  "examples": [
+    {
+      "text": "New Window",
+      "audio": "phrase.new-window"
+    }
+  ]
+}

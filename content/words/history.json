@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.history",
+  "word": "History",
+  "locale": "en-US",
+  "ipa": "ˈhɪs.tə.ɹi",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "His",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "H",
+          "ipa": "h",
+          "audio": "phone.us-68",
+          "silent": []
+        },
+        {
+          "letters": "i",
+          "ipa": "ɪ",
+          "audio": "phone.ih",
+          "silent": []
+        },
+        {
+          "letters": "s",
+          "ipa": "s",
+          "audio": "phone.s",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.us-68",
+        "0:2": "blend.us-68c9aa",
+        "0:3": "syllable.us-68c9aa73",
+        "1:3": "blend.us-c9aa73",
+        "2:3": "phone.s"
+      },
+      "note": ""
+    },
+    {
+      "text": "to",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "t",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        },
+        {
+          "letters": "o",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.t",
+        "0:2": "syllable.us-74c999",
+        "1:2": "phone.ax"
+      },
+      "note": ""
+    },
+    {
+      "text": "ry",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "r",
+          "ipa": "ɹ",
+          "audio": "phone.us-c9b9",
+          "silent": []
+        },
+        {
+          "letters": "y",
+          "ipa": "i",
+          "audio": "phone.iy",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.us-c9b9",
+        "0:2": "syllable.us-c9b969",
+        "1:2": "phone.iy"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.history",
+  "hints": {
+    "pinyin": "xī sī tè lǐ",
+    "homophone": "希斯特里",
+    "meaning": "历史记录",
+    "note": "重音在第1个音节。"
+  },
+  "examples": []
+}

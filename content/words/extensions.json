@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.extensions",
+  "word": "Extensions",
+  "locale": "en-US",
+  "ipa": "ɪksˈtɛn.ʃənz",
+  "stress": 1,
+  "syllables": [
+    {
+      "text": "Ex",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "E",
+          "ipa": "ɪ",
+          "audio": "phone.ih",
+          "silent": []
+        },
+        {
+          "letters": "x",
+          "ipa": "ks",
+          "audio": "phone.us-6b73",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ih",
+        "0:2": "syllable.us-c9aa6b73",
+        "1:2": "phone.us-6b73"
+      },
+      "note": ""
+    },
+    {
+      "text": "ten",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "t",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        },
+        {
+          "letters": "e",
+          "ipa": "ɛ",
+          "audio": "phone.eh",
+          "silent": []
+        },
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.t",
+        "0:2": "blend.us-74c99b",
+        "0:3": "syllable.us-74c99b6e",
+        "1:3": "blend.us-c99b6e",
+        "2:3": "phone.n"
+      },
+      "note": ""
+    },
+    {
+      "text": "sions",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "si",
+          "ipa": "ʃ",
+          "audio": "phone.sh",
+          "silent": []
+        },
+        {
+          "letters": "o",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        },
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        },
+        {
+          "letters": "s",
+          "ipa": "z",
+          "audio": "phone.z",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.sh",
+        "0:2": "blend.us-ca83c999",
+        "0:3": "blend.us-ca83c9996e",
+        "0:4": "syllable.us-ca83c9996e7a",
+        "1:4": "blend.us-c9996e7a",
+        "2:4": "blend.us-6e7a"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.extensions",
+  "hints": {
+    "pinyin": "yī kè sī téng shēn zī",
+    "homophone": "伊克斯滕申兹",
+    "meaning": "扩展程序",
+    "note": "重音在第2个音节。"
+  },
+  "examples": [
+    {
+      "text": "Manage Extensions",
+      "audio": "phrase.manage-extensions"
+    }
+  ]
+}

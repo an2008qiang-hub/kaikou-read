@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.new",
+  "word": "New",
+  "locale": "en-US",
+  "ipa": "nu",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "New",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "N",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        },
+        {
+          "letters": "ew",
+          "ipa": "u",
+          "audio": "phone.uw",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.n",
+        "0:2": "syllable.us-6e75",
+        "1:2": "phone.uw"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.new",
+  "hints": {
+    "pinyin": "nǔ",
+    "homophone": "努",
+    "meaning": "新建",
+    "note": "只有一个音节，收尾不要多加一拍。"
+  },
+  "examples": [
+    {
+      "text": "New Tab",
+      "audio": "phrase.new-tab"
+    },
+    {
+      "text": "New Window",
+      "audio": "phrase.new-window"
+    },
+    {
+      "text": "Open Link in New Tab",
+      "audio": "phrase.open-link-in-new-tab"
+    }
+  ]
+}

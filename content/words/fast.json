@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.fast",
+  "word": "Fast",
+  "locale": "en-US",
+  "ipa": "fæst",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Fast",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "F",
+          "ipa": "f",
+          "audio": "phone.f",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "æ",
+          "audio": "phone.ae",
+          "silent": []
+        },
+        {
+          "letters": "s",
+          "ipa": "s",
+          "audio": "phone.s",
+          "silent": []
+        },
+        {
+          "letters": "t",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.f",
+        "0:2": "blend.us-66c3a6",
+        "0:3": "blend.us-66c3a673",
+        "0:4": "syllable.us-66c3a67374",
+        "1:4": "blend.us-c3a67374",
+        "2:4": "blend.us-7374"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.fast",
+  "hints": {
+    "pinyin": "fǎ sī tè",
+    "homophone": "法斯特",
+    "meaning": "快速",
+    "note": "只有一个音节，收尾不要多加一拍。"
+  },
+  "examples": []
+}

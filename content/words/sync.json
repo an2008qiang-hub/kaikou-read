@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.sync",
+  "word": "Sync",
+  "locale": "en-US",
+  "ipa": "sɪŋk",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Sync",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "S",
+          "ipa": "s",
+          "audio": "phone.s",
+          "silent": []
+        },
+        {
+          "letters": "y",
+          "ipa": "ɪ",
+          "audio": "phone.ih",
+          "silent": []
+        },
+        {
+          "letters": "n",
+          "ipa": "ŋ",
+          "audio": "phone.us-c58b",
+          "silent": []
+        },
+        {
+          "letters": "c",
+          "ipa": "k",
+          "audio": "phone.k",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.s",
+        "0:2": "blend.us-73c9aa",
+        "0:3": "blend.us-73c9aac58b",
+        "0:4": "syllable.us-73c9aac58b6b",
+        "1:4": "blend.us-c9aac58b6b",
+        "2:4": "blend.us-c58b6b"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.sync",
+  "hints": {
+    "pinyin": "xīn kè",
+    "homophone": "辛克",
+    "meaning": "同步",
+    "note": "只有一个音节，收尾不要多加一拍。"
+  },
+  "examples": []
+}

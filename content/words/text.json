@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.text",
+  "word": "Text",
+  "locale": "en-US",
+  "ipa": "tɛkst",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Text",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "T",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        },
+        {
+          "letters": "e",
+          "ipa": "ɛ",
+          "audio": "phone.eh",
+          "silent": []
+        },
+        {
+          "letters": "x",
+          "ipa": "ks",
+          "audio": "phone.us-6b73",
+          "silent": []
+        },
+        {
+          "letters": "t",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.t",
+        "0:2": "blend.us-74c99b",
+        "0:3": "blend.us-74c99b6b73",
+        "0:4": "syllable.us-74c99b6b7374",
+        "1:4": "blend.us-c99b6b7374",
+        "2:4": "blend.us-6b7374"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.text",
+  "hints": {
+    "pinyin": "tài kè sī tè",
+    "homophone": "泰克斯特",
+    "meaning": "文本",
+    "note": "只有一个音节，收尾不要多加一拍。"
+  },
+  "examples": [
+    {
+      "text": "Text to Video",
+      "audio": "phrase.text-to-video"
+    },
+    {
+      "text": "Text to Speech",
+      "audio": "phrase.text-to-speech"
+    }
+  ]
+}

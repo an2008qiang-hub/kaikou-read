@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.tab",
+  "word": "Tab",
+  "locale": "en-US",
+  "ipa": "tæb",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Tab",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "T",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "æ",
+          "audio": "phone.ae",
+          "silent": []
+        },
+        {
+          "letters": "b",
+          "ipa": "b",
+          "audio": "phone.b",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.t",
+        "0:2": "blend.t-ae",
+        "0:3": "syllable.us-74c3a662",
+        "1:3": "blend.us-c3a662",
+        "2:3": "phone.b"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.tab",
+  "hints": {
+    "pinyin": "tài bù",
+    "homophone": "泰布",
+    "meaning": "标签页",
+    "note": "只有一个音节，收尾不要多加一拍。"
+  },
+  "examples": [
+    {
+      "text": "New Tab",
+      "audio": "phrase.new-tab"
+    },
+    {
+      "text": "Open Link in New Tab",
+      "audio": "phrase.open-link-in-new-tab"
+    },
+    {
+      "text": "Close Tab",
+      "audio": "phrase.close-tab"
+    }
+  ]
+}

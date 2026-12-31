@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.tools",
+  "word": "Tools",
+  "locale": "en-US",
+  "ipa": "tulz",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Tools",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "T",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        },
+        {
+          "letters": "oo",
+          "ipa": "u",
+          "audio": "phone.uw",
+          "silent": []
+        },
+        {
+          "letters": "l",
+          "ipa": "l",
+          "audio": "phone.l",
+          "silent": []
+        },
+        {
+          "letters": "s",
+          "ipa": "z",
+          "audio": "phone.z",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.t",
+        "0:2": "blend.us-7475",
+        "0:3": "blend.us-74756c",
+        "0:4": "syllable.us-74756c7a",
+        "1:4": "blend.us-756c7a",
+        "2:4": "blend.us-6c7a"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.tools",
+  "hints": {
+    "pinyin": "tú ěr zī",
+    "homophone": "图尔兹",
+    "meaning": "工具",
+    "note": "只有一个音节，收尾不要多加一拍。"
+  },
+  "examples": []
+}

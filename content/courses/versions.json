@@ -1,0 +1,18 @@
+{
+  "id": "versions",
+  "title": "模型选择与版本",
+  "revision": 1,
+  "words": [
+    "en-us.flash",
+    "en-us.pro",
+    "en-us.lite",
+    "en-us.auto",
+    "en-us.fast",
+    "en-us.preview",
+    "en-us.stable",
+    "en-us.experimental",
+    "en-us.version",
+    "en-us.select",
+    "en-us.switch"
+  ]
+}

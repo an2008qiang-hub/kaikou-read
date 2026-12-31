@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.apply",
+  "word": "Apply",
+  "locale": "en-US",
+  "ipa": "əˈplaɪ",
+  "stress": 1,
+  "syllables": [
+    {
+      "text": "A",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "A",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ax"
+      },
+      "note": ""
+    },
+    {
+      "text": "pply",
+      "vowelIndex": 2,
+      "units": [
+        {
+          "letters": "pp",
+          "ipa": "p",
+          "audio": "phone.p",
+          "silent": []
+        },
+        {
+          "letters": "l",
+          "ipa": "l",
+          "audio": "phone.l",
+          "silent": []
+        },
+        {
+          "letters": "y",
+          "ipa": "aɪ",
+          "audio": "phone.ay",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.p",
+        "0:2": "blend.us-706c",
+        "0:3": "syllable.us-706c61c9aa",
+        "2:3": "phone.ay"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.apply",
+  "hints": {
+    "pinyin": "è pǔ lài",
+    "homophone": "呃普赖",
+    "meaning": "应用",
+    "note": "重音在第2个音节。"
+  },
+  "examples": [
+    {
+      "text": "Save Changes",
+      "audio": "phrase.save-changes"
+    }
+  ]
+}

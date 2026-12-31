@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.languages",
+  "word": "Languages",
+  "locale": "en-US",
+  "ipa": "ˈlæŋ.ɡwɪdʒ.ɪz",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Lan",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "L",
+          "ipa": "l",
+          "audio": "phone.l",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "æ",
+          "audio": "phone.ae",
+          "silent": []
+        },
+        {
+          "letters": "n",
+          "ipa": "ŋ",
+          "audio": "phone.us-c58b",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.l",
+        "0:2": "blend.us-6cc3a6",
+        "0:3": "syllable.us-6cc3a6c58b",
+        "1:3": "blend.us-c3a6c58b",
+        "2:3": "phone.us-c58b"
+      },
+      "note": ""
+    },
+    {
+      "text": "guag",
+      "vowelIndex": 2,
+      "units": [
+        {
+          "letters": "g",
+          "ipa": "ɡ",
+          "audio": "phone.us-c9a1",
+          "silent": []
+        },
+        {
+          "letters": "u",
+          "ipa": "w",
+          "audio": "phone.w",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "ɪ",
+          "audio": "phone.ih",
+          "silent": []
+        },
+        {
+          "letters": "g",
+          "ipa": "dʒ",
+          "audio": "phone.jh",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.us-c9a1",
+        "0:2": "blend.us-c9a177",
+        "0:3": "blend.us-c9a177c9aa",
+        "0:4": "syllable.us-c9a177c9aa64ca92",
+        "2:4": "blend.us-c9aa64ca92",
+        "3:4": "phone.jh"
+      },
+      "note": ""
+    },
+    {
+      "text": "es",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "e",
+          "ipa": "ɪ",
+          "audio": "phone.ih",
+          "silent": []
+        },
+        {
+          "letters": "s",
+          "ipa": "z",
+          "audio": "phone.z",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ih",
+        "0:2": "syllable.us-c9aa7a",
+        "1:2": "phone.z"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.languages",
+  "hints": {
+    "pinyin": "lán guī jí zī",
+    "homophone": "兰圭吉兹",
+    "meaning": "语言",
+    "note": "重音在第1个音节。"
+  },
+  "examples": []
+}

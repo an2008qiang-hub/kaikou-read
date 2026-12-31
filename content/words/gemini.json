@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.gemini",
+  "word": "Gemini",
+  "locale": "en-US",
+  "ipa": "ˈdʒɛm.ɪ.naɪ",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Gem",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "G",
+          "ipa": "dʒ",
+          "audio": "phone.jh",
+          "silent": []
+        },
+        {
+          "letters": "e",
+          "ipa": "ɛ",
+          "audio": "phone.eh",
+          "silent": []
+        },
+        {
+          "letters": "m",
+          "ipa": "m",
+          "audio": "phone.m",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.jh",
+        "0:2": "blend.us-64ca92c99b",
+        "0:3": "syllable.us-64ca92c99b6d",
+        "1:3": "blend.eh-m",
+        "2:3": "phone.m"
+      },
+      "note": ""
+    },
+    {
+      "text": "i",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "i",
+          "ipa": "ɪ",
+          "audio": "phone.ih",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ih"
+      },
+      "note": ""
+    },
+    {
+      "text": "ni",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        },
+        {
+          "letters": "i",
+          "ipa": "aɪ",
+          "audio": "phone.ay",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.n",
+        "0:2": "syllable.us-6e61c9aa",
+        "1:2": "phone.ay"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.gemini",
+  "hints": {
+    "pinyin": "jié mǐ nài",
+    "homophone": "杰米奈",
+    "meaning": "谷歌通用模型系列",
+    "note": "重音在第1个音节。"
+  },
+  "examples": [
+    {
+      "text": "Google Gemini",
+      "audio": "phrase.google-gemini"
+    },
+    {
+      "text": "Gemini Omni",
+      "audio": "phrase.gemini-omni"
+    },
+    {
+      "text": "Gemini Audio",
+      "audio": "phrase.gemini-audio"
+    },
+    {
+      "text": "Gemini Helium",
+      "audio": "phrase.gemini-helium"
+    },
+    {
+      "text": "Gemini Neon",
+      "audio": "phrase.gemini-neon"
+    },
+    {
+      "text": "Gemini Carbon",
+      "audio": "phrase.gemini-carbon"
+    }
+  ]
+}

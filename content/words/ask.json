@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.ask",
+  "word": "Ask",
+  "locale": "en-US",
+  "ipa": "æsk",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Ask",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "A",
+          "ipa": "æ",
+          "audio": "phone.ae",
+          "silent": []
+        },
+        {
+          "letters": "s",
+          "ipa": "s",
+          "audio": "phone.s",
+          "silent": []
+        },
+        {
+          "letters": "k",
+          "ipa": "k",
+          "audio": "phone.k",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ae",
+        "0:2": "blend.us-c3a673",
+        "0:3": "syllable.us-c3a6736b",
+        "1:3": "blend.s-k"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.ask",
+  "hints": {
+    "pinyin": "ài sī kè",
+    "homophone": "艾斯克",
+    "meaning": "询问",
+    "note": "只有一个音节，收尾不要多加一拍。"
+  },
+  "examples": [
+    {
+      "text": "Ask Before Accessing",
+      "audio": "phrase.ask-before-accessing"
+    }
+  ]
+}

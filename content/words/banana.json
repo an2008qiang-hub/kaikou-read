@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.banana",
+  "word": "Banana",
+  "locale": "en-US",
+  "ipa": "bəˈnæ.nə",
+  "stress": 1,
+  "syllables": [
+    {
+      "text": "Ba",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "B",
+          "ipa": "b",
+          "audio": "phone.b",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.b",
+        "0:2": "syllable.us-62c999",
+        "1:2": "phone.ax"
+      },
+      "note": ""
+    },
+    {
+      "text": "na",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "æ",
+          "audio": "phone.ae",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.n",
+        "0:2": "syllable.us-6ec3a6",
+        "1:2": "phone.ae"
+      },
+      "note": ""
+    },
+    {
+      "text": "na",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.n",
+        "0:2": "syllable.us-6ec999",
+        "1:2": "phone.ax"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.banana",
+  "hints": {
+    "pinyin": "bó nà nà",
+    "homophone": "伯娜娜",
+    "meaning": "香蕉",
+    "note": "重音在第2个音节。"
+  },
+  "examples": [
+    {
+      "text": "Nano Banana",
+      "audio": "phrase.nano-banana"
+    }
+  ]
+}

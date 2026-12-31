@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.genie",
+  "word": "Genie",
+  "locale": "en-US",
+  "ipa": "ˈdʒi.ni",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Ge",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "G",
+          "ipa": "dʒ",
+          "audio": "phone.jh",
+          "silent": []
+        },
+        {
+          "letters": "e",
+          "ipa": "i",
+          "audio": "phone.iy",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.jh",
+        "0:2": "syllable.us-64ca9269",
+        "1:2": "phone.iy"
+      },
+      "note": ""
+    },
+    {
+      "text": "nie",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        },
+        {
+          "letters": "ie",
+          "ipa": "i",
+          "audio": "phone.iy",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.n",
+        "0:2": "syllable.us-6e69",
+        "1:2": "phone.iy"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.genie",
+  "hints": {
+    "pinyin": "jí ní",
+    "homophone": "吉尼",
+    "meaning": "交互世界模型",
+    "note": "重音在第1个音节。"
+  },
+  "examples": []
+}

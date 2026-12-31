@@ -1,0 +1,22 @@
+{
+  "id": "preferences",
+  "title": "浏览器设置",
+  "revision": 1,
+  "words": [
+    "en-us.settings",
+    "en-us.privacy",
+    "en-us.security",
+    "en-us.permissions",
+    "en-us.default",
+    "en-us.site",
+    "en-us.cookies",
+    "en-us.notifications",
+    "en-us.appearance",
+    "en-us.languages",
+    "en-us.startup",
+    "en-us.autofill",
+    "en-us.passwords",
+    "en-us.data",
+    "en-us.delete"
+  ]
+}

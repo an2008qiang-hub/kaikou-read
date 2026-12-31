@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.security",
+  "word": "Security",
+  "locale": "en-US",
+  "ipa": "sɪˈkjʊ.ɹə.ti",
+  "stress": 1,
+  "syllables": [
+    {
+      "text": "Se",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "S",
+          "ipa": "s",
+          "audio": "phone.s",
+          "silent": []
+        },
+        {
+          "letters": "e",
+          "ipa": "ɪ",
+          "audio": "phone.ih",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.s",
+        "0:2": "syllable.us-73c9aa",
+        "1:2": "phone.ih"
+      },
+      "note": ""
+    },
+    {
+      "text": "cu",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "c",
+          "ipa": "kj",
+          "audio": "phone.us-6b6a",
+          "silent": []
+        },
+        {
+          "letters": "u",
+          "ipa": "ʊ",
+          "audio": "phone.us-ca8a",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.us-6b6a",
+        "0:2": "syllable.us-6b6aca8a",
+        "1:2": "phone.us-ca8a"
+      },
+      "note": ""
+    },
+    {
+      "text": "ri",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "r",
+          "ipa": "ɹ",
+          "audio": "phone.us-c9b9",
+          "silent": []
+        },
+        {
+          "letters": "i",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.us-c9b9",
+        "0:2": "syllable.us-c9b9c999",
+        "1:2": "phone.ax"
+      },
+      "note": ""
+    },
+    {
+      "text": "ty",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "t",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        },
+        {
+          "letters": "y",
+          "ipa": "i",
+          "audio": "phone.iy",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.t",
+        "0:2": "syllable.us-7469",
+        "1:2": "phone.iy"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.security",
+  "hints": {
+    "pinyin": "xī qiū ruò dì",
+    "homophone": "西丘若蒂",
+    "meaning": "安全",
+    "note": "重音在第2个音节。"
+  },
+  "examples": [
+    {
+      "text": "Privacy and Security",
+      "audio": "phrase.privacy-and-security"
+    }
+  ]
+}

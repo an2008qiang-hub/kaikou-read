@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.zoom",
+  "word": "Zoom",
+  "locale": "en-US",
+  "ipa": "zum",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Zoom",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "Z",
+          "ipa": "z",
+          "audio": "phone.z",
+          "silent": []
+        },
+        {
+          "letters": "oo",
+          "ipa": "u",
+          "audio": "phone.uw",
+          "silent": []
+        },
+        {
+          "letters": "m",
+          "ipa": "m",
+          "audio": "phone.m",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.z",
+        "0:2": "blend.us-7a75",
+        "0:3": "syllable.us-7a756d",
+        "1:3": "blend.us-756d",
+        "2:3": "phone.m"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.zoom",
+  "hints": {
+    "pinyin": "zǔ mǔ",
+    "homophone": "祖姆",
+    "meaning": "缩放",
+    "note": "只有一个音节，收尾不要多加一拍。"
+  },
+  "examples": []
+}

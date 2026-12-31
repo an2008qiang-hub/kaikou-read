@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.copy",
+  "word": "Copy",
+  "locale": "en-US",
+  "ipa": "ˈkɑ.pi",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Co",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "C",
+          "ipa": "k",
+          "audio": "phone.k",
+          "silent": []
+        },
+        {
+          "letters": "o",
+          "ipa": "ɑ",
+          "audio": "phone.aa",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.k",
+        "0:2": "syllable.us-6bc991",
+        "1:2": "phone.aa"
+      },
+      "note": ""
+    },
+    {
+      "text": "py",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "p",
+          "ipa": "p",
+          "audio": "phone.p",
+          "silent": []
+        },
+        {
+          "letters": "y",
+          "ipa": "i",
+          "audio": "phone.iy",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.p",
+        "0:2": "syllable.us-7069",
+        "1:2": "phone.iy"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.copy",
+  "hints": {
+    "pinyin": "kǎ pí",
+    "homophone": "卡皮",
+    "meaning": "复制",
+    "note": "重音在第1个音节。"
+  },
+  "examples": [
+    {
+      "text": "Copy Response",
+      "audio": "phrase.copy-response"
+    }
+  ]
+}

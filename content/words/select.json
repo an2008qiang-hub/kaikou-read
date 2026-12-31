@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.select",
+  "word": "Select",
+  "locale": "en-US",
+  "ipa": "səˈlɛkt",
+  "stress": 1,
+  "syllables": [
+    {
+      "text": "Se",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "S",
+          "ipa": "s",
+          "audio": "phone.s",
+          "silent": []
+        },
+        {
+          "letters": "e",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.s",
+        "0:2": "syllable.us-73c999",
+        "1:2": "phone.ax"
+      },
+      "note": ""
+    },
+    {
+      "text": "lect",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "l",
+          "ipa": "l",
+          "audio": "phone.l",
+          "silent": []
+        },
+        {
+          "letters": "e",
+          "ipa": "ɛ",
+          "audio": "phone.eh",
+          "silent": []
+        },
+        {
+          "letters": "c",
+          "ipa": "k",
+          "audio": "phone.k",
+          "silent": []
+        },
+        {
+          "letters": "t",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.l",
+        "0:2": "blend.us-6cc99b",
+        "0:3": "blend.us-6cc99b6b",
+        "0:4": "syllable.us-6cc99b6b74",
+        "1:4": "blend.us-c99b6b74",
+        "2:4": "blend.us-6b74"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.select",
+  "hints": {
+    "pinyin": "sè lái kè tè",
+    "homophone": "瑟莱克特",
+    "meaning": "选择",
+    "note": "重音在第2个音节。"
+  },
+  "examples": [
+    {
+      "text": "Select Model",
+      "audio": "phrase.select-model"
+    }
+  ]
+}

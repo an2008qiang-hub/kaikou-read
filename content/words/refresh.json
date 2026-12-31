@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.refresh",
+  "word": "Refresh",
+  "locale": "en-US",
+  "ipa": "ɹɪˈfɹɛʃ",
+  "stress": 1,
+  "syllables": [
+    {
+      "text": "Re",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "R",
+          "ipa": "ɹ",
+          "audio": "phone.us-c9b9",
+          "silent": []
+        },
+        {
+          "letters": "e",
+          "ipa": "ɪ",
+          "audio": "phone.ih",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.us-c9b9",
+        "0:2": "syllable.us-c9b9c9aa",
+        "1:2": "phone.ih"
+      },
+      "note": ""
+    },
+    {
+      "text": "fresh",
+      "vowelIndex": 2,
+      "units": [
+        {
+          "letters": "f",
+          "ipa": "f",
+          "audio": "phone.f",
+          "silent": []
+        },
+        {
+          "letters": "r",
+          "ipa": "ɹ",
+          "audio": "phone.us-c9b9",
+          "silent": []
+        },
+        {
+          "letters": "e",
+          "ipa": "ɛ",
+          "audio": "phone.eh",
+          "silent": []
+        },
+        {
+          "letters": "sh",
+          "ipa": "ʃ",
+          "audio": "phone.sh",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.f",
+        "0:2": "blend.us-66c9b9",
+        "0:3": "blend.us-66c9b9c99b",
+        "0:4": "syllable.us-66c9b9c99bca83",
+        "2:4": "blend.us-c99bca83",
+        "3:4": "phone.sh"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.refresh",
+  "hints": {
+    "pinyin": "ruì fú ruì shén",
+    "homophone": "瑞弗瑞什",
+    "meaning": "刷新",
+    "note": "重音在第2个音节。"
+  },
+  "examples": []
+}

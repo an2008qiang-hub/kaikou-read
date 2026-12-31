@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.incognito",
+  "word": "Incognito",
+  "locale": "en-US",
+  "ipa": "ɪn.kɑɡˈni.toʊ",
+  "stress": 2,
+  "syllables": [
+    {
+      "text": "In",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "I",
+          "ipa": "ɪ",
+          "audio": "phone.ih",
+          "silent": []
+        },
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ih",
+        "0:2": "syllable.us-c9aa6e",
+        "1:2": "phone.n"
+      },
+      "note": ""
+    },
+    {
+      "text": "cog",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "c",
+          "ipa": "k",
+          "audio": "phone.k",
+          "silent": []
+        },
+        {
+          "letters": "o",
+          "ipa": "ɑ",
+          "audio": "phone.aa",
+          "silent": []
+        },
+        {
+          "letters": "g",
+          "ipa": "ɡ",
+          "audio": "phone.us-c9a1",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.k",
+        "0:2": "blend.us-6bc991",
+        "0:3": "syllable.us-6bc991c9a1",
+        "1:3": "blend.us-c991c9a1",
+        "2:3": "phone.us-c9a1"
+      },
+      "note": ""
+    },
+    {
+      "text": "ni",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        },
+        {
+          "letters": "i",
+          "ipa": "i",
+          "audio": "phone.iy",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.n",
+        "0:2": "syllable.us-6e69",
+        "1:2": "phone.iy"
+      },
+      "note": ""
+    },
+    {
+      "text": "to",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "t",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        },
+        {
+          "letters": "o",
+          "ipa": "oʊ",
+          "audio": "phone.ow",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.t",
+        "0:2": "syllable.us-746fca8a",
+        "1:2": "phone.ow"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.incognito",
+  "hints": {
+    "pinyin": "yīn kǎ gé ní tuō",
+    "homophone": "因卡格尼托",
+    "meaning": "无痕",
+    "note": "重音在第3个音节。"
+  },
+  "examples": [
+    {
+      "text": "New Incognito Window",
+      "audio": "phrase.new-incognito-window"
+    }
+  ]
+}

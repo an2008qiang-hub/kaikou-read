@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.reload",
+  "word": "Reload",
+  "locale": "en-US",
+  "ipa": "ɹiˈloʊd",
+  "stress": 1,
+  "syllables": [
+    {
+      "text": "Re",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "R",
+          "ipa": "ɹ",
+          "audio": "phone.us-c9b9",
+          "silent": []
+        },
+        {
+          "letters": "e",
+          "ipa": "i",
+          "audio": "phone.iy",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.us-c9b9",
+        "0:2": "syllable.us-c9b969",
+        "1:2": "phone.iy"
+      },
+      "note": ""
+    },
+    {
+      "text": "load",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "l",
+          "ipa": "l",
+          "audio": "phone.l",
+          "silent": []
+        },
+        {
+          "letters": "oa",
+          "ipa": "oʊ",
+          "audio": "phone.ow",
+          "silent": []
+        },
+        {
+          "letters": "d",
+          "ipa": "d",
+          "audio": "phone.d",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.l",
+        "0:2": "blend.l-ow",
+        "0:3": "syllable.load",
+        "1:3": "blend.ow-d",
+        "2:3": "phone.d"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.reload",
+  "hints": {
+    "pinyin": "ruì luò dé",
+    "homophone": "瑞洛德",
+    "meaning": "重新加载",
+    "note": "重音在第2个音节。"
+  },
+  "examples": [
+    {
+      "text": "Reload Page",
+      "audio": "phrase.reload-page"
+    }
+  ]
+}

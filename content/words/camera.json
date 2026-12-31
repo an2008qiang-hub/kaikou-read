@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.camera",
+  "word": "Camera",
+  "locale": "en-US",
+  "ipa": "ˈkæ.mə.ɹə",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Ca",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "C",
+          "ipa": "k",
+          "audio": "phone.k",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "æ",
+          "audio": "phone.ae",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.k",
+        "0:2": "syllable.us-6bc3a6",
+        "1:2": "phone.ae"
+      },
+      "note": ""
+    },
+    {
+      "text": "me",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "m",
+          "ipa": "m",
+          "audio": "phone.m",
+          "silent": []
+        },
+        {
+          "letters": "e",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.m",
+        "0:2": "syllable.us-6dc999",
+        "1:2": "phone.ax"
+      },
+      "note": ""
+    },
+    {
+      "text": "ra",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "r",
+          "ipa": "ɹ",
+          "audio": "phone.us-c9b9",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.us-c9b9",
+        "0:2": "syllable.us-c9b9c999",
+        "1:2": "phone.ax"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.camera",
+  "hints": {
+    "pinyin": "kǎi mò ruò",
+    "homophone": "凯默若",
+    "meaning": "摄像头",
+    "note": "重音在第1个音节。"
+  },
+  "examples": []
+}

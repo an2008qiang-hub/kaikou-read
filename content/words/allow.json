@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.allow",
+  "word": "Allow",
+  "locale": "en-US",
+  "ipa": "əˈlaʊ",
+  "stress": 1,
+  "syllables": [
+    {
+      "text": "A",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "A",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ax"
+      },
+      "note": ""
+    },
+    {
+      "text": "llow",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "ll",
+          "ipa": "l",
+          "audio": "phone.l",
+          "silent": []
+        },
+        {
+          "letters": "ow",
+          "ipa": "aʊ",
+          "audio": "phone.aw",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.l",
+        "0:2": "syllable.us-6c61ca8a",
+        "1:2": "phone.aw"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.allow",
+  "hints": {
+    "pinyin": "è láo",
+    "homophone": "呃劳",
+    "meaning": "允许",
+    "note": "重音在第2个音节。"
+  },
+  "examples": [
+    {
+      "text": "Allow Access",
+      "audio": "phrase.allow-access"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.stop",
+  "word": "Stop",
+  "locale": "en-US",
+  "ipa": "stɑp",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Stop",
+      "vowelIndex": 2,
+      "units": [
+        {
+          "letters": "S",
+          "ipa": "s",
+          "audio": "phone.s",
+          "silent": []
+        },
+        {
+          "letters": "t",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        },
+        {
+          "letters": "o",
+          "ipa": "ɑ",
+          "audio": "phone.aa",
+          "silent": []
+        },
+        {
+          "letters": "p",
+          "ipa": "p",
+          "audio": "phone.p",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.s",
+        "0:2": "blend.us-7374",
+        "0:3": "blend.us-7374c991",
+        "0:4": "syllable.us-7374c99170",
+        "2:4": "blend.us-c99170",
+        "3:4": "phone.p"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.stop",
+  "hints": {
+    "pinyin": "sī tǎ pǔ",
+    "homophone": "斯塔普",
+    "meaning": "停止",
+    "note": "只有一个音节，收尾不要多加一拍。"
+  },
+  "examples": [
+    {
+      "text": "Stop Generating",
+      "audio": "phrase.stop-generating"
+    }
+  ]
+}

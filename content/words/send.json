@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.send",
+  "word": "Send",
+  "locale": "en-US",
+  "ipa": "sɛnd",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Send",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "S",
+          "ipa": "s",
+          "audio": "phone.s",
+          "silent": []
+        },
+        {
+          "letters": "e",
+          "ipa": "ɛ",
+          "audio": "phone.eh",
+          "silent": []
+        },
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        },
+        {
+          "letters": "d",
+          "ipa": "d",
+          "audio": "phone.d",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.s",
+        "0:2": "blend.us-73c99b",
+        "0:3": "blend.us-73c99b6e",
+        "0:4": "syllable.us-73c99b6e64",
+        "1:4": "blend.us-c99b6e64",
+        "2:4": "blend.us-6e64"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.send",
+  "hints": {
+    "pinyin": "sēn dé",
+    "homophone": "森德",
+    "meaning": "发送",
+    "note": "只有一个音节，收尾不要多加一拍。"
+  },
+  "examples": []
+}

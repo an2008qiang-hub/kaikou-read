@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.quality",
+  "word": "Quality",
+  "locale": "en-US",
+  "ipa": "ˈkwɑ.lə.ti",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Qua",
+      "vowelIndex": 2,
+      "units": [
+        {
+          "letters": "Q",
+          "ipa": "k",
+          "audio": "phone.k",
+          "silent": []
+        },
+        {
+          "letters": "u",
+          "ipa": "w",
+          "audio": "phone.w",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "ɑ",
+          "audio": "phone.aa",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.k",
+        "0:2": "blend.us-6b77",
+        "0:3": "syllable.us-6b77c991",
+        "2:3": "phone.aa"
+      },
+      "note": ""
+    },
+    {
+      "text": "li",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "l",
+          "ipa": "l",
+          "audio": "phone.l",
+          "silent": []
+        },
+        {
+          "letters": "i",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.l",
+        "0:2": "syllable.us-6cc999",
+        "1:2": "phone.ax"
+      },
+      "note": ""
+    },
+    {
+      "text": "ty",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "t",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        },
+        {
+          "letters": "y",
+          "ipa": "i",
+          "audio": "phone.iy",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.t",
+        "0:2": "syllable.us-7469",
+        "1:2": "phone.iy"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.quality",
+  "hints": {
+    "pinyin": "kuā lì dì",
+    "homophone": "夸利蒂",
+    "meaning": "质量",
+    "note": "重音在第1个音节。"
+  },
+  "examples": [
+    {
+      "text": "Video Quality",
+      "audio": "phrase.video-quality"
+    }
+  ]
+}

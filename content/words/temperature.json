@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.temperature",
+  "word": "Temperature",
+  "locale": "en-US",
+  "ipa": "ˈtɛm.pɚ.ə.tʃɚ",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Tem",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "T",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        },
+        {
+          "letters": "e",
+          "ipa": "ɛ",
+          "audio": "phone.eh",
+          "silent": []
+        },
+        {
+          "letters": "m",
+          "ipa": "m",
+          "audio": "phone.m",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.t",
+        "0:2": "blend.us-74c99b",
+        "0:3": "syllable.us-74c99b6d",
+        "1:3": "blend.eh-m",
+        "2:3": "phone.m"
+      },
+      "note": ""
+    },
+    {
+      "text": "per",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "p",
+          "ipa": "p",
+          "audio": "phone.p",
+          "silent": []
+        },
+        {
+          "letters": "er",
+          "ipa": "ɚ",
+          "audio": "phone.er",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.p",
+        "0:2": "syllable.us-70c99a",
+        "1:2": "phone.er"
+      },
+      "note": ""
+    },
+    {
+      "text": "a",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "a",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ax"
+      },
+      "note": ""
+    },
+    {
+      "text": "ture",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "t",
+          "ipa": "tʃ",
+          "audio": "phone.ch",
+          "silent": []
+        },
+        {
+          "letters": "ure",
+          "ipa": "ɚ",
+          "audio": "phone.er",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ch",
+        "0:2": "syllable.us-74ca83c99a",
+        "1:2": "phone.er"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.temperature",
+  "hints": {
+    "pinyin": "téng pò ruò chè",
+    "homophone": "滕珀若彻",
+    "meaning": "采样温度",
+    "note": "重音在第1个音节。"
+  },
+  "examples": []
+}

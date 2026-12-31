@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.appearance",
+  "word": "Appearance",
+  "locale": "en-US",
+  "ipa": "əˈpɪ.ɹəns",
+  "stress": 1,
+  "syllables": [
+    {
+      "text": "A",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "A",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ax"
+      },
+      "note": ""
+    },
+    {
+      "text": "ppea",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "pp",
+          "ipa": "p",
+          "audio": "phone.p",
+          "silent": []
+        },
+        {
+          "letters": "ea",
+          "ipa": "ɪ",
+          "audio": "phone.ih",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.p",
+        "0:2": "syllable.us-70c9aa",
+        "1:2": "phone.ih"
+      },
+      "note": ""
+    },
+    {
+      "text": "rance",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "r",
+          "ipa": "ɹ",
+          "audio": "phone.us-c9b9",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        },
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        },
+        {
+          "letters": "ce",
+          "ipa": "s",
+          "audio": "phone.s",
+          "silent": [
+            1
+          ]
+        }
+      ],
+      "blends": {
+        "0:1": "phone.us-c9b9",
+        "0:2": "blend.us-c9b9c999",
+        "0:3": "blend.us-c9b9c9996e",
+        "0:4": "syllable.us-c9b9c9996e73",
+        "1:4": "blend.us-c9996e73",
+        "2:4": "blend.us-6e73"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.appearance",
+  "hints": {
+    "pinyin": "è pí rén sī",
+    "homophone": "呃皮仁斯",
+    "meaning": "外观",
+    "note": "重音在第2个音节。"
+  },
+  "examples": []
+}

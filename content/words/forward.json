@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.forward",
+  "word": "Forward",
+  "locale": "en-US",
+  "ipa": "ˈfɔɹ.wɚd",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "For",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "F",
+          "ipa": "f",
+          "audio": "phone.f",
+          "silent": []
+        },
+        {
+          "letters": "o",
+          "ipa": "ɔ",
+          "audio": "phone.us-c994",
+          "silent": []
+        },
+        {
+          "letters": "r",
+          "ipa": "ɹ",
+          "audio": "phone.us-c9b9",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.f",
+        "0:2": "blend.us-66c994",
+        "0:3": "syllable.us-66c994c9b9",
+        "1:3": "blend.us-c994c9b9",
+        "2:3": "phone.us-c9b9"
+      },
+      "note": ""
+    },
+    {
+      "text": "ward",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "w",
+          "ipa": "w",
+          "audio": "phone.w",
+          "silent": []
+        },
+        {
+          "letters": "ar",
+          "ipa": "ɚ",
+          "audio": "phone.er",
+          "silent": []
+        },
+        {
+          "letters": "d",
+          "ipa": "d",
+          "audio": "phone.d",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.w",
+        "0:2": "blend.us-77c99a",
+        "0:3": "syllable.us-77c99a64",
+        "1:3": "blend.us-c99a64",
+        "2:3": "phone.d"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.forward",
+  "hints": {
+    "pinyin": "fú wò dé",
+    "homophone": "福沃德",
+    "meaning": "前进",
+    "note": "重音在第1个音节。"
+  },
+  "examples": []
+}

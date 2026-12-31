@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.enable",
+  "word": "Enable",
+  "locale": "en-US",
+  "ipa": "ɪˈneɪ.bəl",
+  "stress": 1,
+  "syllables": [
+    {
+      "text": "E",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "E",
+          "ipa": "ɪ",
+          "audio": "phone.ih",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ih"
+      },
+      "note": ""
+    },
+    {
+      "text": "na",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "eɪ",
+          "audio": "phone.ey",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.n",
+        "0:2": "syllable.us-6e65c9aa",
+        "1:2": "phone.ey"
+      },
+      "note": ""
+    },
+    {
+      "text": "ble",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "b",
+          "ipa": "b",
+          "audio": "phone.b",
+          "silent": []
+        },
+        {
+          "letters": "le",
+          "ipa": "əl",
+          "audio": "phone.us-c9996c",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.b",
+        "0:2": "syllable.us-62c9996c",
+        "1:2": "phone.us-c9996c"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.enable",
+  "hints": {
+    "pinyin": "yī nèi bù ěr",
+    "homophone": "伊内布尔",
+    "meaning": "启用",
+    "note": "重音在第2个音节。"
+  },
+  "examples": []
+}

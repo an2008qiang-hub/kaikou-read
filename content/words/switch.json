@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.switch",
+  "word": "Switch",
+  "locale": "en-US",
+  "ipa": "swɪtʃ",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Switch",
+      "vowelIndex": 2,
+      "units": [
+        {
+          "letters": "S",
+          "ipa": "s",
+          "audio": "phone.s",
+          "silent": []
+        },
+        {
+          "letters": "w",
+          "ipa": "w",
+          "audio": "phone.w",
+          "silent": []
+        },
+        {
+          "letters": "i",
+          "ipa": "ɪ",
+          "audio": "phone.ih",
+          "silent": []
+        },
+        {
+          "letters": "tch",
+          "ipa": "tʃ",
+          "audio": "phone.ch",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.s",
+        "0:2": "blend.us-7377",
+        "0:3": "blend.us-7377c9aa",
+        "0:4": "syllable.us-7377c9aa74ca83",
+        "2:4": "blend.us-c9aa74ca83",
+        "3:4": "phone.ch"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.switch",
+  "hints": {
+    "pinyin": "sī wēi qí",
+    "homophone": "斯威奇",
+    "meaning": "切换",
+    "note": "只有一个音节，收尾不要多加一拍。"
+  },
+  "examples": [
+    {
+      "text": "Switch Model",
+      "audio": "phrase.switch-model"
+    }
+  ]
+}

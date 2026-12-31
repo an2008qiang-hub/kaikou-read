@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.permissions",
+  "word": "Permissions",
+  "locale": "en-US",
+  "ipa": "pɚˈmɪ.ʃənz",
+  "stress": 1,
+  "syllables": [
+    {
+      "text": "Per",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "P",
+          "ipa": "p",
+          "audio": "phone.p",
+          "silent": []
+        },
+        {
+          "letters": "er",
+          "ipa": "ɚ",
+          "audio": "phone.er",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.p",
+        "0:2": "syllable.us-70c99a",
+        "1:2": "phone.er"
+      },
+      "note": ""
+    },
+    {
+      "text": "mi",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "m",
+          "ipa": "m",
+          "audio": "phone.m",
+          "silent": []
+        },
+        {
+          "letters": "i",
+          "ipa": "ɪ",
+          "audio": "phone.ih",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.m",
+        "0:2": "syllable.mi",
+        "1:2": "phone.ih"
+      },
+      "note": ""
+    },
+    {
+      "text": "ssions",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "ssi",
+          "ipa": "ʃ",
+          "audio": "phone.sh",
+          "silent": []
+        },
+        {
+          "letters": "o",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        },
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        },
+        {
+          "letters": "s",
+          "ipa": "z",
+          "audio": "phone.z",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.sh",
+        "0:2": "blend.us-ca83c999",
+        "0:3": "blend.us-ca83c9996e",
+        "0:4": "syllable.us-ca83c9996e7a",
+        "1:4": "blend.us-c9996e7a",
+        "2:4": "blend.us-6e7a"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.permissions",
+  "hints": {
+    "pinyin": "pò mǐ shēn zī",
+    "homophone": "珀米申兹",
+    "meaning": "权限",
+    "note": "重音在第2个音节。"
+  },
+  "examples": []
+}

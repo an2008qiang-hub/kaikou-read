@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.open",
+  "word": "Open",
+  "locale": "en-US",
+  "ipa": "ˈoʊ.pən",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "O",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "O",
+          "ipa": "oʊ",
+          "audio": "phone.ow",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ow"
+      },
+      "note": ""
+    },
+    {
+      "text": "pen",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "p",
+          "ipa": "p",
+          "audio": "phone.p",
+          "silent": []
+        },
+        {
+          "letters": "e",
+          "ipa": "ə",
+          "audio": "phone.ax",
+          "silent": []
+        },
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.p",
+        "0:2": "blend.us-70c999",
+        "0:3": "syllable.us-70c9996e",
+        "1:3": "blend.us-c9996e",
+        "2:3": "phone.n"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.open",
+  "hints": {
+    "pinyin": "ōu pēn",
+    "homophone": "欧喷",
+    "meaning": "打开",
+    "note": "重音在第1个音节。"
+  },
+  "examples": [
+    {
+      "text": "Open Link in New Tab",
+      "audio": "phrase.open-link-in-new-tab"
+    }
+  ]
+}

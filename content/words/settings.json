@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.settings",
+  "word": "Settings",
+  "locale": "en-US",
+  "ipa": "ˈsɛt.ɪŋz",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Sett",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "S",
+          "ipa": "s",
+          "audio": "phone.s",
+          "silent": []
+        },
+        {
+          "letters": "e",
+          "ipa": "ɛ",
+          "audio": "phone.eh",
+          "silent": []
+        },
+        {
+          "letters": "tt",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.s",
+        "0:2": "blend.us-73c99b",
+        "0:3": "syllable.us-73c99b74",
+        "1:3": "blend.us-c99b74",
+        "2:3": "phone.t"
+      },
+      "note": ""
+    },
+    {
+      "text": "ings",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "i",
+          "ipa": "ɪ",
+          "audio": "phone.ih",
+          "silent": []
+        },
+        {
+          "letters": "ng",
+          "ipa": "ŋ",
+          "audio": "phone.us-c58b",
+          "silent": []
+        },
+        {
+          "letters": "s",
+          "ipa": "z",
+          "audio": "phone.z",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ih",
+        "0:2": "blend.us-c9aac58b",
+        "0:3": "syllable.us-c9aac58b7a",
+        "1:3": "blend.us-c58b7a"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.settings",
+  "hints": {
+    "pinyin": "sāi tíng zī",
+    "homophone": "塞廷兹",
+    "meaning": "设置",
+    "note": "重音在第1个音节。"
+  },
+  "examples": [
+    {
+      "text": "Site Settings",
+      "audio": "phrase.site-settings"
+    }
+  ]
+}

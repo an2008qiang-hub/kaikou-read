@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.translate",
+  "word": "Translate",
+  "locale": "en-US",
+  "ipa": "ˈtɹæns.leɪt",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Trans",
+      "vowelIndex": 2,
+      "units": [
+        {
+          "letters": "T",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        },
+        {
+          "letters": "r",
+          "ipa": "ɹ",
+          "audio": "phone.us-c9b9",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "æ",
+          "audio": "phone.ae",
+          "silent": []
+        },
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        },
+        {
+          "letters": "s",
+          "ipa": "s",
+          "audio": "phone.s",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.t",
+        "0:2": "blend.us-74c9b9",
+        "0:3": "blend.us-74c9b9c3a6",
+        "0:4": "blend.us-74c9b9c3a66e",
+        "0:5": "syllable.us-74c9b9c3a66e73",
+        "2:5": "blend.us-c3a66e73",
+        "3:5": "blend.us-6e73"
+      },
+      "note": ""
+    },
+    {
+      "text": "late",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "l",
+          "ipa": "l",
+          "audio": "phone.l",
+          "silent": []
+        },
+        {
+          "letters": "a",
+          "ipa": "eɪ",
+          "audio": "phone.ey",
+          "silent": []
+        },
+        {
+          "letters": "te",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": [
+            1
+          ]
+        }
+      ],
+      "blends": {
+        "0:1": "phone.l",
+        "0:2": "blend.us-6c65c9aa",
+        "0:3": "syllable.us-6c65c9aa74",
+        "1:3": "blend.us-65c9aa74",
+        "2:3": "phone.t"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.translate",
+  "hints": {
+    "pinyin": "tè lán sī léi tè",
+    "homophone": "特兰斯雷特",
+    "meaning": "翻译",
+    "note": "重音在第1个音节。"
+  },
+  "examples": [
+    {
+      "text": "Translate to English",
+      "audio": "phrase.translate-to-english"
+    }
+  ]
+}

@@ -20,6 +20,65 @@
   const labels={join:'连续拼读',syllable:'分音节读',whole:'完整朗读'};
   const meanings=['谷歌账号','智能体模式','打开浏览器','新对话','Codex 云端','编写代码','下载文件','谷歌云端硬盘','打开文件','管理记忆','选择模型','代码审查','运行测试','搜索云端硬盘','分享对话','新任务','打开终端','上传文件','语音模式','打开工作区'];
   const translations=new Map('Google Account|Agent mode|Open browser|New chat|Codex Cloud|Write code|Download file|Google Drive|Open file|Manage memory|Select model|Code review|Run tests|Search Drive|Share chat|New task|Open terminal|Upload files|Voice mode|Open workspace'.split('|').map((key,i)=>[key,meanings[i]]));
+  for(const [en,zh] of Object.entries({
+  "New Tab": "新标签页",
+  "New Window": "新窗口",
+  "Open Link in New Tab": "在新标签页中打开链接",
+  "Close Tab": "关闭标签页",
+  "Address Bar": "地址栏",
+  "Reload Page": "重新加载页面",
+  "New Incognito Window": "新建无痕窗口",
+  "Bookmark This Tab": "为此标签页添加书签",
+  "Manage Extensions": "管理扩展程序",
+  "Save As": "另存为",
+  "Translate to English": "翻译成英语",
+  "Privacy and Security": "隐私和安全",
+  "Site Settings": "网站设置",
+  "Default Browser": "默认浏览器",
+  "On Startup": "启动时",
+  "Delete Browsing Data": "删除浏览数据",
+  "Third-party Cookies": "第三方Cookie",
+  "Google Password Manager": "谷歌密码管理器",
+  "Allow Access": "允许访问",
+  "Ask Before Accessing": "访问前询问",
+  "Reset Permissions": "重置权限",
+  "Use Your Microphone": "使用麦克风",
+  "Save Changes": "保存更改",
+  "Google Gemini": "谷歌Gemini",
+  "Gemini Omni": "多模态生成模型",
+  "Gemini Audio": "音频模型",
+  "Nano Banana": "图像生成与编辑模型",
+  "Gemini Helium": "模型名",
+  "Gemini Neon": "模型名",
+  "Gemini Carbon": "模型名",
+  "Select Model": "选择模型",
+  "Switch Model": "切换模型",
+  "Flash-Lite": "轻量快速版",
+  "Model Version": "模型版本",
+  "Preview Model": "预览版模型",
+  "New Chat": "新对话",
+  "Enter a Prompt": "输入提示词",
+  "Attach Files": "添加附件",
+  "Copy Response": "复制回复",
+  "Stop Generating": "停止生成",
+  "Try Again": "再试一次",
+  "Run Settings": "运行设置",
+  "System Instructions": "系统指令",
+  "Thinking Level": "思考级别",
+  "Thinking Budget": "思考预算",
+  "Advanced Settings": "高级设置",
+  "Safety Settings": "安全设置",
+  "Output Length": "输出长度",
+  "Token Limit": "词元上限",
+  "Grounding with Google Search": "用谷歌搜索结果为回答提供依据",
+  "Generate Images": "生成图片",
+  "Text to Video": "文本生成视频",
+  "Image to Video": "图片生成视频",
+  "Text to Speech": "文本转语音",
+  "Aspect Ratio": "宽高比",
+  "Video Quality": "视频质量"
+}
+))translations.set(en,zh);
   function el(tag,text,cls){
     const node=document.createElement(tag);
     if(text!=null)node.textContent=text;
@@ -92,6 +151,13 @@
       b.setAttribute('aria-pressed',item.id===c.id);
       return b;
     }));
+    const catalog=library();
+    $('courses').replaceChildren(...catalog.map((item,i)=>new Option((i+1)+' · '+item.title+' ('+item.words.length+')',item.id)));
+    $('courses').value=c.id;
+    $('courses').onchange=()=>{
+      const selected=catalog.find(item=>item.id===$('courses').value);
+      show(selected,selected.words[0]);
+    };
     const active=$('tabs').querySelector('[aria-pressed=true]');
     if(active)$('tabs').scrollLeft=active.offsetLeft-$('tabs').offsetLeft-12;
     $('names').replaceChildren(...c.words.map(key=>{
@@ -106,7 +172,8 @@
     const starred=state.favorites.includes(id);
     $('star').textContent=starred?'★':'☆';$('star').setAttribute('aria-pressed',starred);
     $('star').setAttribute('aria-label',starred?'取消收藏':'收藏为难词');
-    $('word').textContent=w.word;$('ipa').textContent='/'+w.ipa+'/';
+    $('word').textContent=w.word;
+    $('word').classList.toggle('long',w.word.length>=10);$('ipa').textContent='/'+w.ipa+'/';
     $('syllables').replaceChildren(...w.syllables.map((_,i)=>{
       const step=P.syllable(w,i);
       return tile(step,()=>{player.play([step])});
@@ -117,6 +184,7 @@
       const line=el('div',null,label==='中文意思'?'meaning':'');line.append(el('small',label),el('span',value));$('hints').append(line);
     }
     $('hints').append(el('small','拼音和谐音只提示近似音，请按英文拍数读。'));
+    $('exampleHeading').hidden=!w.examples.length;
     $('examples').replaceChildren(...w.examples.map((ex,i)=>{
       const row=el('div',null,'row'),step={...ex,id:'example-'+i};
       const phrase=el('span',ex.text);phrase.append(el('small',translations.get(ex.text)||''));row.append(phrase,button('听短语',()=>player.play([step]),step.id));
@@ -125,7 +193,25 @@
     $('tip').textContent=w.hints.note;$('tips').open=false;
     hints();save();availability(false);
   }
+  $('showPhrases').onclick=()=>{
+    player.stop('');
+    const phrases=new Map(course.words.flatMap(id=>words.get(id).examples.map(ex=>[ex.audio,ex])));
+    $('phraseTitle').textContent=course.title+' · '+phrases.size+' 条';
+    $('phraseList').replaceChildren(...Array.from(phrases.values(),(ex,i)=>{
+      const b=button('',()=>player.play([{...ex,id:b.id}]),'listen-'+i);
+      b.append(el('span',ex.text),el('small',translations.get(ex.text)) ,el('span','▶'));
+      b.querySelector('small').hidden=blind();
+      return b;
+    }));
+    if(!phrases.size)$('phraseList').textContent='收藏的词还没有组合词。';
+    $('phrases').showModal();
+  };
+  $('closePhrases').onclick=()=>$('phrases').close();
+  $('phrases').onclose=()=>player.stop('');
   function restore(){
+    const requested=new URLSearchParams(location.search).get('lesson');
+    const target=courses.find(x=>x.id===requested);
+    if(target){history.replaceState(null,'',location.pathname);return show(target,target.words[0])}
     const id=state.lastWord||ids[store.legacy()]||ids[0];
     const all=library();
     const c=all.find(c=>c.id===state.course&&c.words.includes(id))||all.find(c=>c.words.includes(id))||all[0];
@@ -169,10 +255,8 @@
     for(const id of course.words){
       const item=words.get(id);
       clips.add(item.audio);item.examples.forEach(ex=>clips.add(ex.audio));
-      for(const s of item.syllables){
-        s.units.forEach(u=>clips.add(u.audio));
-        Object.values(s.blends).forEach(k=>clips.add(k));
-      }
+      P.plan(item).forEach(step=>clips.add(step.audio));
+      if(item.syllables.length>1)item.syllables.forEach((_,i)=>clips.add(P.syllable(item,i).audio));
     }
     return [...clips].map(key=>'assets/'+index.get(key).file);
   }

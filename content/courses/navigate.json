@@ -1,0 +1,19 @@
+{
+  "id": "navigate",
+  "title": "网页导航",
+  "revision": 1,
+  "words": [
+    "en-us.page",
+    "en-us.tab",
+    "en-us.window",
+    "en-us.refresh",
+    "en-us.link",
+    "en-us.back",
+    "en-us.forward",
+    "en-us.reload",
+    "en-us.address",
+    "en-us.open",
+    "en-us.close",
+    "en-us.new"
+  ]
+}

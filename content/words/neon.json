@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.neon",
+  "word": "Neon",
+  "locale": "en-US",
+  "ipa": "ˈni.ɑn",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Ne",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "N",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        },
+        {
+          "letters": "e",
+          "ipa": "i",
+          "audio": "phone.iy",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.n",
+        "0:2": "syllable.us-6e69",
+        "1:2": "phone.iy"
+      },
+      "note": ""
+    },
+    {
+      "text": "on",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "o",
+          "ipa": "ɑ",
+          "audio": "phone.aa",
+          "silent": []
+        },
+        {
+          "letters": "n",
+          "ipa": "n",
+          "audio": "phone.n",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.aa",
+        "0:2": "syllable.us-c9916e",
+        "1:2": "phone.n"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.neon",
+  "hints": {
+    "pinyin": "ní áng",
+    "homophone": "尼昂",
+    "meaning": "氖",
+    "note": "重音在第1个音节。"
+  },
+  "examples": [
+    {
+      "text": "Gemini Neon",
+      "audio": "phrase.gemini-neon"
+    }
+  ]
+}

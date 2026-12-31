@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.default",
+  "word": "Default",
+  "locale": "en-US",
+  "ipa": "dɪˈfɔlt",
+  "stress": 1,
+  "syllables": [
+    {
+      "text": "De",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "D",
+          "ipa": "d",
+          "audio": "phone.d",
+          "silent": []
+        },
+        {
+          "letters": "e",
+          "ipa": "ɪ",
+          "audio": "phone.ih",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.d",
+        "0:2": "syllable.us-64c9aa",
+        "1:2": "phone.ih"
+      },
+      "note": ""
+    },
+    {
+      "text": "fault",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "f",
+          "ipa": "f",
+          "audio": "phone.f",
+          "silent": []
+        },
+        {
+          "letters": "au",
+          "ipa": "ɔ",
+          "audio": "phone.us-c994",
+          "silent": []
+        },
+        {
+          "letters": "l",
+          "ipa": "l",
+          "audio": "phone.l",
+          "silent": []
+        },
+        {
+          "letters": "t",
+          "ipa": "t",
+          "audio": "phone.t",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.f",
+        "0:2": "blend.us-66c994",
+        "0:3": "blend.us-66c9946c",
+        "0:4": "syllable.us-66c9946c74",
+        "1:4": "blend.us-c9946c74",
+        "2:4": "blend.us-6c74"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.default",
+  "hints": {
+    "pinyin": "dí fú ěr tè",
+    "homophone": "迪福尔特",
+    "meaning": "默认",
+    "note": "重音在第2个音节。"
+  },
+  "examples": [
+    {
+      "text": "Default Browser",
+      "audio": "phrase.default-browser"
+    }
+  ]
+}

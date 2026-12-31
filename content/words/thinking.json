@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.thinking",
+  "word": "Thinking",
+  "locale": "en-US",
+  "ipa": "ˈθɪŋ.kɪŋ",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Thin",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "Th",
+          "ipa": "θ",
+          "audio": "phone.us-ceb8",
+          "silent": []
+        },
+        {
+          "letters": "i",
+          "ipa": "ɪ",
+          "audio": "phone.ih",
+          "silent": []
+        },
+        {
+          "letters": "n",
+          "ipa": "ŋ",
+          "audio": "phone.us-c58b",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.us-ceb8",
+        "0:2": "blend.us-ceb8c9aa",
+        "0:3": "syllable.us-ceb8c9aac58b",
+        "1:3": "blend.us-c9aac58b",
+        "2:3": "phone.us-c58b"
+      },
+      "note": ""
+    },
+    {
+      "text": "king",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "k",
+          "ipa": "k",
+          "audio": "phone.k",
+          "silent": []
+        },
+        {
+          "letters": "i",
+          "ipa": "ɪ",
+          "audio": "phone.ih",
+          "silent": []
+        },
+        {
+          "letters": "ng",
+          "ipa": "ŋ",
+          "audio": "phone.us-c58b",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.k",
+        "0:2": "blend.us-6bc9aa",
+        "0:3": "syllable.us-6bc9aac58b",
+        "1:3": "blend.us-c9aac58b",
+        "2:3": "phone.us-c58b"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.thinking",
+  "hints": {
+    "pinyin": "xīn jīn",
+    "homophone": "辛金",
+    "meaning": "思考",
+    "note": "重音在第1个音节。"
+  },
+  "examples": []
+}

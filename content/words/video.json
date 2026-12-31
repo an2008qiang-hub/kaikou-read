@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "en-us.video",
+  "word": "Video",
+  "locale": "en-US",
+  "ipa": "ˈvɪ.di.oʊ",
+  "stress": 0,
+  "syllables": [
+    {
+      "text": "Vi",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "V",
+          "ipa": "v",
+          "audio": "phone.v",
+          "silent": []
+        },
+        {
+          "letters": "i",
+          "ipa": "ɪ",
+          "audio": "phone.ih",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.v",
+        "0:2": "syllable.us-76c9aa",
+        "1:2": "phone.ih"
+      },
+      "note": ""
+    },
+    {
+      "text": "de",
+      "vowelIndex": 1,
+      "units": [
+        {
+          "letters": "d",
+          "ipa": "d",
+          "audio": "phone.d",
+          "silent": []
+        },
+        {
+          "letters": "e",
+          "ipa": "i",
+          "audio": "phone.iy",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.d",
+        "0:2": "syllable.us-6469",
+        "1:2": "phone.iy"
+      },
+      "note": ""
+    },
+    {
+      "text": "o",
+      "vowelIndex": 0,
+      "units": [
+        {
+          "letters": "o",
+          "ipa": "oʊ",
+          "audio": "phone.ow",
+          "silent": []
+        }
+      ],
+      "blends": {
+        "0:1": "phone.ow"
+      },
+      "note": ""
+    }
+  ],
+  "audio": "word.video",
+  "hints": {
+    "pinyin": "wéi dí ōu",
+    "homophone": "维迪欧",
+    "meaning": "视频",
+    "note": "重音在第1个音节。"
+  },
+  "examples": [
+    {
+      "text": "Text to Video",
+      "audio": "phrase.text-to-video"
+    },
+    {
+      "text": "Image to Video",
+      "audio": "phrase.image-to-video"
+    },
+    {
+      "text": "Video Quality",
+      "audio": "phrase.video-quality"
+    }
+  ]
+}
