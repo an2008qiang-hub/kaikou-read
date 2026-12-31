@@ -1,5 +1,5 @@
 'use strict';
-globalThis.createPlayer=function({index,bundle,status,highlight,loop,gap,practiceState}){
+globalThis.createPlayer=function({index,bundle,status,highlight,loop,practiceState}){
   let ctx, cancel, job, token=0, paused=false;
   const buffers=new Map();
   const blocked='声音已暂停，点「继续」恢复';
@@ -105,12 +105,7 @@ globalThis.createPlayer=function({index,bundle,status,highlight,loop,gap,practic
       const web=await unlock().catch(()=>{throw Error(blocked)});
       while(id===token && job){
         const step=job.steps[job.i];
-        if(step.wait){
-          for(let n=gap();n>0;n--){
-            status('轮到你读了 · '+n+' 秒');await delay(1000);
-            if(id!==token)return;
-          }
-        }else{
+        {
           await clip(step,id,web);
           if(id!==token)return;
           highlight(null);
@@ -119,7 +114,7 @@ globalThis.createPlayer=function({index,bundle,status,highlight,loop,gap,practic
         }
         if(++job.i===job.steps.length){
           if(job.auto&&loop())job.i=0;
-          else stop(job.auto?'跟读完成，再试一次吧':'点任意字母块重听');
+          else stop('播放完成');
         }
       }
     }catch(e){

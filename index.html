@@ -18,26 +18,26 @@
 <nav id="tabs" aria-label="选择课程"></nav>
 <div id="names" aria-label="本课单词"></div>
 <div class="row"><select id="list" aria-label="选择单词"></select>
-<select id="level" aria-label="辅助等级"><option value="1">一级 · 辅助识读</option><option value="2">二级 · 独立拼读</option><option value="3">三级 · 自主识读</option></select></div>
+<select id="level" aria-label="辅助等级"><option value="1">全部辅助</option><option value="2">只看释义</option><option value="3">隐藏辅助</option></select></div>
 <article>
 <div class="row"><small id="position"></small><button id="star" aria-label="收藏为难词">☆</button></div>
 <h1 id="word" lang="en"></h1>
 <div id="ipa" class="ipa"></div>
-<button id="reveal" class="reveal" hidden>揭示读音与提示</button>
-<div class="row controls"><button id="practice" class="primary">▶ 开始跟读</button><button id="whole">听整词</button><button id="stop">停止</button></div>
-<div id="status" role="status"></div>
 <div id="study">
-<h2>音节 <small>点选一拍，单独听音</small></h2>
-<div id="syllables" class="blocks"></div>
-<p id="note"></p>
+<h2>音素对照 <small>绿色标出元音</small></h2>
+<div id="phones" class="blocks"></div>
+<section id="parts"><h2>分音节读 <small>点音节单听</small></h2>
+<div id="syllables" class="blocks"></div></section>
 <div id="methods"></div>
-<p class="explain">绿色标出元音所在的块。② 向后拼，③ 向前拼。点字母块可单听。</p>
 </div>
+<div class="row controls"><button id="practice" class="primary">▶ 连续播放</button><button id="whole">完整朗读</button><button id="stop">停止</button></div>
+<div id="status" role="status"></div>
+<button id="reveal" class="reveal" hidden></button>
 <div id="hints"></div>
-<div id="examples"></div>
-<details id="tips"><summary>这个词怎么连起来？</summary><p id="tip"></p></details>
+<details id="tips"><summary>发音提示</summary><p id="note"></p><p id="tip"></p></details>
+<h2>页面组合词</h2><div id="examples"></div>
 </article>
-<div class="row settings"><label><input id="loop" type="checkbox"> 循环跟读</label><label>自己读 <select id="gap"><option value="2">2 秒</option><option value="4" selected>4 秒</option><option value="6">6 秒</option></select></label></div>
+<div class="row settings"><label><input id="loop" type="checkbox"> 循环播放</label></div>
 <details><summary>课程下载与学习记录</summary>
 <div id="offline" hidden><button id="download">下载本课音频</button><small id="downloadInfo" role="status"></small></div>
 <p id="storage"></p>
@@ -45,7 +45,6 @@
 <input hidden type="file" id="file" accept=".json,application/json">
 <p id="result" role="status"></p>
 </details>
-<p class="explain">跟读会跳过重复的拆法，逐步拼合后听整词。倒计时内自己读一遍，再听示范。部分塞音很短，可结合整拍练习。</p>
 <footer class="row"><button id="prev">← 上一个</button><button class="primary" id="next">下一个 →</button></footer>
 </div>
 </main>

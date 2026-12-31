@@ -28,18 +28,11 @@ globalThis.Phonics = (() => {
   }
   const whole=w=>({id:'whole',audio:w.audio,ipa:w.ipa});
   function plan(w) {
-    const list=[];
-    w.syllables.forEach((part,p)=>{
-      const seen=new Set();
-      for(const mode of ['one','rime','coda']) {
-        const seq=method(w,p,mode), signature=seq.map(s=>s.audio).join('|');
-        if(seq.length && !seen.has(signature)) list.push(...seq);
-        seen.add(signature);
-      }
-      if(part.units.length>2) list.push(...chunks(w,p,'join'));
-    });
-    if(w.syllables.length>1) w.syllables.forEach((_,p)=>list.push(syllable(w,p)));
-    return [...list,whole(w),{wait:true},whole(w)];
+    const parts=w.syllables;
+    const steps=parts.length>1
+      ? parts.map((_,i)=>syllable(w,i))
+      : chunks(w,0,'join').slice(0,-1).filter(x=>x.vowel&&x.id!=="join-0"&&x.audio);
+    return [...steps.filter(x=>x.audio!==w.audio),whole(w)];
   }
   function library(courses,words,favorites) {
     const result=courses.slice();

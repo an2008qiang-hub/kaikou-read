@@ -1,5 +1,5 @@
 'use strict';
-const VERSION='d87780b5faac60d1';
+const VERSION='ae188f5809a5b27c';
 const PREFIX='kaikou:'+self.registration.scope+':';
 const CACHE=PREFIX+VERSION;
 const SHELL=["app.js", "assets/audio-index.json", "assets/icons/icon-192.png", "assets/icons/icon-512.png", "assets/icons/icon.svg", "content/catalog.json", "content/courses/antigravity.json", "content/courses/chatgpt.json", "content/courses/codex.json", "content/courses/google.json", "content/words/account.json", "content/words/agent.json", "content/words/browser.json", "content/words/chat.json", "content/words/cloud.json", "content/words/code.json", "content/words/download.json", "content/words/drive.json", "content/words/file.json", "content/words/memory.json", "content/words/model.json", "content/words/review.json", "content/words/run.json", "content/words/search.json", "content/words/share.json", "content/words/task.json", "content/words/terminal.json", "content/words/upload.json", "content/words/voice.json", "content/words/workspace.json", "index.html", "manifest.webmanifest", "original.html", "phonics.js", "player.js", "progress.js", "styles.css", "sw.js"];
